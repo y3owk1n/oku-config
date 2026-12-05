@@ -9,11 +9,10 @@ from = "github-releases"
 repo = "charmbracelet/vhs"
 strip_prefix = "v"
 
-# vhs runs ttyd and ffmpeg from PATH, so both are runtime deps. It drives a
-# headless Chromium through rod, which downloads one to ~/.cache/rod on first
-# use when it finds no browser.
+# vhs runs ffmpeg from PATH, so it is a runtime dep. From v2 it runs the shell
+# itself and draws the frames, with no ttyd and no browser.
 [runtime]
-deps = ["./ttyd.toml", "./ffmpeg.toml"]
+deps = ["./ffmpeg.toml"]
 
 [[artifact]]
 match = { os = "darwin", arch = "arm64" }
