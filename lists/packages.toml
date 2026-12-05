@@ -6,8 +6,7 @@
 # Some manifests build from source, the way their Homebrew formulae do it, and
 # say so at their top. They need the Command Line Tools on macOS, and the
 # packages of bootstrap/linux.sh on Linux. Their libraries (cmake, lz4, libpng,
-# jpeg-turbo, libuv, json-c, libwebsockets and others) are deps only, so they
-# are not listed.
+# jpeg-turbo and others) are deps only, so they are not listed.
 
 [packages]
 
@@ -23,8 +22,7 @@ mkcert = "github:FiloSottile/mkcert"
 rip2 = "../packages/rip2.toml"          # the program is rip
 ripgrep = "../packages/ripgrep.toml"
 stripe-cli = "github:stripe/stripe-cli" # the program is stripe
-ttyd = "../packages/ttyd.toml"          # for vhs. Built from source on macOS alone, upstream builds no macOS one
-vhs = "../packages/vhs.toml"            # runs ttyd and ffmpeg
+vhs = "../packages/vhs.toml"            # runs ffmpeg
 
 # compression
 brotli = "../packages/brotli.toml"

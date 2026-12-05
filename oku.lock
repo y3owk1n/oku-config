@@ -236,26 +236,26 @@ name = 'binaryen'
 ref = 'github:y3owk1n/fude#.oku/binaryen.toml'
 commit = '561ec78b712b81c837e74b707bf11232504d94f0'
 manifest_sha256 = '0ca832aee0604733c3a3cbb9d002d43c15834de8a87dd4ce640a4a1dddf2302b'
-version = '133'
-tag = 'version_133'
+version = '134.a'
+tag = 'version_134.a'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-arm64-macos.tar.gz'
-sha256 = 'ad66da82ac13f163e424b1643f16c6dfcccc98b5966296b43e52d3cab04f84a8'
+url = 'https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-arm64-macos.tar.gz'
+sha256 = '59b85a599916ea2956cf2cd83d7daf26911b3aa695c2102bb1daf39b818d732c'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux.tar.gz'
-sha256 = '2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489'
+url = 'https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-linux.tar.gz'
+sha256 = '1d36402f83ccef82f7d53ed5cc4a1f55b73b4e9e141e469397cdcdc33d46f6dd'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-aarch64-linux.tar.gz'
-sha256 = '89c07ea56faf38d0fbecf36ca8ec0721756716185f265b568e133d427f299bf8'
+url = 'https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-aarch64-linux.tar.gz'
+sha256 = '9dee1c7735f4aaff2a18bd62b6087147f49dff66e709de436ffa7560a208c4df'
 verified = 'checksum-file'
 
 [[package]]
@@ -353,25 +353,25 @@ verified = 'published'
 name = 'claude-code'
 ref = './packages/claude-code.toml'
 manifest_sha256 = '1b9285b5b755fe2cf571042fcd0a46c0f3fb4de4b3198c9c3a896a78a200498a'
-version = '2.1.336'
+version = '2.1.337'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.336/darwin-arm64/claude'
-sha256 = '5ff7d132ea6b4c7bed79e6d51d617585a7e3dd24b69bec55904fbed685e47772'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.337/darwin-arm64/claude'
+sha256 = '75b51a9f6ec341865954479a8ea2096e4831222816712b51bb32ace1ee45657f'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.336/linux-x64/claude'
-sha256 = '5d3404165dbce2799e52375361a3704151c927cdb1c7d2b42ec7847aa21f26da'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.337/linux-x64/claude'
+sha256 = 'e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.336/linux-arm64/claude'
-sha256 = '5b207a0c4799f8bc968e43015ea783449df6467bd5b4e44b565d199afaad1267'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.337/linux-arm64/claude'
+sha256 = '1159d8c5981163c3c988f8f543f0314ae2decee19d9c97926bad203ce93fb5ca'
 verified = 'first-use'
 
 [[package]]
@@ -805,28 +805,28 @@ verified = 'checksum-file'
 name = 'gh'
 ref = './packages/gh.toml'
 manifest_sha256 = '2355918be6f6adc3557316aac1398c8fc55c44c5073385f04ec3c254e84afecd'
-version = '2.106.0'
-tag = 'v2.106.0'
+version = '2.106.1'
+tag = 'v2.106.1'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_arm64.zip'
-sha256 = '22b2b723dfbc69b6022b1b08604ff51c0db5aa8b6774b4ced1a47b8413a995d6'
+url = 'https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip'
+sha256 = '629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_amd64.tar.gz'
-sha256 = 'a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033'
+url = 'https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.tar.gz'
+sha256 = '1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_arm64.tar.gz'
-sha256 = '5e8a0c51e1a8345f36bd0b8bb88604b6a5388df16f3ab3e3b9b6d794fa223a67'
+url = 'https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_arm64.tar.gz'
+sha256 = 'b661012cb007e5bb27ddc95946c1a4280d266f93af0c99cae7623b7480b72024'
 verified = 'checksum-file'
 commands = true
 
@@ -1396,26 +1396,26 @@ verified = 'first-use'
 name = 'xz'
 ref = './packages/xz.toml'
 manifest_sha256 = 'ef8b06ff9333527e1c886c37753766a0eb562bdf17024a518817d1e595453bc3'
-version = '5.8.4'
-tag = 'v5.8.4'
+version = '5.8.5'
+tag = 'v5.8.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [[package.dep]]
@@ -1781,26 +1781,26 @@ verified = 'first-use'
 name = 'xz'
 ref = './packages/xz.toml'
 manifest_sha256 = 'ef8b06ff9333527e1c886c37753766a0eb562bdf17024a518817d1e595453bc3'
-version = '5.8.4'
-tag = 'v5.8.4'
+version = '5.8.5'
+tag = 'v5.8.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [[package]]
@@ -1933,7 +1933,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = '2b0e51cfb1cc8b6608c0caf4aab299944317a99f'
+commit = '02d1eb9ae5a6093285067bb9affd613fe3cfa608'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2255,11 +2255,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = 'cb370a876bb934e7553b8d360e82e588accc17ec'
+commit = '55cce74109cc974c89551f33ca5b79f6613300ff'
 manifest_sha256 = '67c24f88a5334434846662ce04a41e7c6dbb414ee27a89ec7e717a43213514a1'
-version = '2026.11.30-cb370a8'
+version = '2026.12.05-55cce74'
 tag = 'main'
-tag_commit = 'cb370a876bb934e7553b8d360e82e588accc17ec'
+tag_commit = '55cce74109cc974c89551f33ca5b79f6613300ff'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2277,7 +2277,7 @@ vendor_sha256 = '7b97c76e300bba099ec3e7046d7b33936ae78d00450dfda87703d0a70736f68
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = 'cb370a876bb934e7553b8d360e82e588accc17ec'
+commit = '55cce74109cc974c89551f33ca5b79f6613300ff'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.4'
 tag = 'go1.27.4'
@@ -2305,27 +2305,27 @@ verified = 'checksum-file'
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.04-55fe5f0'
+version = '2026.12.04-9ac77ca'
 tag = 'nightly'
-tag_commit = '55fe5f0617ba28d9aedc769aa0313aebe8547ff8'
+tag_commit = '9ac77ca7017c81c54ef9107e55445da912d210ff'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = '136c3c8fc98a91d858c4f3b858150014db264b0902609acf26cdf820d335fa43'
+sha256 = 'a6340c33c898d1c034500f1698bde4f205e671ae35880195e3dd3f40a2abf2b1'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = '3cef339da8eef48ae97bd5b851e71aba1c47044f808b133cfc10f936da0a88ee'
+sha256 = 'dee486e671a1b3d08598209e995a886534c41982e6bc36838f5a468446d3bf63'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = '74ad7e9df78eedf879069d50211cef16e82cf49d9494d2ecb5be4c80d3e5778e'
+sha256 = '01f94d36a299d4ee515383b397941f611929bd3c94680058970e67af6e4e8b71'
 verified = 'published'
 
 [[package]]
@@ -4090,9 +4090,9 @@ verified = 'published'
 name = 'skills-anthropic'
 ref = './packages/skills-anthropic.toml'
 manifest_sha256 = 'fe187ffaeb5c2bdca53d8a35297f870d2aa5a43b1087cc400af395ec85eb6e65'
-version = '2026.12.01-6e83444'
+version = '2026.12.04-c82f95b'
 tag = 'main'
-tag_commit = '6e83444ffacecd38b93d1be8381967de84a427f6'
+tag_commit = 'c82f95bc9d46711013adb11f692bcd915f559ce0'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4108,9 +4108,9 @@ strategy = 'build'
 name = 'skills-caveman'
 ref = './packages/skills-caveman.toml'
 manifest_sha256 = 'b537c338347eeb91180d1e710d8001df8043f5cf13ddcffb8762a65d840f2715'
-version = '2026.11.30-41d4d9a'
+version = '2026.12.05-c1b12c1'
 tag = 'main'
-tag_commit = '41d4d9afb04a62a4ced3285326998b44895493b1'
+tag_commit = 'c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4126,9 +4126,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f14e9e0ad27c8f08839e713b96fadd53b11a7d4c53e662980666d0dcfd6c310e'
-version = '2026.12.04-eae858f'
+version = '2026.12.05-a19705b'
 tag = 'main'
-tag_commit = 'eae858f3b0c8f6feb1cc2b37095d13133261fc58'
+tag_commit = 'a19705b938adff9da71d626b13e8c7901370f8ef'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4180,9 +4180,9 @@ strategy = 'build'
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.04-a3ba5d4'
+version = '2026.12.05-28ec0d7'
 tag = 'main'
-tag_commit = 'a3ba5d44947e53034ac124f728e20b3b5b20e53f'
+tag_commit = '28ec0d7ad085fac9a03605318684cc8faa29917b'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4255,30 +4255,30 @@ commands = true
 [[package]]
 name = 'stripe-cli'
 ref = 'github:stripe/stripe-cli'
-commit = 'ceb4dbf524cd29c432fe2c9c9a6e528e4f878332'
+commit = '7ddb7a644c125c40adf8474d47e0b4bb7156e894'
 manifest_sha256 = 'a1f28c24ef1e91ac3473c88a3cb28701a1706ba4c39c75984e6bc89727d1e047'
-version = '1.55.17'
-tag = 'v1.55.17'
+version = '1.55.20'
+tag = 'v1.55.20'
 inferred = true
 manifest = "[package]\nname = \"stripe-cli\"\nhomepage = \"https://github.com/stripe/stripe-cli\"\n\n[version]\nfrom = \"github-releases\"\nrepo = \"stripe/stripe-cli\"\nstrip_prefix = \"v\"\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.17/stripe_1.55.17_mac-os_arm64.tar.gz'
-sha256 = 'e8b56a0c7193043fba8a46b50b2571c86fde598ecaed4b4d03d2f16ac6d05642'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.20/stripe_1.55.20_mac-os_arm64.tar.gz'
+sha256 = '043aafaa2b4bdb346ecf0e1edba8af1e5f4b4de77ea5d4a4217a17e5cde05417'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.17/stripe_1.55.17_linux_x86_64.tar.gz'
-sha256 = '70a049329a4e470948678403106b9dcef944702cb92dbe38ae3cda7d876c0bcd'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.20/stripe_1.55.20_linux_x86_64.tar.gz'
+sha256 = 'fe1354dc912bbed29c2ec0dd8e30f20d1346bce90ad51d08052603680cf0dd1f'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.17/stripe_1.55.17_linux_arm64.tar.gz'
-sha256 = '6b1f854aa0f469ef3abc99b255467632b73693fd52c23652a758188787c1e091'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.20/stripe_1.55.20_linux_arm64.tar.gz'
+sha256 = '52641505347d34c18aa0c08e3cf9166abe30d398a3dc9109ec4cfbc6f51ee38e'
 verified = 'checksum-file'
 
 [[package]]
@@ -4311,13 +4311,13 @@ verified = 'checksum-file'
 name = 'tailscale-app'
 ref = './packages/tailscale.toml'
 manifest_sha256 = '4201aee4a64a6af359fb98f3070236e360ddfb9e1f92b590577c4a6369b56a0f'
-version = '1.106.3'
+version = '1.106.4'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://pkgs.tailscale.com/stable/Tailscale-1.106.3-macos.pkg'
-sha256 = '6b2753e9469da8674e51594a5e2d205cc3170037d57b501a8dfbf250f0c65418'
+url = 'https://pkgs.tailscale.com/stable/Tailscale-1.106.4-macos.pkg'
+sha256 = '0e8ab6ee2a00ac3263e3b8fd4aa4e37fac2dda0ebf4989b69e3daf2e16518c12'
 verified = 'first-use'
 
 [[package]]
@@ -4555,296 +4555,6 @@ verified = 'published'
 commands = true
 
 [[package]]
-name = 'ttyd'
-ref = './packages/ttyd.toml'
-manifest_sha256 = '863ed9ac38339159c1a31ec32dc3f98bd07b782c5f2ef3862ce086d97864c449'
-version = '1.7.7'
-
-[package.platform]
-[package.platform.darwin-arm64]
-strategy = 'build'
-
-[package.platform.linux-amd64-glibc]
-strategy = 'artifact'
-url = 'https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.x86_64'
-sha256 = '8a217c968aba172e0dbf3f34447218dc015bc4d5e59bf51db2f2cd12b7be4f55'
-verified = 'checksum-file'
-
-[package.platform.linux-arm64-glibc]
-strategy = 'artifact'
-url = 'https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.aarch64'
-sha256 = 'b38acadd89d1d396a0f5649aa52c539edbad07f4bc7348b27b4f4b7219dd4165'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'json-c'
-ref = './packages/json-c.toml'
-manifest_sha256 = 'b0e6e300e6b08f0a9437b8e2e7eb548ad6c22a20bec22b6a18c5446ed3a19834'
-version = '0.19-20260627'
-tag = 'json-c-0.19-20260627'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'libwebsockets'
-ref = './packages/libwebsockets.toml'
-manifest_sha256 = '4bb5ad743db320af63b80653db4ae70e6ea2ea0f3a8c47bd99079dd5b5c3e83c'
-version = '5.0.0'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-url = 'https://github.com/warmcat/libwebsockets/archive/refs/tags/v5.0.0.tar.gz'
-sha256 = 'f853c6582101cfcee3a5a9e28ae92ab19d9735c5f31f0bb2e9794b5106123962'
-verified = 'manifest'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'json-c'
-ref = './packages/json-c.toml'
-manifest_sha256 = 'b0e6e300e6b08f0a9437b8e2e7eb548ad6c22a20bec22b6a18c5446ed3a19834'
-version = '0.19-20260627'
-tag = 'json-c-0.19-20260627'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'libwebsockets'
-ref = './packages/libwebsockets.toml'
-manifest_sha256 = '4bb5ad743db320af63b80653db4ae70e6ea2ea0f3a8c47bd99079dd5b5c3e83c'
-version = '5.0.0'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-url = 'https://github.com/warmcat/libwebsockets/archive/refs/tags/v5.0.0.tar.gz'
-sha256 = 'f853c6582101cfcee3a5a9e28ae92ab19d9735c5f31f0bb2e9794b5106123962'
-verified = 'manifest'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package]]
 name = 'utm'
 ref = './packages/utm.toml'
 manifest_sha256 = 'd787f13708d049b7cb04dac5d0f240d6ce0cbda9a1405ad6d9e2449391e351b8'
@@ -4910,317 +4620,27 @@ verified = 'checksum-file'
 [[package]]
 name = 'vhs'
 ref = './packages/vhs.toml'
-manifest_sha256 = '859e366395c686f6005955b284660b8c5baabf9092f6fa7592833da95420719a'
-version = '0.12.1'
-tag = 'v0.12.1'
+manifest_sha256 = 'cdb1a97e9dea6e56fe47737e2d43c540357d9afba95d50e90c74ea01df51d97a'
+version = '2.0.0'
+tag = 'v2.0.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_Darwin_arm64.tar.gz'
-sha256 = 'b5b524ed60c949eb80dfb685a18eeb135eb863c97f7279689b4e153363cd27c5'
+url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_arm64.tar.gz'
+sha256 = 'a963b55d65031d8afc49fb8bf5093a552c18da23d89ed1769dc7ce93af7c4aa7'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_Linux_x86_64.tar.gz'
-sha256 = 'eb33787a5b1cebf91fe0b18bd231e2d71d36c1ff4babd99ddac1a6ab411efd10'
+url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_x86_64.tar.gz'
+sha256 = 'd6c9a967824f4e324194c042f40bc692dc8441c0d60028d38ec8cb6f4924293b'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_Linux_arm64.tar.gz'
-sha256 = '0b27029809fcc2ca2c381cceb854cbe03479a0f229b963e9bc3a2f2c36ffd3e7'
-verified = 'checksum-file'
-
-[[package.dep]]
-name = 'ttyd'
-ref = './packages/ttyd.toml'
-manifest_sha256 = '863ed9ac38339159c1a31ec32dc3f98bd07b782c5f2ef3862ce086d97864c449'
-version = '1.7.7'
-
-[package.dep.platform]
-[package.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[package.dep.platform.linux-amd64-glibc]
-strategy = 'artifact'
-url = 'https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.x86_64'
-sha256 = '8a217c968aba172e0dbf3f34447218dc015bc4d5e59bf51db2f2cd12b7be4f55'
-verified = 'checksum-file'
-
-[package.dep.platform.linux-arm64-glibc]
-strategy = 'artifact'
-url = 'https://github.com/tsl0922/ttyd/releases/download/1.7.7/ttyd.aarch64'
-sha256 = 'b38acadd89d1d396a0f5649aa52c539edbad07f4bc7348b27b4f4b7219dd4165'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'json-c'
-ref = './packages/json-c.toml'
-manifest_sha256 = 'b0e6e300e6b08f0a9437b8e2e7eb548ad6c22a20bec22b6a18c5446ed3a19834'
-version = '0.19-20260627'
-tag = 'json-c-0.19-20260627'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libwebsockets'
-ref = './packages/libwebsockets.toml'
-manifest_sha256 = '4bb5ad743db320af63b80653db4ae70e6ea2ea0f3a8c47bd99079dd5b5c3e83c'
-version = '5.0.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-url = 'https://github.com/warmcat/libwebsockets/archive/refs/tags/v5.0.0.tar.gz'
-sha256 = 'f853c6582101cfcee3a5a9e28ae92ab19d9735c5f31f0bb2e9794b5106123962'
-verified = 'manifest'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.dep.platform]
-[package.dep.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.dep.platform]
-[package.dep.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'json-c'
-ref = './packages/json-c.toml'
-manifest_sha256 = 'b0e6e300e6b08f0a9437b8e2e7eb548ad6c22a20bec22b6a18c5446ed3a19834'
-version = '0.19-20260627'
-tag = 'json-c-0.19-20260627'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep]]
-name = 'libwebsockets'
-ref = './packages/libwebsockets.toml'
-manifest_sha256 = '4bb5ad743db320af63b80653db4ae70e6ea2ea0f3a8c47bd99079dd5b5c3e83c'
-version = '5.0.0'
-
-[package.dep.dep.platform]
-[package.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-url = 'https://github.com/warmcat/libwebsockets/archive/refs/tags/v5.0.0.tar.gz'
-sha256 = 'f853c6582101cfcee3a5a9e28ae92ab19d9735c5f31f0bb2e9794b5106123962'
-verified = 'manifest'
-
-[[package.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.dep.platform]
-[package.dep.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
-verified = 'checksum-file'
-
-[[package.dep.dep.dep]]
-name = 'libuv'
-ref = './packages/libuv.toml'
-manifest_sha256 = '7a723541790ade2e41f45aa696449edc0965b4b8041c591e64f678a4760441ad'
-version = '1.53.0'
-tag = 'v1.53.0'
-
-[package.dep.dep.dep.platform]
-[package.dep.dep.dep.platform.darwin-arm64]
-strategy = 'build'
-
-[[package.dep.dep.dep.dep]]
-name = 'cmake'
-ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
-
-[package.dep.dep.dep.dep.platform]
-[package.dep.dep.dep.dep.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm64.tar.gz'
+sha256 = 'ff115c662a7e725ad8d28680fab8a0a2d88a84d632d080b3aed8291b7c8f7c04'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -5342,26 +4762,26 @@ verified = 'first-use'
 name = 'xz'
 ref = './packages/xz.toml'
 manifest_sha256 = 'ef8b06ff9333527e1c886c37753766a0eb562bdf17024a518817d1e595453bc3'
-version = '5.8.4'
-tag = 'v5.8.4'
+version = '5.8.5'
+tag = 'v5.8.5'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz'
-sha256 = '0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9'
+url = 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz'
+sha256 = '7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789'
 verified = 'published'
 
 [[package]]
