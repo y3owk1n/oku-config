@@ -677,29 +677,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'friendly'
 ref = 'git+https://git.getfriend.ly/ai/cli'
-commit = '399038426935019e02b78bcaa36e52858a64487f'
+commit = '21ec884836ea24047c64d029bb0abdb3663f2bf5'
 manifest_sha256 = 'be656ed494e6459d129948f54b32a3ec42fa4da0788f3684cf2d9a2fdd9385ff'
-version = '2026.12.03-3990384'
+version = '2026.12.05-21ec884'
 tag = 'main'
-tag_commit = '399038426935019e02b78bcaa36e52858a64487f'
+tag_commit = '21ec884836ea24047c64d029bb0abdb3663f2bf5'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '3df670abf5d71df618d61e1959086d0e8953fa0b7c0ffdd54fef3bdbed962133'
+vendor_sha256 = 'bd1fec24beef2ca684e8ec2842d5ffd3b3cb18b00ce57ecf7e475e245857afd6'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = '3df670abf5d71df618d61e1959086d0e8953fa0b7c0ffdd54fef3bdbed962133'
+vendor_sha256 = 'bd1fec24beef2ca684e8ec2842d5ffd3b3cb18b00ce57ecf7e475e245857afd6'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = '3df670abf5d71df618d61e1959086d0e8953fa0b7c0ffdd54fef3bdbed962133'
+vendor_sha256 = 'bd1fec24beef2ca684e8ec2842d5ffd3b3cb18b00ce57ecf7e475e245857afd6'
 
 [[package.dep]]
 name = 'go'
 ref = 'git+https://git.getfriend.ly/ai/cli#.oku/go.toml'
-commit = '399038426935019e02b78bcaa36e52858a64487f'
+commit = '21ec884836ea24047c64d029bb0abdb3663f2bf5'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.4'
 tag = 'go1.27.4'
@@ -1933,7 +1933,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = '02d1eb9ae5a6093285067bb9affd613fe3cfa608'
+commit = 'ceca195b9ef85064cd3e4e14727e865e9f1885fe'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2255,11 +2255,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '55cce74109cc974c89551f33ca5b79f6613300ff'
+commit = 'f48c3032f98c6a5859776a81b807db3dd1f5cc0f'
 manifest_sha256 = '67c24f88a5334434846662ce04a41e7c6dbb414ee27a89ec7e717a43213514a1'
-version = '2026.12.05-55cce74'
+version = '2026.12.06-f48c303'
 tag = 'main'
-tag_commit = '55cce74109cc974c89551f33ca5b79f6613300ff'
+tag_commit = 'f48c3032f98c6a5859776a81b807db3dd1f5cc0f'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2277,7 +2277,7 @@ vendor_sha256 = '7b97c76e300bba099ec3e7046d7b33936ae78d00450dfda87703d0a70736f68
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '55cce74109cc974c89551f33ca5b79f6613300ff'
+commit = 'f48c3032f98c6a5859776a81b807db3dd1f5cc0f'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.4'
 tag = 'go1.27.4'
@@ -4126,9 +4126,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f14e9e0ad27c8f08839e713b96fadd53b11a7d4c53e662980666d0dcfd6c310e'
-version = '2026.12.05-a19705b'
+version = '2026.12.05-ab87fbc'
 tag = 'main'
-tag_commit = 'a19705b938adff9da71d626b13e8c7901370f8ef'
+tag_commit = 'ab87fbc2134ca71833bfb23e44ac4cb398960053'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4257,28 +4257,28 @@ name = 'stripe-cli'
 ref = 'github:stripe/stripe-cli'
 commit = '7ddb7a644c125c40adf8474d47e0b4bb7156e894'
 manifest_sha256 = 'a1f28c24ef1e91ac3473c88a3cb28701a1706ba4c39c75984e6bc89727d1e047'
-version = '1.55.20'
-tag = 'v1.55.20'
+version = '1.56.0'
+tag = 'v1.56.0'
 inferred = true
 manifest = "[package]\nname = \"stripe-cli\"\nhomepage = \"https://github.com/stripe/stripe-cli\"\n\n[version]\nfrom = \"github-releases\"\nrepo = \"stripe/stripe-cli\"\nstrip_prefix = \"v\"\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.20/stripe_1.55.20_mac-os_arm64.tar.gz'
-sha256 = '043aafaa2b4bdb346ecf0e1edba8af1e5f4b4de77ea5d4a4217a17e5cde05417'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.0/stripe_1.56.0_mac-os_arm64.tar.gz'
+sha256 = '655c4cf90b99c4aa79175c3ee1a9b59f478b7b74cb57052a5b0c829db7c7e9e7'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.20/stripe_1.55.20_linux_x86_64.tar.gz'
-sha256 = 'fe1354dc912bbed29c2ec0dd8e30f20d1346bce90ad51d08052603680cf0dd1f'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.0/stripe_1.56.0_linux_x86_64.tar.gz'
+sha256 = '85c1508970251f7d0e99938e3d76a05fb85c6cf7d81237c2e7eb4f13cf2cc367'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.55.20/stripe_1.55.20_linux_arm64.tar.gz'
-sha256 = '52641505347d34c18aa0c08e3cf9166abe30d398a3dc9109ec4cfbc6f51ee38e'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.0/stripe_1.56.0_linux_arm64.tar.gz'
+sha256 = 'a79edc6544a4fc22cd67cd1934ef6c6dc1b17f661d40e7284fa4f18dbdfdeb43'
 verified = 'checksum-file'
 
 [[package]]
