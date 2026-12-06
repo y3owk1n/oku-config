@@ -3,8 +3,8 @@ name = "rex"
 description = "Terminal and multiplexer for macOS, with sessions that live on a server"
 homepage = "https://www.superlogical.com/rex"
 
-# Rex updates itself in ~/Applications. oku replaces that copy on the next
-# `oku update` of this package. Versions come from the app's own update feed,
+# lists/macos.toml turns off Rex's own update checks, so oku alone updates
+# it, with `oku update rex`. Versions come from the app's own update feed,
 # the stable channel for Apple silicon. With join = "+" the version is the
 # release and its build, such as 1.0.0+2275, and the file name holds both.
 # The feed signs its files with Sparkle and publishes no checksum, so oku pins

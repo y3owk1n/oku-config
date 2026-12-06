@@ -312,9 +312,12 @@ AutoUpdate = true
 # Rex, as I set it in its Settings. remoteControl lets `rex do` run the
 # app's actions. The session picker on ctrl+b ctrl+b needs that to switch
 # sessions. The dark theme is the imported stylix, which has an ID of its
-# own on each Mac, see the README.
+# own on each Mac, see the README. The two SU keys turn off Sparkle's update
+# checks, so that the app does not replace itself behind oku.
 [defaults."com.superlogical.rex"]
 "rex.client.remoteControl" = true
+SUEnableAutomaticChecks = false
+SUAutomaticallyUpdate = false
 "Workspace.appearance" = "dark"
 "Workspace.inactivePaneFadeMode" = "both"
 "Workspace.interfaceStyle" = "useTheme"
