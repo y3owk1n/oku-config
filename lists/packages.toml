@@ -48,9 +48,9 @@ ffprobe = "../packages/ffprobe.toml"
 # shell
 atuin = { ref = "../packages/atuin.toml", service = true }
 fish = "../packages/fish.toml"
-sesh = "../packages/sesh.toml"
+# sesh = "../packages/sesh.toml"
 starship = "../packages/starship.toml"
-tmux = "../packages/tmux.toml"
+# tmux = "../packages/tmux.toml"
 zoxide = "../packages/zoxide.toml"
 
 # git
@@ -79,7 +79,8 @@ luarocks = "../packages/luarocks.toml"
 age = "github:FiloSottile/age" # age, age-keygen and the plugins
 sops = "github:getsops/sops"
 
-# terminal
+# terminal. Rex is in darwin.toml. tmux and sesh are off under # shell,
+# Rex does their work.
 ghostty = "../packages/ghostty.toml"
 
 # coding agents

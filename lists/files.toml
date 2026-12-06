@@ -33,13 +33,11 @@
 # gh. hosts.yml holds a token and stays out of this repo.
 "{{config}}/gh/config.yml" = { link = "../files/gh/config.yml" }
 
-# tmux
-"{{config}}/tmux/tmux.conf" = { render = "../files/tmux/tmux.conf.tmpl" }
-"{{config}}/tmux/theme.conf" = { render = "../files/tmux/theme.conf.tmpl" }
-"{{config}}/tmux/vim-tmux-navigator.tmux" = { link = "../files/tmux/vim-tmux-navigator.tmux" }
-
-# sesh
-"{{config}}/sesh/sesh.toml" = { link = "../files/sesh/sesh.toml" }
+# tmux and sesh, off with their packages in packages.toml.
+# "{{config}}/tmux/tmux.conf" = { render = "../files/tmux/tmux.conf.tmpl" }
+# "{{config}}/tmux/theme.conf" = { render = "../files/tmux/theme.conf.tmpl" }
+# "{{config}}/tmux/vim-tmux-navigator.tmux" = { link = "../files/tmux/vim-tmux-navigator.tmux" }
+# "{{config}}/sesh/sesh.toml" = { link = "../files/sesh/sesh.toml" }
 
 # ghostty
 "{{config}}/ghostty/config" = { render = "../files/ghostty/config.tmpl" }
