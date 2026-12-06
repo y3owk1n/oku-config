@@ -87,10 +87,9 @@ way or not at all.
 8. Once, by hand: `bat cache --build`, `gh auth login`, `atuin login`. Grant
    Accessibility to mimi, neru and skhd when macOS asks.
 
-9. Install the Rex beta from its download page. It is a terminal and
-   multiplexer beside ghostty, tmux and sesh, and oku does not install it.
-   The sync already linked `~/.config/rex/init.lua` and set its settings,
-   Remote Control included. Import the theme, then pick
+9. The sync installed Rex, the terminal and multiplexer in place of tmux and
+   sesh, linked `~/.config/rex/init.lua` and set its settings, Remote Control
+   included. Import the theme, then pick
    `stylix` as the Dark theme in Settings > Themes:
 
    ```sh

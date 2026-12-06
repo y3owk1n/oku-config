@@ -3990,6 +3990,20 @@ sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
 verified = 'checksum-file'
 
 [[package]]
+name = 'rex'
+ref = './packages/rex.toml'
+manifest_sha256 = 'e012882653e5ae9f2a26739a61ef95c964030b5761437e54c238c94fd25d273f'
+version = '1.0.0+2275'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'artifact'
+url = 'https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.0-2275.dmg'
+sha256 = 'c34b74e98ccdbeb318945534f23cb49330d9a45a3ec4d7e5d71f5db12479ab62'
+verified = 'first-use'
+commands = true
+
+[[package]]
 name = 'rip2'
 ref = './packages/rip2.toml'
 manifest_sha256 = 'ca7c6be190263e4797cd2c7d652b88952f3e2452615246b2e52dc1a55942e46f'

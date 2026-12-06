@@ -1,0 +1,25 @@
+[package]
+name = "rex"
+description = "Terminal and multiplexer for macOS, with sessions that live on a server"
+homepage = "https://www.superlogical.com/rex"
+
+# Rex updates itself in ~/Applications. oku replaces that copy on the next
+# `oku update` of this package. Versions come from the app's own update feed,
+# the stable channel for Apple silicon. With join = "+" the version is the
+# release and its build, such as 1.0.0+2275, and the file name holds both.
+# The feed signs its files with Sparkle and publishes no checksum, so oku pins
+# the first download of each version. The rex-app cask of Homebrew takes the
+# same file.
+[version]
+from = "sparkle"
+repo = "https://blob.superlogical.com/public/rex-app/stable-arm64/appcast.xml"
+join = "+"
+
+# rex is the command line of the server inside the app, as the cask links it.
+# A shell that Rex opens puts the server copy in Application Support first.
+[[artifact]]
+match = { os = "darwin", arch = "arm64" }
+url = "https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-{{version_part1}}-{{version_part2}}.dmg"
+app = ["Rex.app"]
+bin = ["Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex"]
+completions = { generate = "rex completion {{shell}}" }
