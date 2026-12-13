@@ -198,6 +198,8 @@ prefix(",", "client.tab.rename")
 prefix("shift+5", "pane.split", { direction = "right" })
 prefix("shift+'", "pane.split", { direction = "down" })
 prefix("z", "pane.zoom")
+prefix("[", "pane.copy_mode.enter")
+prefix("]", "pane.paste")
 prefix("o", "pane.focus_next")
 prefix("shift+1", "pane.move_to_new_tab")
 for _, d in ipairs({ "left", "right", "up", "down" }) do
