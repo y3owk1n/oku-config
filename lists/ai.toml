@@ -10,6 +10,7 @@ skills-cursor = "../packages/skills-cursor.toml"
 skills-emil = "../packages/skills-emil.toml"
 skills-mblode = "../packages/skills-mblode.toml"
 skills-shadcn = "../packages/skills-shadcn.toml"
+skills-vercel = "../packages/skills-vercel.toml"
 
 [files]
 # Both files are links, so an edit in files/claude/ shows at once.
@@ -48,3 +49,4 @@ skills-shadcn = "../packages/skills-shadcn.toml"
 "{{home}}/.claude/skills/emil_prototype" = { link = "{{pkg.skills-emil}}/skills/prototype", also = ["{{home}}/.agents/skills/emil_prototype", "{{config}}/opencode/skills/emil_prototype"] }
 "{{home}}/.claude/skills/mblode_test-audit" = { link = "{{pkg.skills-mblode}}/skills/test-audit", also = ["{{home}}/.agents/skills/mblode_test-audit", "{{config}}/opencode/skills/mblode_test-audit"] }
 "{{home}}/.claude/skills/shadcn_shadcn" = { link = "{{pkg.skills-shadcn}}/skills/shadcn", also = ["{{home}}/.agents/skills/shadcn_shadcn", "{{config}}/opencode/skills/shadcn_shadcn"] }
+"{{home}}/.claude/skills/vercel_react-best-practices" = { link = "{{pkg.skills-vercel}}/skills/react-best-practices", also = ["{{home}}/.agents/skills/vercel_react-best-practices", "{{config}}/opencode/skills/vercel_react-best-practices"] }
