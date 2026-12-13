@@ -1,8 +1,12 @@
 ## Writing
 
-- ASCII punctuation only. No em dash, en dash, `--`,
-  semicolon, or colon joining two clauses. Use a comma,
-  or write two sentences.
+- In chat replies, ASCII punctuation only. No em dash,
+  en dash, `--`, semicolon, or colon joining two clauses.
+  Use a comma, or write two sentences.
+- In code comments and docs, write short and plain like
+  the code's human maintainer. Fragments and parentheses
+  are fine. No semicolons, no dashes or colons joining
+  clauses, no Unicode dashes or arrows.
 - Hyphens are fine inside words, filenames, and flags.
   A colon introducing a list or following a label is
   fine.
