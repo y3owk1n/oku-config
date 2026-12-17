@@ -36,13 +36,13 @@ sha256 = ''
 name = 'affinity'
 ref = './packages/affinity.toml'
 manifest_sha256 = '57fcbe2b46adc03986a3eeda4c19d815df14efd215bf730c0ef7204216aa5121'
-version = '3.3.3+5004'
+version = '3.3.4+5118'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://affinity-update.s3.amazonaws.com/mac2/retail/Affinity%20Affinity%20Store%205004.zip'
-sha256 = '91fb16eadeea616831da95dcd7093cae4ce81d979640e5588a01cdd8c462025f'
+url = 'https://affinity-update.s3.amazonaws.com/mac2/retail/Affinity%20Affinity%20Store%205118.zip'
+sha256 = '651b21c9de61fdd9403f0ce766fd03ea964a66d7bde96d3d5f0743857ec20f4c'
 verified = 'first-use'
 
 [[package]]
@@ -79,27 +79,27 @@ verified = 'sigstore'
 name = 'ast-grep'
 ref = './packages/ast-grep.toml'
 manifest_sha256 = '03d9d1d82fe4bd99b360bf47e866447a1ff531735a4f1a3fbc784e93a49b4f73'
-version = '0.51.3'
+version = '0.51.4'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-apple-darwin.zip'
-sha256 = '7954eab1e2803d1485f263377be7f359db6d3915312b5d773cd575eb009330b1'
+url = 'https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-apple-darwin.zip'
+sha256 = '84f40ecf1732d4c3adf62a1a5e4b4d02f825f05cf82acdfcd71a85e7100fea2c'
 verified = 'published'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-unknown-linux-gnu.zip'
-sha256 = '22803eb0c5bf83164fb7fd76d4721d355ecf0c8466ef47342c1ec7d80897ca47'
+url = 'https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-unknown-linux-gnu.zip'
+sha256 = 'd45e3e09868fe7feda84a8d3ea507529c651b5a251e4a39b628a4030180b02e1'
 verified = 'published'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-unknown-linux-gnu.zip'
-sha256 = '5b44fd68e78744934b359b07badce347d4197ed50b341d50f1f99d056ecedb08'
+url = 'https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-unknown-linux-gnu.zip'
+sha256 = 'f69f77886e2facaf1ef953566f2dc50cbdc8a6ee0f491d77bbb213443fc7113b'
 verified = 'published'
 commands = true
 
@@ -107,28 +107,28 @@ commands = true
 name = 'atuin'
 ref = './packages/atuin.toml'
 manifest_sha256 = '7c90e9c1e0f945008cebd35931706479f6238c65581adf9bbc2c5f23caebe902'
-version = '18.26.0'
-tag = 'v18.26.0'
+version = '18.28.0'
+tag = 'v18.28.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-apple-darwin.tar.gz'
-sha256 = 'd339516ed61ea550b0bfd3c5376f54d1b33a76aadaa3afb8485720b9abdd1c97'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz'
+sha256 = '5cd735f8522a202249b371707dab09bd78669c557fac6c31360878fe7a861c34'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-musl.tar.gz'
-sha256 = '3a5dfc6c8d627c3e21721c68f4705c6c50c579b6df5ca7c833d22b72a0e41c1f'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz'
+sha256 = 'f497f5c9af88c45f2015683330d292939ede572283f86b11bf97102d221e0119'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-musl.tar.gz'
-sha256 = '00869644839922675c5ab9533a4a982bc0256d62d627f84b55ead35ebba4b911'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz'
+sha256 = '8848770807b2a9916d644ab84353f6f897b00ed5f9607d9c06b00d24d48621ba'
 verified = 'checksum-file'
 commands = true
 
@@ -157,52 +157,52 @@ vendor_sha256 = '90d3f5e39ab327bea4f69955db3b589836e0851db641214d3e3a22be8838af0
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package]]
@@ -234,7 +234,7 @@ verified = 'published'
 [[package]]
 name = 'binaryen'
 ref = 'github:y3owk1n/fude#.oku/binaryen.toml'
-commit = '561ec78b712b81c837e74b707bf11232504d94f0'
+commit = '0fc887b1562a53693efe58331e7b16ee343b542c'
 manifest_sha256 = '0ca832aee0604733c3a3cbb9d002d43c15834de8a87dd4ce640a4a1dddf2302b'
 version = '134.a'
 tag = 'version_134.a'
@@ -256,31 +256,6 @@ verified = 'checksum-file'
 strategy = 'artifact'
 url = 'https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-aarch64-linux.tar.gz'
 sha256 = '9dee1c7735f4aaff2a18bd62b6087147f49dff66e709de436ffa7560a208c4df'
-verified = 'checksum-file'
-
-[[package]]
-name = 'brave'
-ref = './packages/brave.toml'
-manifest_sha256 = 'e2c3678f42df68c2c72bed052520fccf8280e79a6322ac13f7895eaff8070aa4'
-version = '1.100.62'
-
-[package.platform]
-[package.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/brave/brave-browser/releases/download/v1.100.62/Brave-Browser-arm64.dmg'
-sha256 = 'b49aec1b061a386c57449b8c00271cf88c32c7f77f9fbbb508f2b642748d1316'
-verified = 'checksum-file'
-
-[package.platform.linux-amd64-glibc]
-strategy = 'artifact'
-url = 'https://github.com/brave/brave-browser/releases/download/v1.100.62/brave-browser-1.100.62-linux-amd64.zip'
-sha256 = '8d6af65f564ab5af1570565ed0023714337dba8754ca7b19e2033b2925c04fe8'
-verified = 'checksum-file'
-
-[package.platform.linux-arm64-glibc]
-strategy = 'artifact'
-url = 'https://github.com/brave/brave-browser/releases/download/v1.100.62/brave-browser-1.100.62-linux-arm64.zip'
-sha256 = '20b493cccd9ba62796d82abe0a59f762d6c9799d1319f91ad0dc94e762e34e5b'
 verified = 'checksum-file'
 
 [[package]]
@@ -353,25 +328,25 @@ verified = 'published'
 name = 'claude-code'
 ref = './packages/claude-code.toml'
 manifest_sha256 = '1b9285b5b755fe2cf571042fcd0a46c0f3fb4de4b3198c9c3a896a78a200498a'
-version = '2.1.337'
+version = '2.1.351'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.337/darwin-arm64/claude'
-sha256 = '75b51a9f6ec341865954479a8ea2096e4831222816712b51bb32ace1ee45657f'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.351/darwin-arm64/claude'
+sha256 = '0f19a841eeb28706d4264421655fdf2a456d256ec2f3a154ee7f0bce0171634c'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.337/linux-x64/claude'
-sha256 = 'e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.351/linux-x64/claude'
+sha256 = 'cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.337/linux-arm64/claude'
-sha256 = '1159d8c5981163c3c988f8f543f0314ae2decee19d9c97926bad203ce93fb5ca'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.351/linux-arm64/claude'
+sha256 = '32892dd1415644a5d5ddf9ff3ff0a362ae8f33d93f35a6bbd01abbe520e3b8d9'
 verified = 'first-use'
 
 [[package]]
@@ -420,22 +395,22 @@ verified = 'published'
 name = 'discord'
 ref = './packages/discord.toml'
 manifest_sha256 = '5bdd325fd3556b3a92c8a9e4b1a46d4e8dd39cf0694d0889e99d5af457f97daf'
-version = '0.0.425'
+version = '0.0.428'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.425/Discord.dmg'
-sha256 = '771f23f0f5e9c79560e61c991b75f313c05ecf3f7c923518acf0d4c0775f3e6e'
+url = 'https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/Discord.dmg'
+sha256 = '92431823cde84657fbc8259e4c205b12473d72146134d00a06d111db5ad6cb0b'
 verified = 'first-use'
-version = '0.0.425'
+version = '0.0.428'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.172/Discord.tar.gz'
-sha256 = 'e789b06e66d46fff60157a780f696cf3335fb08729fba78c3357506cd36889c8'
+url = 'https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.175/Discord.tar.gz'
+sha256 = '0fae5dd5402bf49fde03ee81dd6ae0188ed7b8e80073daa5937028b4e24aa117'
 verified = 'first-use'
-version = '1.0.172'
+version = '1.0.175'
 
 [[package]]
 name = 'eza'
@@ -555,25 +530,25 @@ verified = 'published'
 name = 'firefox'
 ref = './packages/firefox.toml'
 manifest_sha256 = 'a6f57aa3dd145c6d801bca7cf79189f1d7fd03e9f9412e714d60d73efb047829'
-version = '161.0.1'
+version = '162.0.1'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg'
-sha256 = 'ca0d765e5c4bbf95015aafedafcbfb3a5dfd610cbf3287d84f84e82812e48956'
+url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-US/Firefox%20162.0.1.dmg'
+sha256 = 'f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/linux-x86_64/en-US/firefox-161.0.1.tar.xz'
-sha256 = '9ea2b36e5d7e5d2b73893d632dee3a74a6d3f35216a2f609b938cb1a8f5f91e9'
+url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/linux-x86_64/en-US/firefox-162.0.1.tar.xz'
+sha256 = '0bba1f8c3c0187f1a1fff7de07ff4eb25a6524eb8ed2de8d638a2eed1e310d1a'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/linux-aarch64/en-US/firefox-161.0.1.tar.xz'
-sha256 = '8823be72d0b519f73061d3010728d6eaf2be49ab5c28b310c59cd9efbd391a6d'
+url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/linux-aarch64/en-US/firefox-162.0.1.tar.xz'
+sha256 = '4e94ed4330ff46b6acbcd89454c65483f8403bb48cb0513d68a017ec62f3d970'
 verified = 'first-use'
 
 [[package]]
@@ -626,111 +601,111 @@ vendor_sha256 = '052b75b2adc5a27a67de66690103caf62f29abd6b15e329172d7248356d2c6f
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package]]
 name = 'friendly'
 ref = 'git+https://git.getfriend.ly/ai/cli'
-commit = '21ec884836ea24047c64d029bb0abdb3663f2bf5'
+commit = '68e36dea1f7484cca6aa40384fe598c21aa7b37a'
 manifest_sha256 = 'be656ed494e6459d129948f54b32a3ec42fa4da0788f3684cf2d9a2fdd9385ff'
-version = '2026.12.05-21ec884'
+version = '2026.12.17-68e36de'
 tag = 'main'
-tag_commit = '21ec884836ea24047c64d029bb0abdb3663f2bf5'
+tag_commit = '68e36dea1f7484cca6aa40384fe598c21aa7b37a'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = 'bd1fec24beef2ca684e8ec2842d5ffd3b3cb18b00ce57ecf7e475e245857afd6'
+vendor_sha256 = 'd6164773eebf1af0b9bd0bbea4cf6d75c21a543bb55c3f3f09158af936b229d9'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = 'bd1fec24beef2ca684e8ec2842d5ffd3b3cb18b00ce57ecf7e475e245857afd6'
+vendor_sha256 = 'd6164773eebf1af0b9bd0bbea4cf6d75c21a543bb55c3f3f09158af936b229d9'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = 'bd1fec24beef2ca684e8ec2842d5ffd3b3cb18b00ce57ecf7e475e245857afd6'
+vendor_sha256 = 'd6164773eebf1af0b9bd0bbea4cf6d75c21a543bb55c3f3f09158af936b229d9'
 
 [[package.dep]]
 name = 'go'
 ref = 'git+https://git.getfriend.ly/ai/cli#.oku/go.toml'
-commit = '21ec884836ea24047c64d029bb0abdb3663f2bf5'
+commit = '68e36dea1f7484cca6aa40384fe598c21aa7b37a'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
-version = '1.27.4'
-tag = 'go1.27.4'
+version = '1.27.5'
+tag = 'go1.27.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz'
-sha256 = '91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4'
+url = 'https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz'
+sha256 = 'fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz'
-sha256 = '7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840'
+url = 'https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz'
+sha256 = '174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-arm64.tar.gz'
-sha256 = '3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92'
+url = 'https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz'
+sha256 = '6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb'
 verified = 'checksum-file'
 
 [[package]]
 name = 'fude'
 ref = 'github:y3owk1n/fude#fude-main'
-commit = '561ec78b712b81c837e74b707bf11232504d94f0'
+commit = '0fc887b1562a53693efe58331e7b16ee343b542c'
 manifest_sha256 = '66ff60bd58747a7f6a11d5f2db10a376f39b677863725ee8414bc0b8c5bb4b0d'
-version = '2026.11.23-561ec78'
+version = '2026.12.14-0fc887b'
 tag = 'main'
-tag_commit = '561ec78b712b81c837e74b707bf11232504d94f0'
+tag_commit = '0fc887b1562a53693efe58331e7b16ee343b542c'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -748,85 +723,85 @@ vendor_sha256 = '38b473153db2aab170864e880ce0936ee2f3a94abdec20aedf8881121e2cb2b
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/fude#.oku/go.toml'
-commit = '561ec78b712b81c837e74b707bf11232504d94f0'
+commit = '0fc887b1562a53693efe58331e7b16ee343b542c'
 manifest_sha256 = '4e86afdeda4063d8c7cc15bedb7857112496c03e8608295229e30bd61a6dd9d8'
-version = '1.27.4'
-tag = 'go1.27.4'
+version = '1.27.5'
+tag = 'go1.27.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz'
-sha256 = '91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4'
+url = 'https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz'
+sha256 = 'fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz'
-sha256 = '7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840'
+url = 'https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz'
+sha256 = '174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-arm64.tar.gz'
-sha256 = '3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92'
+url = 'https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz'
+sha256 = '6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb'
 verified = 'checksum-file'
 
 [[package]]
 name = 'fzf'
 ref = 'github:junegunn/fzf'
-commit = '4ed1e6e8ce1d92845c2639cd7a6c7d8246f46238'
+commit = 'd6d20a38bdd8df3befc8a24fcdbf45b7b60083dd'
 manifest_sha256 = 'faeb904b44161238caefcffb88c80fa6f790053860ba757580a7ec433e0e42d2'
-version = '0.75.0'
-tag = 'v0.75.0'
+version = '0.76.0'
+tag = 'v0.76.0'
 inferred = true
 manifest = "[package]\nname = \"fzf\"\nhomepage = \"https://github.com/junegunn/fzf\"\n\n[version]\nfrom = \"github-releases\"\nrepo = \"junegunn/fzf\"\nstrip_prefix = \"v\"\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"amd64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_amd64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"amd64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-darwin_amd64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_arm64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"arm64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-darwin_arm64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_armv7.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"riscv64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_riscv64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz'
-sha256 = '1e76698eb481436e42119bea6aa6e2bd9552ff090789d769c286e3c3a4e0ded6'
+url = 'https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz'
+sha256 = 'f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz'
-sha256 = '0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c'
+url = 'https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz'
+sha256 = '7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz'
-sha256 = 'bd0717badb6a5620387e014bb94209aac4d9eab6ab77b5348eabb0833aeb4d59'
+url = 'https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz'
+sha256 = '1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4'
 verified = 'checksum-file'
 
 [[package]]
 name = 'gh'
 ref = './packages/gh.toml'
 manifest_sha256 = '2355918be6f6adc3557316aac1398c8fc55c44c5073385f04ec3c254e84afecd'
-version = '2.106.1'
-tag = 'v2.106.1'
+version = '2.107.0'
+tag = 'v2.107.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip'
-sha256 = '629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1'
+url = 'https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_arm64.zip'
+sha256 = '91e143fc21df77ec3130b7e68711f71075dd6aae330296f25fc8819a2f574fbe'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.tar.gz'
-sha256 = '1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d'
+url = 'https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.tar.gz'
+sha256 = '3ff57ee1d323cf8ccb836f8fa4e59b9490aec0ebf596478e90f2ddd796bbb270'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_arm64.tar.gz'
-sha256 = 'b661012cb007e5bb27ddc95946c1a4280d266f93af0c99cae7623b7480b72024'
+url = 'https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.tar.gz'
+sha256 = '2aa49071b5cc4665ae6f3af7d513f874fa9a648daf0aa4107f0630444ffbca1f'
 verified = 'checksum-file'
 commands = true
 
@@ -859,26 +834,26 @@ verified = 'published'
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package]]
@@ -940,32 +915,32 @@ tag = 'v1.4.0'
 name = 'gifsicle'
 ref = './packages/gifsicle.toml'
 manifest_sha256 = 'caae6c2c2648f3aad8796b5f42b6392983fc48e75d6a6cbea57c3a2be4338e6e'
-version = '1.99'
-tag = 'v1.99'
+version = '1.100'
+tag = 'v1.100'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://www.lcdf.org/gifsicle/gifsicle-1.99.tar.gz'
-sha256 = 'c21a01f670a336f5412b1870e5a6c241252a3408a3e699d216d58bd41011ae06'
+url = 'https://www.lcdf.org/gifsicle/gifsicle-1.100.tar.gz'
+sha256 = 'abc59ee738c8c09d97a5b5e473d00cb43316dbe4af941c4c2840e32ca01df386'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://www.lcdf.org/gifsicle/gifsicle-1.99.tar.gz'
-sha256 = 'c21a01f670a336f5412b1870e5a6c241252a3408a3e699d216d58bd41011ae06'
+url = 'https://www.lcdf.org/gifsicle/gifsicle-1.100.tar.gz'
+sha256 = 'abc59ee738c8c09d97a5b5e473d00cb43316dbe4af941c4c2840e32ca01df386'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://www.lcdf.org/gifsicle/gifsicle-1.99.tar.gz'
-sha256 = 'c21a01f670a336f5412b1870e5a6c241252a3408a3e699d216d58bd41011ae06'
+url = 'https://www.lcdf.org/gifsicle/gifsicle-1.100.tar.gz'
+sha256 = 'abc59ee738c8c09d97a5b5e473d00cb43316dbe4af941c4c2840e32ca01df386'
 verified = 'first-use'
 
 [[package]]
 name = 'git-lfs'
 ref = 'github:git-lfs/git-lfs'
-commit = '32ca766f6fa02c8ba2045a28bd5a78a2af7c32a1'
+commit = '70ab27b7190ed1ff46675cee08bcac90390f5072'
 manifest_sha256 = '8ae4f8efd0cf61ea579a055bdbeadb90a5e0d3f238825f6c8043febc6788c018'
 version = '3.8.1'
 tag = 'v3.8.1'
@@ -992,10 +967,38 @@ sha256 = '67895dd77b63329796bc5efdd47b57f218e1f7b98717ebaf936a8238dbcaec0f'
 verified = 'published'
 
 [[package]]
+name = 'helium'
+ref = './packages/helium.toml'
+manifest_sha256 = '0e0c023eb52987b367e21942550bec43c878761c8915a661e439be1bbb78981f'
+version = '0.23.1.1'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'artifact'
+url = 'https://github.com/imputnet/helium-macos/releases/download/0.23.1.1/helium_0.23.1.1_arm64-macos.dmg'
+sha256 = 'acc5985fa2d15dc6f9605aa994259c58f63f844dbee126b3fdbb1f459c847255'
+verified = 'published'
+version = '0.23.1.1'
+
+[package.platform.linux-amd64-glibc]
+strategy = 'artifact'
+url = 'https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-x86_64_linux.tar.xz'
+sha256 = '2c20396cfabe9d554503f6c754b7d646e015d9f260780b09565efd876c6c579d'
+verified = 'published'
+version = '0.23.1.1'
+
+[package.platform.linux-arm64-glibc]
+strategy = 'artifact'
+url = 'https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-arm64_linux.tar.xz'
+sha256 = 'fbf72c4a0d2b3e19dcd33ef02f2e95865cffaaba8fccd886acdb5aec36653427'
+verified = 'published'
+version = '0.23.1.1'
+
+[[package]]
 name = 'imagemagick'
 ref = './packages/imagemagick.toml'
 manifest_sha256 = 'dafa1a42d27ddba413f442cb61e5f1ac09ada39c48ca5da281ae84aaa1f4d376'
-version = '7.1.2-36'
+version = '7.1.2-38'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -1833,8 +1836,8 @@ verified = 'checksum-file'
 name = 'jpegoptim'
 ref = './packages/jpegoptim.toml'
 manifest_sha256 = '56b4993de1da97f17d5812a7caeee903c28fd574bb66650e35a8d87649cb4915'
-version = '1.5.6'
-tag = 'v1.5.6'
+version = '1.5.7'
+tag = 'v1.5.7'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -1933,7 +1936,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = 'ceca195b9ef85064cd3e4e14727e865e9f1885fe'
+commit = 'c37bac0d2c49cc5fc45a1686c3d8a32dcf92195b'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -1997,28 +2000,28 @@ verified = 'manifest'
 name = 'lazygit'
 ref = './packages/lazygit.toml'
 manifest_sha256 = 'cc927bbbb42456c52ec496797aba9c4d1a42bb8b17b22595eb43fa5acf3fe6f8'
-version = '0.67.0'
-tag = 'v0.67.0'
+version = '0.68.0'
+tag = 'v0.68.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_arm64.tar.gz'
-sha256 = 'aa022063125f758ba32acde9f983d86cf61ed29251bc591e15c663ff9db97f08'
+url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz'
+sha256 = 'fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz'
-sha256 = '0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87'
+url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz'
+sha256 = 'a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_arm64.tar.gz'
-sha256 = '9d526b51c288110f5bf5d799075ba877705d350ca19537d2b8d8a7c8e5c2b1db'
+url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz'
+sha256 = '13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce'
 verified = 'checksum-file'
 commands = true
 
@@ -2174,30 +2177,30 @@ verified = 'published'
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = 'ec493b52c0f128c9d822cb3dc81708950e68b737'
+commit = 'f4ab39e321a34ad7a54ad6ef36ccbe1e37879f5c'
 manifest_sha256 = '2c7999c154ad608bb29beefbfe24aebed04fe008f223bb06d94216a812c8c9c4'
-version = '2026.11.30-ec493b5'
+version = '2026.12.17-f4ab39e'
 tag = 'main'
-tag_commit = 'ec493b52c0f128c9d822cb3dc81708950e68b737'
+tag_commit = 'f4ab39e321a34ad7a54ad6ef36ccbe1e37879f5c'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = 'e1eea9ff4d526e1a68fc2e42f36a6d048d06ab452cd9f41d68da60727e590d6b'
+vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca69'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = 'ec493b52c0f128c9d822cb3dc81708950e68b737'
+commit = 'f4ab39e321a34ad7a54ad6ef36ccbe1e37879f5c'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
-version = '1.27.4'
-tag = 'go1.27.4'
+version = '1.27.5'
+tag = 'go1.27.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz'
-sha256 = '91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4'
+url = 'https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz'
+sha256 = 'fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0'
 verified = 'checksum-file'
 
 [[package]]
@@ -2230,102 +2233,100 @@ sha256 = 'b98f2cc69fd9147fe4d405d859c57504571adec0d3611c3eefd04107c7ac00d0'
 name = 'mole'
 ref = './packages/mole.toml'
 manifest_sha256 = 'b3eab2b99ef01741e7a15eb8138099a633c61409907c5abbdfb39c0ab3b2b5da'
-version = '1.75.0'
-tag = 'V1.75.0'
+version = '1.77.0'
+tag = 'V1.77.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '42a673a8e23ca2b9396b056b6b087dd0463988a5f94ebc2fa4dce5de15ed2609'
+vendor_sha256 = '41c605000a7e6be31a2244b6665b91822440f3d3497265e7aef53a2e9230a698'
 
 [[package.dep]]
 name = 'go'
 ref = './packages/go.toml'
 manifest_sha256 = '4e86afdeda4063d8c7cc15bedb7857112496c03e8608295229e30bd61a6dd9d8'
-version = '1.26.11'
-tag = 'go1.26.11'
+version = '1.26.12'
+tag = 'go1.26.12'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.26.11.darwin-arm64.tar.gz'
-sha256 = 'e3a42e67a7a8acf450ebada2b074c7ca863000ca514907b7185b45e8f5cdff57'
+url = 'https://dl.google.com/go/go1.26.12.darwin-arm64.tar.gz'
+sha256 = '8b4ad658d0e26c675a8ea1577dd19720e0abaa71d1b74745fb780e271889674d'
 verified = 'checksum-file'
 
 [[package]]
 name = 'neru'
-ref = 'github:y3owk1n/neru#neru-main'
-commit = 'f48c3032f98c6a5859776a81b807db3dd1f5cc0f'
-manifest_sha256 = '67c24f88a5334434846662ce04a41e7c6dbb414ee27a89ec7e717a43213514a1'
-version = '2026.12.06-f48c303'
-tag = 'main'
-tag_commit = 'f48c3032f98c6a5859776a81b807db3dd1f5cc0f'
+ref = './packages/neru.toml'
+manifest_sha256 = 'cfcde1c12b93adba27ac36107ac096b9c5d5a6e54d5f500a2f7a91d447fc22e1'
+version = '2026.12.17-15320f9'
+tag = 'feat/yomi-ocr'
+tag_commit = '15320f9c4c0f255ece320454432d96271b80e503'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '7b97c76e300bba099ec3e7046d7b33936ae78d00450dfda87703d0a70736f687'
+vendor_sha256 = '2d170b3278e6d96b6c2ea4ed7a8a60224ac897560493bc049e430114a467fc74'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = '7b97c76e300bba099ec3e7046d7b33936ae78d00450dfda87703d0a70736f687'
+vendor_sha256 = '2d170b3278e6d96b6c2ea4ed7a8a60224ac897560493bc049e430114a467fc74'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = '7b97c76e300bba099ec3e7046d7b33936ae78d00450dfda87703d0a70736f687'
+vendor_sha256 = '2d170b3278e6d96b6c2ea4ed7a8a60224ac897560493bc049e430114a467fc74'
 
 [[package.dep]]
 name = 'go'
-ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = 'f48c3032f98c6a5859776a81b807db3dd1f5cc0f'
-manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
-version = '1.27.4'
-tag = 'go1.27.4'
+ref = './packages/go.toml'
+manifest_sha256 = '4e86afdeda4063d8c7cc15bedb7857112496c03e8608295229e30bd61a6dd9d8'
+version = '1.27.5'
+tag = 'go1.27.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz'
-sha256 = '91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4'
+url = 'https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz'
+sha256 = 'fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz'
-sha256 = '7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840'
+url = 'https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz'
+sha256 = '174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-arm64.tar.gz'
-sha256 = '3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92'
+url = 'https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz'
+sha256 = '6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb'
 verified = 'checksum-file'
 
 [[package]]
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.04-9ac77ca'
+version = '2026.12.17-8512120'
 tag = 'nightly'
-tag_commit = '9ac77ca7017c81c54ef9107e55445da912d210ff'
+tag_commit = '851212006c86d22273e83c887e656c32b72ad741'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = 'a6340c33c898d1c034500f1698bde4f205e671ae35880195e3dd3f40a2abf2b1'
+sha256 = '66bbd8de0f39468b7fdf4eaffb29c4a0274ecc42327e320fe789d82b6335c215'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = 'dee486e671a1b3d08598209e995a886534c41982e6bc36838f5a468446d3bf63'
+sha256 = 'f7c19367dde8700fbed774318fd063397902e6ea0b9d0447d777ec7a872e2e0c'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = '01f94d36a299d4ee515383b397941f611929bd3c94680058970e67af6e4e8b71'
+sha256 = 'd38ab28b63a2d05bd0afcefaf7bccdd25933e1314c0e1eea7393d6a9b37bc6e0'
 verified = 'published'
 
 [[package]]
@@ -3941,65 +3942,65 @@ vendor_sha256 = '62fc7f6aa5bf2da521ef14c26b703fe3367f7dd7a1023cff97104216eb30fe6
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package]]
 name = 'rex'
 ref = './packages/rex.toml'
 manifest_sha256 = 'e012882653e5ae9f2a26739a61ef95c964030b5761437e54c238c94fd25d273f'
-version = '1.0.0+2275'
+version = '1.0.1+2429'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.0-2275.dmg'
-sha256 = 'c34b74e98ccdbeb318945534f23cb49330d9a45a3ec4d7e5d71f5db12479ab62'
+url = 'https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.1-2429.dmg'
+sha256 = 'cc238bab7283b756937d3af2b960f61fd894b4ac36c20d9b585e3a0cc0c07f05'
 verified = 'first-use'
 commands = true
 
@@ -4093,9 +4094,9 @@ strategy = 'build'
 name = 'skills-caveman'
 ref = './packages/skills-caveman.toml'
 manifest_sha256 = 'b537c338347eeb91180d1e710d8001df8043f5cf13ddcffb8762a65d840f2715'
-version = '2026.12.05-c1b12c1'
+version = '2026.12.08-c5fea1e'
 tag = 'main'
-tag_commit = 'c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4'
+tag_commit = 'c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4111,9 +4112,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f14e9e0ad27c8f08839e713b96fadd53b11a7d4c53e662980666d0dcfd6c310e'
-version = '2026.12.05-ab87fbc'
+version = '2026.12.16-21fd23b'
 tag = 'main'
-tag_commit = 'ab87fbc2134ca71833bfb23e44ac4cb398960053'
+tag_commit = '21fd23b108e61ccfbc99f48a07a3168dbec8e052'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4129,9 +4130,9 @@ strategy = 'build'
 name = 'skills-emil'
 ref = './packages/skills-emil.toml'
 manifest_sha256 = '088a5cf1c5645235c33a1dd2a1d6aa9d2377dc8ed319c13ff4ff23d7b2e72119'
-version = '2026.12.02-f2a50de'
+version = '2026.12.17-ea0f5d8'
 tag = 'main'
-tag_commit = 'f2a50de0df80919bea4a498af1c7d2b38bce5ebf'
+tag_commit = 'ea0f5d899893ac08b4ca2e6d7742366844f86882'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4147,9 +4148,9 @@ strategy = 'build'
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
 manifest_sha256 = '47b97bec9d729d06e1bd8b68840066f11a00b79bb0258ad157b8907d11c122d1'
-version = '2026.12.02-5baae5b'
+version = '2026.12.15-63e973e'
 tag = 'main'
-tag_commit = '5baae5b03687d64174fee6506d392726a5a6d8f4'
+tag_commit = '63e973e12d9bac2f69f10a7cda2bec2fbd399c5a'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4165,9 +4166,27 @@ strategy = 'build'
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.05-28ec0d7'
+version = '2026.12.16-a934a52'
 tag = 'main'
-tag_commit = '28ec0d7ad085fac9a03605318684cc8faa29917b'
+tag_commit = 'a934a52d241f9c6648a153680ea52bd13eb924a1'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'build'
+
+[package.platform.linux-amd64-glibc]
+strategy = 'build'
+
+[package.platform.linux-arm64-glibc]
+strategy = 'build'
+
+[[package]]
+name = 'skills-vercel'
+ref = './packages/skills-vercel.toml'
+manifest_sha256 = '3c97419c9799062d87ad2f01119d5a1da0661a5f3ed1d26304a719a9cd7ae0b0'
+version = '2026.12.11-18e8440'
+tag = 'main'
+tag_commit = '18e8440f8e9eebe072fe1617bf19af957e942a97'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4182,7 +4201,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = 'e122fc94e6ff8ba1c121d4beaacfaf8f941adea3'
+commit = '00fce188a0326ec95b39a764206bc6ea9fa22766'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
@@ -4212,58 +4231,58 @@ verified = 'sigstore'
 name = 'starship'
 ref = './packages/starship.toml'
 manifest_sha256 = '7a5da54c5750b7c51ecc13eb23c5bdfcf3ea2915c70a1bfe9f22418d5c01b891'
-version = '1.27.0'
-tag = 'v1.27.0'
+version = '1.28.0'
+tag = 'v1.28.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-apple-darwin.tar.gz'
-sha256 = '5362da8cb2928f98f3ce0ffda697cf0f8de70081db000dae316d6d3a404f6cf0'
+url = 'https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz'
+sha256 = '216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-gnu.tar.gz'
-sha256 = '3b94758850901717eb36aa1b53f8492c1322506ec6d41273bc6151e79ed8e4a1'
+url = 'https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-gnu.tar.gz'
+sha256 = '354eb37cf2e7ccbaead900d07e7b2f20e3e981ad0b2e6ea1390572fc5cb1d136'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz'
-sha256 = '341f5cbf24699fa0b27ec88965ad25f862ea09e15d35a543fd6ffdff1d2aa00d'
+url = 'https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz'
+sha256 = 'd29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499'
 verified = 'checksum-file'
 commands = true
 
 [[package]]
 name = 'stripe-cli'
 ref = 'github:stripe/stripe-cli'
-commit = '7ddb7a644c125c40adf8474d47e0b4bb7156e894'
+commit = 'ebe30959c096f3f57c2969c6af1efc81f56e8774'
 manifest_sha256 = 'a1f28c24ef1e91ac3473c88a3cb28701a1706ba4c39c75984e6bc89727d1e047'
-version = '1.56.0'
-tag = 'v1.56.0'
+version = '1.56.4'
+tag = 'v1.56.4'
 inferred = true
 manifest = "[package]\nname = \"stripe-cli\"\nhomepage = \"https://github.com/stripe/stripe-cli\"\n\n[version]\nfrom = \"github-releases\"\nrepo = \"stripe/stripe-cli\"\nstrip_prefix = \"v\"\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.0/stripe_1.56.0_mac-os_arm64.tar.gz'
-sha256 = '655c4cf90b99c4aa79175c3ee1a9b59f478b7b74cb57052a5b0c829db7c7e9e7'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_mac-os_arm64.tar.gz'
+sha256 = '01aabb110cf1e3e547cf3f35e0c332a4a2e7df469775c3c52628adcae4bf5f2a'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.0/stripe_1.56.0_linux_x86_64.tar.gz'
-sha256 = '85c1508970251f7d0e99938e3d76a05fb85c6cf7d81237c2e7eb4f13cf2cc367'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_linux_x86_64.tar.gz'
+sha256 = 'd0e3f0d3dcdd079cf5aa50358bac476da40d990b52b33bde7c714ee876abac2b'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.0/stripe_1.56.0_linux_arm64.tar.gz'
-sha256 = 'a79edc6544a4fc22cd67cd1934ef6c6dc1b17f661d40e7284fa4f18dbdfdeb43'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_linux_arm64.tar.gz'
+sha256 = 'a7966622ed19969ba999fbac08b9a510b5a52cb36e2a8a7c7bb97b23b7174a33'
 verified = 'checksum-file'
 
 [[package]]
@@ -4296,13 +4315,13 @@ verified = 'checksum-file'
 name = 'tailscale-app'
 ref = './packages/tailscale.toml'
 manifest_sha256 = '4201aee4a64a6af359fb98f3070236e360ddfb9e1f92b590577c4a6369b56a0f'
-version = '1.106.4'
+version = '1.106.6'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://pkgs.tailscale.com/stable/Tailscale-1.106.4-macos.pkg'
-sha256 = '0e8ab6ee2a00ac3263e3b8fd4aa4e37fac2dda0ebf4989b69e3daf2e16518c12'
+url = 'https://pkgs.tailscale.com/stable/Tailscale-1.106.6-macos.pkg'
+sha256 = '06b334f84cc785c759c22f456ab76abcca2e13988c53329797540651888ba3db'
 verified = 'first-use'
 
 [[package]]
@@ -4333,7 +4352,7 @@ verified = 'first-use'
 [[package]]
 name = 'tinygo'
 ref = 'github:y3owk1n/fude#.oku/tinygo.toml'
-commit = '561ec78b712b81c837e74b707bf11232504d94f0'
+commit = '0fc887b1562a53693efe58331e7b16ee343b542c'
 manifest_sha256 = '04dabcfad170880f2d1a5a020e7b9b89faa843fb46a4079ad3da5101c6a39542'
 version = '0.43.0'
 tag = 'v0.43.0'
@@ -4361,28 +4380,28 @@ verified = 'published'
 name = 'tree-sitter'
 ref = './packages/tree-sitter.toml'
 manifest_sha256 = '220260409f5ab1ebac7cadf96ce67d26188a02f4f98dd0c62285dd0c45e46ffe'
-version = '0.27.2'
-tag = 'v0.27.2'
+version = '0.27.3'
+tag = 'v0.27.3'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-cli-macos-arm64.zip'
-sha256 = '2f5645377a5f99ce0b019a316a9a2f17457a53d6f494eff437433db69b6fc363'
+url = 'https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-cli-macos-arm64.zip'
+sha256 = '981eac97d0855bf95dec20bcd454537c015a96399efb057072e49c6e939d2212'
 verified = 'published'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-cli-linux-x64.zip'
-sha256 = 'b4233ecc4f0e648d6d8ccc4bac96c00c712ca1a5eb1e0ca7197d29b750bffa6d'
+url = 'https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-cli-linux-x64.zip'
+sha256 = '89ec9033f64b5880b46a15b3cc00c4683ac08f649315b79c88c43a3c65a374d2'
 verified = 'published'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.2/tree-sitter-cli-linux-arm64.zip'
-sha256 = '4598875d129dfef384b3d78da329b766f151c2f827404fb5f3363a135935d0d3'
+url = 'https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-cli-linux-arm64.zip'
+sha256 = '9dae6d93f89b8b436dc117e87b5cc45fbbb425b2188c24b0e70df369eebecc3b'
 verified = 'published'
 commands = true
 
@@ -4427,52 +4446,52 @@ name = 'go'
 ref = 'github:y3owk1n/uts#.oku/go.toml'
 commit = '105bd4cc3fff60157af9c5c94f05ef5531c67695'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
-version = '1.27.4'
-tag = 'go1.27.4'
+version = '1.27.5'
+tag = 'go1.27.5'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz'
-sha256 = '91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4'
+url = 'https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz'
+sha256 = 'fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz'
-sha256 = '7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840'
+url = 'https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz'
+sha256 = '174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://dl.google.com/go/go1.27.4.linux-arm64.tar.gz'
-sha256 = '3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92'
+url = 'https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz'
+sha256 = '6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb'
 verified = 'checksum-file'
 
 [[package]]
 name = 'vhs'
 ref = './packages/vhs.toml'
 manifest_sha256 = 'cdb1a97e9dea6e56fe47737e2d43c540357d9afba95d50e90c74ea01df51d97a'
-version = '2.0.0'
-tag = 'v2.0.0'
+version = '2.0.1'
+tag = 'v2.0.1'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_arm64.tar.gz'
-sha256 = 'a963b55d65031d8afc49fb8bf5093a552c18da23d89ed1769dc7ce93af7c4aa7'
+url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_arm64.tar.gz'
+sha256 = 'fd6ebdca9c4d824926c6eaf1d52c3ab164d47b122bcd155dbcb5bb8d0c5d0438'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_x86_64.tar.gz'
-sha256 = 'd6c9a967824f4e324194c042f40bc692dc8441c0d60028d38ec8cb6f4924293b'
+url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz'
+sha256 = '3924d3e9fc9ae84704171475c4bc3d139a22b292025ed9d1c26dca1bd73ae9f2'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm64.tar.gz'
-sha256 = 'ff115c662a7e725ad8d28680fab8a0a2d88a84d632d080b3aed8291b7c8f7c04'
+url = 'https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz'
+sha256 = '40dd3f91461e95c20193bbec9b76089d1c164638a883e1cc9c83b588036f77a0'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -4529,65 +4548,65 @@ vendor_sha256 = '82e13674de56d0089177cffec31095ae9cf58cfc0d9d18a850e306178f24632
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package]]
 name = 'whatsapp'
 ref = './packages/whatsapp.toml'
 manifest_sha256 = '899c45c2fb9ba4689b30e5aa2d93d556606c3cf234030f31f378111ac8ee6b96'
-version = '26.48.23'
+version = '27.1.19'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://web.whatsapp.com/desktop/mac_native/release/?version=2.26.48.23&extension=zip&configuration=Release&branch=master&is_buck=true'
-sha256 = '5e9b9af7ee8f4bc485dbb0831599aec8f4464d4a7584f70d2df30bebcf295f75'
+url = 'https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.19&extension=zip&configuration=Release&branch=master&is_buck=true'
+sha256 = 'd2d84d471009d766f9328c9bea77af9822a93240f74c9d721afc400a088c1f25'
 verified = 'first-use'
 
 [[package]]
@@ -4641,52 +4660,52 @@ vendor_sha256 = 'd7884bc6cf857e81c461caae7f635cf34875a0064c01b0485bb6b53536d47fc
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
 manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.23.5'
-tag = 'v22.23.5'
+version = '22.24.0'
+tag = 'v22.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz'
-sha256 = 'e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
+sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz'
-sha256 = 'c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
+sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz'
-sha256 = '8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3'
+url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
+sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
 verified = 'checksum-file'
 
 [[package]]

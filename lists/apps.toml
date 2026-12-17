@@ -3,6 +3,6 @@
 # Discord has no arm64 Linux build.
 
 [packages]
-brave = "../packages/brave.toml"
 discord = { ref = "../packages/discord.toml", when = [{ os = "darwin" }, { os = "linux", arch = "amd64" }] }
 firefox = "../packages/firefox.toml"
+helium = "../packages/helium.toml"

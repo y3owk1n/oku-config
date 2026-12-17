@@ -1,0 +1,34 @@
+[package]
+name = "helium"
+description = "Chromium-based web browser"
+homepage = "https://helium.computer"
+license = "GPL-3.0"
+
+# Helium updates itself in ~/Applications. oku replaces that copy on the next
+# `oku update` of this package. macOS and Linux are built in their own repos,
+# so each artifact follows its own releases. GitHub reports a sha256 for each
+# file.
+[[artifact]]
+match = { os = "darwin", arch = "arm64" }
+version = { from = "github-releases", repo = "imputnet/helium-macos" }
+url = "https://github.com/imputnet/helium-macos/releases/download/{{tag}}/helium_{{version}}_arm64-macos.dmg"
+app = ["Helium.app"]
+
+# The tarball is the portable build. helium-wrapper is the launcher script,
+# which finds the rest of the files next to itself. There is no chrome-sandbox,
+# so Helium uses the user namespace sandbox, which a current kernel allows.
+[[artifact]]
+match = { os = "linux", arch = "arm64" }
+version = { from = "github-releases", repo = "imputnet/helium-linux" }
+url = "https://github.com/imputnet/helium-linux/releases/download/{{tag}}/helium-{{version}}-arm64_linux.tar.xz"
+strip = 1
+bin = [{ name = "helium", path = "helium-wrapper" }]
+app = [{ path = "helium-wrapper", name = "Helium", icon = "product_logo_256.png" }]
+
+[[artifact]]
+match = { os = "linux", arch = "amd64" }
+version = { from = "github-releases", repo = "imputnet/helium-linux" }
+url = "https://github.com/imputnet/helium-linux/releases/download/{{tag}}/helium-{{version}}-x86_64_linux.tar.xz"
+strip = 1
+bin = [{ name = "helium", path = "helium-wrapper" }]
+app = [{ path = "helium-wrapper", name = "Helium", icon = "product_logo_256.png" }]

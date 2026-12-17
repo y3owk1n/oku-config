@@ -14,7 +14,6 @@
 hyper - f : @open("finder")
 hyper - b : @open("safari")
 # hyper - b : @open("helium")
-# hyper - b : @open("Brave Browser")
 # hyper - b : @open("firefox")
 hyper - t : @open("Rex")
 hyper - n : @open("notes")
