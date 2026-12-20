@@ -3,8 +3,8 @@ name = "karabiner-driver"
 description = "Karabiner's virtual keyboard driver and its daemon, which kanata needs on macOS"
 homepage = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice"
 
-# kanata before v1.13.0 speaks protocol 5, which only driver 6.x serves.
-# Move to v8.0.0 together with kanata v1.13.0.
+# Keep this at the driver version kanata's macOS release notes support
+# (v6.2.0 as of kanata v1.13.0).
 [version]
 value = "6.2.0"
 

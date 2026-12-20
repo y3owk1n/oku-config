@@ -107,28 +107,28 @@ commands = true
 name = 'atuin'
 ref = './packages/atuin.toml'
 manifest_sha256 = '7c90e9c1e0f945008cebd35931706479f6238c65581adf9bbc2c5f23caebe902'
-version = '18.28.0'
-tag = 'v18.28.0'
+version = '18.29.0'
+tag = 'v18.29.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz'
-sha256 = '5cd735f8522a202249b371707dab09bd78669c557fac6c31360878fe7a861c34'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz'
+sha256 = '229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz'
-sha256 = 'f497f5c9af88c45f2015683330d292939ede572283f86b11bf97102d221e0119'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-musl.tar.gz'
+sha256 = '69b19c4b4eed11dcea413d1b43364cb0b31b649b9fc82ebd16d55b1f7e03eb74'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz'
-sha256 = '8848770807b2a9916d644ab84353f6f897b00ed5f9607d9c06b00d24d48621ba'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-musl.tar.gz'
+sha256 = '1bd68ef35b39188d004664b5a66227f7fe2c73b599fdf5b4dfca0589fccd7b3c'
 verified = 'checksum-file'
 commands = true
 
@@ -279,26 +279,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package]]
@@ -328,25 +328,25 @@ verified = 'published'
 name = 'claude-code'
 ref = './packages/claude-code.toml'
 manifest_sha256 = '1b9285b5b755fe2cf571042fcd0a46c0f3fb4de4b3198c9c3a896a78a200498a'
-version = '2.1.352'
+version = '2.1.353'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.352/darwin-arm64/claude'
-sha256 = '366bea1a9845844a54b928f99fb746a1c1924c3eaceac684b9f601e7a65d5148'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.353/darwin-arm64/claude'
+sha256 = 'c4b5965ddbc5a048f030e4a4ffc7afe572c85de113ecaf26f1ed1dbe2b125de5'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.352/linux-x64/claude'
-sha256 = '8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.353/linux-x64/claude'
+sha256 = '6c8bbf41f69362e84ab62bfc261cd6d191de8c8c004fe4c4a93774e4c08df399'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.352/linux-arm64/claude'
-sha256 = 'c8cb45c2b0d99c8ff8c8d5c82bee3164a367da500de74635afb656278edf8588'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.353/linux-arm64/claude'
+sha256 = 'c0a351036fc325af165946ea617f801764388bfa24adf211f778fcbcefb5b75c'
 verified = 'first-use'
 
 [[package]]
@@ -395,22 +395,22 @@ verified = 'published'
 name = 'discord'
 ref = './packages/discord.toml'
 manifest_sha256 = '5bdd325fd3556b3a92c8a9e4b1a46d4e8dd39cf0694d0889e99d5af457f97daf'
-version = '0.0.428'
+version = '0.0.429'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/Discord.dmg'
-sha256 = '92431823cde84657fbc8259e4c205b12473d72146134d00a06d111db5ad6cb0b'
+url = 'https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/Discord.dmg'
+sha256 = '7372306e80395be681a387b18c6d41d6ee27e631d7172081a455ce7688fdf576'
 verified = 'first-use'
-version = '0.0.428'
+version = '0.0.429'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.175/Discord.tar.gz'
-sha256 = '0fae5dd5402bf49fde03ee81dd6ae0188ed7b8e80073daa5937028b4e24aa117'
+url = 'https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.176/Discord.tar.gz'
+sha256 = 'f54b02eb9b7778a4d7a4524ab7729f61ed3549a856f3e86333012d4456ce4dfc'
 verified = 'first-use'
-version = '1.0.175'
+version = '1.0.176'
 
 [[package]]
 name = 'eza'
@@ -750,7 +750,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'fzf'
 ref = 'github:junegunn/fzf'
-commit = '5d312265f353812de3ae41fb04477c11cca380ca'
+commit = '9438a918fbdefe05b1ead1fcfe598d906c3011f1'
 manifest_sha256 = 'faeb904b44161238caefcffb88c80fa6f790053860ba757580a7ec433e0e42d2'
 version = '0.76.0'
 tag = 'v0.76.0'
@@ -970,29 +970,29 @@ verified = 'published'
 name = 'helium'
 ref = './packages/helium.toml'
 manifest_sha256 = '0e0c023eb52987b367e21942550bec43c878761c8915a661e439be1bbb78981f'
-version = '0.23.3.1'
+version = '0.23.4.1'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/imputnet/helium-macos/releases/download/0.23.3.1/helium_0.23.3.1_arm64-macos.dmg'
-sha256 = '25379b7dbb9165b1a64bfb14387316b8562af947b1b7fea3413bbaf7b42e43a9'
+url = 'https://github.com/imputnet/helium-macos/releases/download/0.23.4.1/helium_0.23.4.1_arm64-macos.dmg'
+sha256 = '58cfa73de95d0a0ee843680797baa93819bd82e33dff40a266162f550ef85337'
 verified = 'published'
-version = '0.23.3.1'
+version = '0.23.4.1'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/imputnet/helium-linux/releases/download/0.23.3.1/helium-0.23.3.1-x86_64_linux.tar.xz'
-sha256 = 'e6643a15192e4f545a5d456e1f0e1e3ff770f835864a83186e44cd526bed4263'
+url = 'https://github.com/imputnet/helium-linux/releases/download/0.23.4.1/helium-0.23.4.1-x86_64_linux.tar.xz'
+sha256 = '05ecfa04c5a3297046156afccb72c3962d2108fa46d9566399e03a763d3fd3fa'
 verified = 'published'
-version = '0.23.3.1'
+version = '0.23.4.1'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/imputnet/helium-linux/releases/download/0.23.3.1/helium-0.23.3.1-arm64_linux.tar.xz'
-sha256 = '46788d5e677efd2a4179b58635bdefef7a35cd6d11f497768a65e1b435faf869'
+url = 'https://github.com/imputnet/helium-linux/releases/download/0.23.4.1/helium-0.23.4.1-arm64_linux.tar.xz'
+sha256 = '3a7c85705098e1cf9ec539686e954a7eab4ab1a639402d1f1bd9e52410bb410f'
 verified = 'published'
-version = '0.23.3.1'
+version = '0.23.4.1'
 
 [[package]]
 name = 'imagemagick'
@@ -1056,26 +1056,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1134,26 +1134,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -1176,26 +1176,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -1218,26 +1218,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1270,26 +1270,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1321,26 +1321,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -1441,26 +1441,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1519,26 +1519,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -1561,26 +1561,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -1603,26 +1603,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1655,26 +1655,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1706,26 +1706,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -1869,26 +1869,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -1911,32 +1911,32 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = 'd8b9f14c437d9bb8271e5f60fdacf00344d35e81'
+commit = 'dd3604ae37f8c0790590aa6c61feefb447ee15a5'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -1966,27 +1966,27 @@ verified = 'sigstore'
 [[package]]
 name = 'kanata'
 ref = './packages/kanata.toml'
-manifest_sha256 = '210a9dee3a876755325f434547b935e492371e741edb6d99205b6a0c7338e483'
-version = '1.12.0'
-tag = 'v1.12.0'
+manifest_sha256 = '195cd4401a5f12df1e78d78438a1d365316d7639ecf428398c9f758f3d3eea29'
+version = '1.13.0'
+tag = 'v1.13.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/jtroo/kanata/releases/download/v1.12.0/macos-binaries-arm64.zip'
-sha256 = '839769d189911b5881e11550eaa2039705213fb725865d088f5a2e3a6c10de32'
-verified = 'checksum-file'
+url = 'https://github.com/jtroo/kanata/releases/download/v1.13.0/macos-binaries-arm64.zip'
+sha256 = '8bbf344c05708d2df5d3eb06d9a03758b92e56b97afeb24c3622da8870039407'
+verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/jtroo/kanata/releases/download/v1.12.0/linux-binaries-x64.zip'
-sha256 = '0bedd91567c5d7c54679061baadc37e4f83fb71750003999bc1d11f2c9754f36'
-verified = 'checksum-file'
+url = 'https://github.com/jtroo/kanata/releases/download/v1.13.0/linux-binaries-x64.zip'
+sha256 = '8b8ac0345bf2d4376b41366e4aa6b93dee6ff3af0d98f7a0848941440ecde6ef'
+verified = 'published'
 
 [[package]]
 name = 'karabiner-driver'
 ref = './packages/karabiner-driver.toml'
-manifest_sha256 = '09de3045b2504e52a128550742287c9620cd77dfe625a5e9a64d4848f0f8c0b3'
+manifest_sha256 = 'fddc4d8ae94377870894eb9acb9c6e2398f23727f7fe1ab6c0720dbc4bd91c12'
 version = '6.2.0'
 
 [package.platform]
@@ -2153,35 +2153,35 @@ verified = 'manifest'
 name = 'marksman'
 ref = './packages/marksman.toml'
 manifest_sha256 = '47a802ac909c5f0c52029abdfe25c8b5e03b60b1e93fa60a26c53b955b4da36f'
-version = '2026-02-08'
+version = '2026-12-18'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman-macos'
-sha256 = '6a801c17b5ac0dba69787c5282b3b3bd416e66c96253fae098d311c6bbd1833b'
+url = 'https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-macos'
+sha256 = 'd4ac666180fa1489ac2a9018e0a767cea07805c0ffcb45890477abb4db66b7ab'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman-linux-x64'
-sha256 = 'be5098e8213219269c47fc0d916a66fa31ce0602ec967475c722260aabf26087'
+url = 'https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-linux-x64'
+sha256 = '17fefa47545f798cea8b92fe28a4a1e12c9bde016035c0f040a9cca363ca2f84'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman-linux-arm64'
-sha256 = 'db8e124527f7f8048e3e6c91821b9c52ef173d92c01e47d221bf1337afd962fb'
+url = 'https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman-linux-arm64'
+sha256 = '63ee15f8e766cdc1dc9546a15755077af7adf02b46777eb3b579e9ad1b79e7d0'
 verified = 'published'
 
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = 'b56210e3114bf17a560974f10bf1da1ca5ad5834'
+commit = '2a923bb79053c4b4c336df791d036c95e8246063'
 manifest_sha256 = '2c7999c154ad608bb29beefbfe24aebed04fe008f223bb06d94216a812c8c9c4'
-version = '2026.12.18-b56210e'
+version = '2026.12.20-2a923bb'
 tag = 'main'
-tag_commit = 'b56210e3114bf17a560974f10bf1da1ca5ad5834'
+tag_commit = '2a923bb79053c4b4c336df791d036c95e8246063'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2191,7 +2191,7 @@ vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca6
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = 'b56210e3114bf17a560974f10bf1da1ca5ad5834'
+commit = '2a923bb79053c4b4c336df791d036c95e8246063'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2258,11 +2258,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '6bbffee8d2a49eea0b859809155f4a7bb4ff4d9c'
+commit = 'b89e9e797d8404d7b8a3dce620e13c52b44de8d4'
 manifest_sha256 = 'aa1f1bbbd5cd57870d50b8a6516c76738b4ab3c9dd371043823898cc0aed2ab5'
-version = '2026.12.18-6bbffee'
+version = '2026.12.19-b89e9e7'
 tag = 'main'
-tag_commit = '6bbffee8d2a49eea0b859809155f4a7bb4ff4d9c'
+tag_commit = 'b89e9e797d8404d7b8a3dce620e13c52b44de8d4'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2280,7 +2280,7 @@ vendor_sha256 = '29c4ab3cda2b869dfb61e4fe9b6d7cfd8e82e2155a5c7257c90365867e29e3f
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '6bbffee8d2a49eea0b859809155f4a7bb4ff4d9c'
+commit = 'b89e9e797d8404d7b8a3dce620e13c52b44de8d4'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2308,27 +2308,27 @@ verified = 'checksum-file'
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.18-692c6f8'
+version = '2026.12.20-bd1947b'
 tag = 'nightly'
-tag_commit = '692c6f8ffc29e80e5a5fed88bbfc42f2e97a0037'
+tag_commit = 'bd1947bf2da9adfdb07623fd045033315222d683'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = '501caf2e622f62844d13e7535fa43cb2c558cdca4bb0221493bbaeb7228ced7b'
+sha256 = 'ea207cc975cdc0ffc39989f31ef7c1e4d0670787b5d04125523b4697b615a47d'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = 'cd785d6901bce33b4cd6a5040b8c422a50088fc81cce672815cfe951a489066c'
+sha256 = 'f9da70350a9d0362da6b465b9a4f98d801accf72abad93dbb63fad9a43648b35'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = 'a43177c52b677a873e108ae0b94c35164e95aadb7e843895e686dd6aa1b23379'
+sha256 = '79529354351e59f2b9464afd925a3b86c2447effe592751b35d782b20c83dacf'
 verified = 'published'
 
 [[package]]
@@ -2467,26 +2467,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -2536,26 +2536,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -2587,26 +2587,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -2741,26 +2741,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep.dep]]
@@ -2870,26 +2870,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep.dep]]
@@ -2990,26 +2990,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -3068,26 +3068,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -3110,26 +3110,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -3152,26 +3152,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -3195,26 +3195,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -3238,26 +3238,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -3289,26 +3289,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -3443,26 +3443,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep.dep]]
@@ -3572,26 +3572,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep.dep]]
@@ -3692,26 +3692,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -3770,26 +3770,26 @@ verified = 'first-use'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -3812,26 +3812,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep.dep]]
@@ -3854,26 +3854,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.dep.platform]
 [package.dep.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -3897,26 +3897,26 @@ strategy = 'build'
 name = 'cmake'
 ref = './packages/cmake.toml'
 manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
-version = '4.5.1'
-tag = 'v4.5.1'
+version = '4.5.2'
+tag = 'v4.5.2'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz'
-sha256 = 'e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz'
+sha256 = '55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz'
-sha256 = '83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz'
+sha256 = '0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a'
 verified = 'checksum-file'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz'
-sha256 = '3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536'
+url = 'https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz'
+sha256 = '293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553'
 verified = 'checksum-file'
 
 [[package]]
@@ -4114,9 +4114,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f14e9e0ad27c8f08839e713b96fadd53b11a7d4c53e662980666d0dcfd6c310e'
-version = '2026.12.18-6ddd435'
+version = '2026.12.20-6e5454d'
 tag = 'main'
-tag_commit = '6ddd43568b1b1629fa4a51a7e834324e8fae88eb'
+tag_commit = '6e5454d3122958dd6a90e7299668a37cf2440ec3'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4150,9 +4150,9 @@ strategy = 'build'
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
 manifest_sha256 = '47b97bec9d729d06e1bd8b68840066f11a00b79bb0258ad157b8907d11c122d1'
-version = '2026.12.17-7b74130'
+version = '2026.12.19-f95cf3b'
 tag = 'main'
-tag_commit = '7b74130f899bf71303eb177470d6a0b116a6038c'
+tag_commit = 'f95cf3bbeb2991b7ca69cf5c3225af8c079335b4'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4168,9 +4168,9 @@ strategy = 'build'
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.17-b19754f'
+version = '2026.12.18-b37b8de'
 tag = 'main'
-tag_commit = 'b19754fa65a9b47d361d1c4c3d4167505fdaf41c'
+tag_commit = 'b37b8de86abf8da35698ac8a0249118959330ed6'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4203,7 +4203,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = '00fce188a0326ec95b39a764206bc6ea9fa22766'
+commit = '0acf1154f793361270a3833435984457e333af73'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
@@ -4261,30 +4261,30 @@ commands = true
 [[package]]
 name = 'stripe-cli'
 ref = 'github:stripe/stripe-cli'
-commit = '106268882ff683f42c6ab5b40004fd9a58870b4c'
+commit = '019e10d3b931c95972519e136a0433ffae13b95f'
 manifest_sha256 = 'a1f28c24ef1e91ac3473c88a3cb28701a1706ba4c39c75984e6bc89727d1e047'
-version = '1.56.4'
-tag = 'v1.56.4'
+version = '1.57.0'
+tag = 'v1.57.0'
 inferred = true
 manifest = "[package]\nname = \"stripe-cli\"\nhomepage = \"https://github.com/stripe/stripe-cli\"\n\n[version]\nfrom = \"github-releases\"\nrepo = \"stripe/stripe-cli\"\nstrip_prefix = \"v\"\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"amd64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_x86_64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_linux_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-linux-checksums.txt\"\nbin = [\"stripe\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"arm64\" }\nurl = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe_{{version}}_mac-os_arm64.tar.gz\"\nsha256_url = \"https://github.com/stripe/stripe-cli/releases/download/{{tag}}/stripe-mac-checksums.txt\"\nbin = [\"stripe\"]\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_mac-os_arm64.tar.gz'
-sha256 = '01aabb110cf1e3e547cf3f35e0c332a4a2e7df469775c3c52628adcae4bf5f2a'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_mac-os_arm64.tar.gz'
+sha256 = '6377e58641b13b87eb4b7679d7d5e53aed95c3ba655deb909ae92ce12372508d'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_linux_x86_64.tar.gz'
-sha256 = 'd0e3f0d3dcdd079cf5aa50358bac476da40d990b52b33bde7c714ee876abac2b'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_linux_x86_64.tar.gz'
+sha256 = '6928521fa1cdffa49948c4aafc56283642b0d8b822ce75db1023686dc6a22458'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_linux_arm64.tar.gz'
-sha256 = 'a7966622ed19969ba999fbac08b9a510b5a52cb36e2a8a7c7bb97b23b7174a33'
+url = 'https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_linux_arm64.tar.gz'
+sha256 = 'ca62c672585caed4e2c39252ccbc8b9b31b43533e21d946f305ccc33d6d7cffd'
 verified = 'checksum-file'
 
 [[package]]
@@ -4424,11 +4424,11 @@ verified = 'published'
 [[package]]
 name = 'uts'
 ref = 'github:y3owk1n/uts#uts-main'
-commit = '105bd4cc3fff60157af9c5c94f05ef5531c67695'
+commit = '06a5a7b61bade78d673a26ee498d8f2c4affa178'
 manifest_sha256 = '7b2c97b713d0483ee76a36599d1134c2b3a11d983628ef58a5c5d7a5adc77f57'
-version = '2026.12.03-105bd4c'
+version = '2026.12.20-06a5a7b'
 tag = 'main'
-tag_commit = '105bd4cc3fff60157af9c5c94f05ef5531c67695'
+tag_commit = '06a5a7b61bade78d673a26ee498d8f2c4affa178'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4446,7 +4446,7 @@ vendor_sha256 = '64fe64b674862bc08235b1e067b9d87224d9cd4c53c138cca80faa0d3fecaa4
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/uts#.oku/go.toml'
-commit = '105bd4cc3fff60157af9c5c94f05ef5531c67695'
+commit = '06a5a7b61bade78d673a26ee498d8f2c4affa178'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
