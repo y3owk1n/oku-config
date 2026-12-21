@@ -1966,7 +1966,7 @@ verified = 'sigstore'
 [[package]]
 name = 'kanata'
 ref = './packages/kanata.toml'
-manifest_sha256 = '195cd4401a5f12df1e78d78438a1d365316d7639ecf428398c9f758f3d3eea29'
+manifest_sha256 = '70eeced58de3471d91f8ae0f496819f8b099046e6c928752f2484aff75ef3df7'
 version = '1.13.0'
 tag = 'v1.13.0'
 
@@ -1986,14 +1986,14 @@ verified = 'published'
 [[package]]
 name = 'karabiner-driver'
 ref = './packages/karabiner-driver.toml'
-manifest_sha256 = 'fddc4d8ae94377870894eb9acb9c6e2398f23727f7fe1ab6c0720dbc4bd91c12'
-version = '6.2.0'
+manifest_sha256 = '18eabbb0832e914a6b6224edf1226c9c2390d7de5406ab7d72afdc70a02d0738'
+version = '8.0.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/releases/download/v6.2.0/Karabiner-DriverKit-VirtualHIDDevice-6.2.0.pkg'
-sha256 = '9e8c46239f0748161241e42444857901224e5c82f5b58a1731df4c70bf0736a8'
+url = 'https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/releases/download/v8.0.0/Karabiner-DriverKit-VirtualHIDDevice-8.0.0.pkg'
+sha256 = '0d412ea49613b70a981d816461dc3019b84a9659fde0a156939697283a61a7ac'
 verified = 'manifest'
 
 [[package]]

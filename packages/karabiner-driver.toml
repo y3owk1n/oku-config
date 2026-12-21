@@ -3,15 +3,16 @@ name = "karabiner-driver"
 description = "Karabiner's virtual keyboard driver and its daemon, which kanata needs on macOS"
 homepage = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice"
 
-# Keep this at the driver version kanata's macOS release notes support
-# (v6.2.0 as of kanata v1.13.0).
+# kanata v1.13.0 and later speak protocol 7, which needs driver 8.x.
+# Older kanata speaks protocol 5 and needs 6.x. Move together with kanata.
+# Version source is kanata's docs/setup-macos.md (the release notes lag).
 [version]
-value = "6.2.0"
+value = "8.0.0"
 
 [[artifact]]
 match = { os = "darwin" }
 url = "https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice/releases/download/v{{version}}/Karabiner-DriverKit-VirtualHIDDevice-{{version}}.pkg"
-sha256 = "9e8c46239f0748161241e42444857901224e5c82f5b58a1731df4c70bf0736a8"
+sha256 = "0d412ea49613b70a981d816461dc3019b84a9659fde0a156939697283a61a7ac"
 app = ["Payload/Applications/.Karabiner-VirtualHIDDevice-Manager.app"]
 bin = [{ name = "karabiner-vhid-daemon", path = "Payload/Library/Application Support/org.pqrs/Karabiner-DriverKit-VirtualHIDDevice/Applications/Karabiner-VirtualHIDDevice-Daemon.app/Contents/MacOS/Karabiner-VirtualHIDDevice-Daemon" }]
 

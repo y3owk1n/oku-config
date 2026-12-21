@@ -14,8 +14,8 @@ strip_prefix = "v"
 # starts it by hand as before. Upstream builds Linux for x86-64 only.
 # Upstream stopped publishing sha256sums in v1.13.0, so oku checks the
 # digest GitHub publishes for each asset.
-# The macOS release notes name the supported Karabiner driver version. Check
-# them before moving packages/karabiner-driver.toml.
+# kanata's docs/setup-macos.md names the supported Karabiner driver version
+# (v8.0.0 as of v1.13.0). Move packages/karabiner-driver.toml together.
 [[artifact]]
 match = { os = "darwin", arch = "arm64" }
 url = "https://github.com/jtroo/kanata/releases/download/{{tag}}/macos-binaries-arm64.zip"
