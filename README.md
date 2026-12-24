@@ -36,10 +36,10 @@ way or not at all.
    xcode-select --install
    ```
 
-   Then install oku. The nightly build has everything this config uses:
+   Then install oku, 0.19.0 or newer:
 
    ```sh
-   curl -fsSL https://raw.githubusercontent.com/y3owk1n/oku/main/install.sh | OKU_VERSION=nightly sh
+   curl -fsSL https://raw.githubusercontent.com/y3owk1n/oku/main/install.sh | sh
    ```
 
    Add the hook line it prints to the shell startup file, and open a new shell.
