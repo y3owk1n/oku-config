@@ -328,45 +328,45 @@ verified = 'published'
 name = 'claude-code'
 ref = './packages/claude-code.toml'
 manifest_sha256 = '1b9285b5b755fe2cf571042fcd0a46c0f3fb4de4b3198c9c3a896a78a200498a'
-version = '2.1.353'
+version = '2.1.358'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.353/darwin-arm64/claude'
-sha256 = 'c4b5965ddbc5a048f030e4a4ffc7afe572c85de113ecaf26f1ed1dbe2b125de5'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.358/darwin-arm64/claude'
+sha256 = '82c0947e258f28cc8531d6d37fb367f06f2731c9bc06368a54038250c34b8d89'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.353/linux-x64/claude'
-sha256 = '6c8bbf41f69362e84ab62bfc261cd6d191de8c8c004fe4c4a93774e4c08df399'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.358/linux-x64/claude'
+sha256 = 'b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://downloads.claude.ai/claude-code-releases/2.1.353/linux-arm64/claude'
-sha256 = 'c0a351036fc325af165946ea617f801764388bfa24adf211f778fcbcefb5b75c'
+url = 'https://downloads.claude.ai/claude-code-releases/2.1.358/linux-arm64/claude'
+sha256 = '8e28298e689f84b8fbe66f09ecf9acade601a50383a2bf4631bb33dd1c21c401'
 verified = 'first-use'
 
 [[package]]
 name = 'coreutils'
 ref = './packages/coreutils.toml'
 manifest_sha256 = 'de2e3354f5586b2a17628f517eb8efd5b6fbd16bad662dbb00c08bebb8781cd2'
-version = '9.12'
-tag = 'v9.12'
+version = '9.13'
+tag = 'v9.13'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz'
-sha256 = 'a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210'
+url = 'https://ftp.gnu.org/gnu/coreutils/coreutils-9.13.tar.xz'
+sha256 = '10eecd69e248a3c78c8103acbedb28eaa40e8d411f0f2bc779ba1c016daa78f9'
 verified = 'first-use'
 
 [[package]]
 name = 'difftastic'
 ref = 'github:Wilfred/difftastic'
-commit = '73772cae1be347af12d8628220679253bab589d8'
+commit = 'b1c45a0af5a2995accce68c9b70a68aceef7cb06'
 manifest_sha256 = '6f6be2ead2b9ee388a9218c1f131c1a15566e234dac7b6e65b933786219bd38f'
 version = '0.72.0'
 inferred = true
@@ -407,10 +407,10 @@ version = '0.0.429'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.176/Discord.tar.gz'
-sha256 = 'f54b02eb9b7778a4d7a4524ab7729f61ed3549a856f3e86333012d4456ce4dfc'
+url = 'https://stable.dl2.discordapp.net/distro/app/stable/linux/x64/1.0.177/Discord.tar.gz'
+sha256 = '25b8b59c2dfd1acd04282ae5bcebfe6ef3adb626126f06e5ac7f90ffbb5c6d74'
 verified = 'first-use'
-version = '1.0.176'
+version = '1.0.177'
 
 [[package]]
 name = 'eza'
@@ -530,50 +530,50 @@ verified = 'published'
 name = 'firefox'
 ref = './packages/firefox.toml'
 manifest_sha256 = 'a6f57aa3dd145c6d801bca7cf79189f1d7fd03e9f9412e714d60d73efb047829'
-version = '162.0.1'
+version = '162.0.2'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-US/Firefox%20162.0.1.dmg'
-sha256 = 'f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835'
+url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/mac/en-US/Firefox%20162.0.2.dmg'
+sha256 = 'ee89a010cdb8febbc9883fa48b690f5c301971a0ea40050920242a50bacb62e6'
 verified = 'first-use'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/linux-x86_64/en-US/firefox-162.0.1.tar.xz'
-sha256 = '0bba1f8c3c0187f1a1fff7de07ff4eb25a6524eb8ed2de8d638a2eed1e310d1a'
+url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/linux-x86_64/en-US/firefox-162.0.2.tar.xz'
+sha256 = '3d49013a713e8b3d17782bfc691fc1990f8a29b95c6548b6916b9c7a15106a31'
 verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/linux-aarch64/en-US/firefox-162.0.1.tar.xz'
-sha256 = '4e94ed4330ff46b6acbcd89454c65483f8403bb48cb0513d68a017ec62f3d970'
+url = 'https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/linux-aarch64/en-US/firefox-162.0.2.tar.xz'
+sha256 = 'de62283e2f965c2e25a55d51e65842b96da354445abaa22417a1eceee81d5dac'
 verified = 'first-use'
 
 [[package]]
 name = 'fish'
 ref = './packages/fish.toml'
 manifest_sha256 = '2d18094e86e081400f8bb91455042a7433f9952038c754d02f004f38bf8ef97c'
-version = '4.9.3'
+version = '4.10.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.app.zip'
-sha256 = '3619fa92d540ed0dff4816594429290550d21b92226e0523457e5f0242c5e9a8'
+url = 'https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.app.zip'
+sha256 = '4d57140838d1f05701c67bce1282c8dde1fc7d1f6ba5693e9dfe8ac14229ceb1'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-x86_64.tar.xz'
-sha256 = '8f643d10ad1abb0ef7072764c01ceb5cf61b2d373fda400cf60f0bad69b7e095'
+url = 'https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-x86_64.tar.xz'
+sha256 = '94536e26ee0edfc849ca6fa51dd43250365d3f26f17340a1d54af1749c8ffae6'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-aarch64.tar.xz'
-sha256 = '57349f0111728c64b703a84e611aa97ff4d1fa8466385d64e67bd5bc3ffa49fc'
+url = 'https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-aarch64.tar.xz'
+sha256 = '9565abfb3c873a542728ff9a2f9748971c9067d67362f4280fa86ae62502c5d6'
 verified = 'published'
 
 [[package]]
@@ -1936,7 +1936,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = 'dd3604ae37f8c0790590aa6c61feefb447ee15a5'
+commit = '8e5fe4a2dcb7c6c5b2f13f86684fa05410ae25d8'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2177,11 +2177,11 @@ verified = 'published'
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = '2a923bb79053c4b4c336df791d036c95e8246063'
+commit = '367c64000b3b30fdf4db642135f9a10c181c9a97'
 manifest_sha256 = '2c7999c154ad608bb29beefbfe24aebed04fe008f223bb06d94216a812c8c9c4'
-version = '2026.12.20-2a923bb'
+version = '2026.12.24-367c640'
 tag = 'main'
-tag_commit = '2a923bb79053c4b4c336df791d036c95e8246063'
+tag_commit = '367c64000b3b30fdf4db642135f9a10c181c9a97'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2191,7 +2191,7 @@ vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca6
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = '2a923bb79053c4b4c336df791d036c95e8246063'
+commit = '367c64000b3b30fdf4db642135f9a10c181c9a97'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2233,13 +2233,13 @@ sha256 = 'b98f2cc69fd9147fe4d405d859c57504571adec0d3611c3eefd04107c7ac00d0'
 name = 'mole'
 ref = './packages/mole.toml'
 manifest_sha256 = 'b3eab2b99ef01741e7a15eb8138099a633c61409907c5abbdfb39c0ab3b2b5da'
-version = '1.77.0'
-tag = 'V1.77.0'
+version = '1.78.0'
+tag = 'V1.78.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '41c605000a7e6be31a2244b6665b91822440f3d3497265e7aef53a2e9230a698'
+vendor_sha256 = '2fa79955112412c7c4f6eb08f7aa067ab9239eee4d0d79bca60f5debd80a593f'
 
 [[package.dep]]
 name = 'go'
@@ -2258,29 +2258,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = 'b89e9e797d8404d7b8a3dce620e13c52b44de8d4'
+commit = '05384af8fb003ad09f6ca95d368daf090b144fef'
 manifest_sha256 = 'aa1f1bbbd5cd57870d50b8a6516c76738b4ab3c9dd371043823898cc0aed2ab5'
-version = '2026.12.19-b89e9e7'
+version = '2026.12.24-05384af'
 tag = 'main'
-tag_commit = 'b89e9e797d8404d7b8a3dce620e13c52b44de8d4'
+tag_commit = '05384af8fb003ad09f6ca95d368daf090b144fef'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '29c4ab3cda2b869dfb61e4fe9b6d7cfd8e82e2155a5c7257c90365867e29e3ff'
+vendor_sha256 = 'a741016b324ccdd9db4a8ac5ee770abb521d8d5a6adb331633828a4739591859'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = '29c4ab3cda2b869dfb61e4fe9b6d7cfd8e82e2155a5c7257c90365867e29e3ff'
+vendor_sha256 = 'a741016b324ccdd9db4a8ac5ee770abb521d8d5a6adb331633828a4739591859'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = '29c4ab3cda2b869dfb61e4fe9b6d7cfd8e82e2155a5c7257c90365867e29e3ff'
+vendor_sha256 = 'a741016b324ccdd9db4a8ac5ee770abb521d8d5a6adb331633828a4739591859'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = 'b89e9e797d8404d7b8a3dce620e13c52b44de8d4'
+commit = '05384af8fb003ad09f6ca95d368daf090b144fef'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2308,27 +2308,27 @@ verified = 'checksum-file'
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.20-bd1947b'
+version = '2026.12.23-27b9b65'
 tag = 'nightly'
-tag_commit = 'bd1947bf2da9adfdb07623fd045033315222d683'
+tag_commit = '27b9b65f1c35eb4b42a28bf7c8e7f7a421349775'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = 'ea207cc975cdc0ffc39989f31ef7c1e4d0670787b5d04125523b4697b615a47d'
+sha256 = '6b5c1c70063f3783f518b687bbe58208c329fbbcaffefeaf5e5ed6a155058a9c'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = 'f9da70350a9d0362da6b465b9a4f98d801accf72abad93dbb63fad9a43648b35'
+sha256 = '77643ea3205960e026d43a01fae74b1544efe7a5329e5202d7a0a6c10d5a1222'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = '79529354351e59f2b9464afd925a3b86c2447effe592751b35d782b20c83dacf'
+sha256 = '4c6d2e8c841490cbe242017cba143288ec111e78c551ce2669be52f7468ef5d2'
 verified = 'published'
 
 [[package]]
@@ -4078,9 +4078,9 @@ verified = 'published'
 name = 'skills-anthropic'
 ref = './packages/skills-anthropic.toml'
 manifest_sha256 = 'fe187ffaeb5c2bdca53d8a35297f870d2aa5a43b1087cc400af395ec85eb6e65'
-version = '2026.12.04-c82f95b'
+version = '2026.12.22-719bc4d'
 tag = 'main'
-tag_commit = 'c82f95bc9d46711013adb11f692bcd915f559ce0'
+tag_commit = '719bc4d770751e89b8937629f83a2f87bcdef070'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4096,9 +4096,9 @@ strategy = 'build'
 name = 'skills-caveman'
 ref = './packages/skills-caveman.toml'
 manifest_sha256 = 'b537c338347eeb91180d1e710d8001df8043f5cf13ddcffb8762a65d840f2715'
-version = '2026.12.08-c5fea1e'
+version = '2026.12.23-95227c7'
 tag = 'main'
-tag_commit = 'c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97'
+tag_commit = '95227c7c981aa64e97c2398cb3d704e2612fe4b7'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4114,9 +4114,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f14e9e0ad27c8f08839e713b96fadd53b11a7d4c53e662980666d0dcfd6c310e'
-version = '2026.12.20-6e5454d'
+version = '2026.12.24-3f7f415'
 tag = 'main'
-tag_commit = '6e5454d3122958dd6a90e7299668a37cf2440ec3'
+tag_commit = '3f7f415a493a0d5d42c8a178469f0146e8e7f6a1'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4150,9 +4150,9 @@ strategy = 'build'
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
 manifest_sha256 = '47b97bec9d729d06e1bd8b68840066f11a00b79bb0258ad157b8907d11c122d1'
-version = '2026.12.19-f95cf3b'
+version = '2026.12.21-62166b6'
 tag = 'main'
-tag_commit = 'f95cf3bbeb2991b7ca69cf5c3225af8c079335b4'
+tag_commit = '62166b669cc8e4accd4ae9faf8b23e00197fc7e3'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4168,9 +4168,9 @@ strategy = 'build'
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.18-b37b8de'
+version = '2026.12.24-3f0c4ac'
 tag = 'main'
-tag_commit = 'b37b8de86abf8da35698ac8a0249118959330ed6'
+tag_commit = '3f0c4acdb926c227e3d39f500802815f8de261c3'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4203,7 +4203,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = '0acf1154f793361270a3833435984457e333af73'
+commit = '62b7cbeefba567e07f05bcae71acfcb703d6d298'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
@@ -4233,35 +4233,35 @@ verified = 'sigstore'
 name = 'starship'
 ref = './packages/starship.toml'
 manifest_sha256 = '7a5da54c5750b7c51ecc13eb23c5bdfcf3ea2915c70a1bfe9f22418d5c01b891'
-version = '1.28.0'
-tag = 'v1.28.0'
+version = '1.28.1'
+tag = 'v1.28.1'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz'
-sha256 = '216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e'
+url = 'https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz'
+sha256 = '96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-gnu.tar.gz'
-sha256 = '354eb37cf2e7ccbaead900d07e7b2f20e3e981ad0b2e6ea1390572fc5cb1d136'
+url = 'https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz'
+sha256 = '8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz'
-sha256 = 'd29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499'
+url = 'https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz'
+sha256 = 'd75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4'
 verified = 'checksum-file'
 commands = true
 
 [[package]]
 name = 'stripe-cli'
 ref = 'github:stripe/stripe-cli'
-commit = '019e10d3b931c95972519e136a0433ffae13b95f'
+commit = '9d968107d5076530d2c7d50587b96f657323e29a'
 manifest_sha256 = 'a1f28c24ef1e91ac3473c88a3cb28701a1706ba4c39c75984e6bc89727d1e047'
 version = '1.57.0'
 tag = 'v1.57.0'
