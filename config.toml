@@ -1,0 +1,6 @@
+# Settings of oku itself, apart from the lists. oku writes here too.
+
+# A plain `oku gc` also deletes the generations older than this. A rollback
+# cannot go back to those.
+[gc]
+older_than = "30d"

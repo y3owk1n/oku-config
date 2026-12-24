@@ -13,6 +13,7 @@ way or not at all.
 |---|---|
 | `oku.toml` | The lists to include, one per OS under a `when`, the node of the npm packages, my variables, the Forest Ink theme and `[env]` |
 | `oku.lock` | Resolved versions and hashes. oku writes it, change it with oku commands only |
+| `config.toml` | Settings of oku itself, such as how long `oku gc` keeps old generations |
 | `lists/packages.toml` | Packages and fonts for every OS, prebuilt or built from source, grouped by what they are for |
 | `lists/apps.toml` | Desktop apps for more than one OS, written from the Homebrew cask data |
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
