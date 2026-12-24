@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # Program config files that more than one OS gets. What macOS alone gets is in
 # darwin.toml, and Linux in linux.toml. Sources are relative to this file.
 # link: a symlink into this repo, an edit shows at once.

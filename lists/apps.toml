@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # Desktop apps that more than one OS gets. The macOS-only ones are in
 # darwin.toml. The top of each manifest says where its versions come from.
 # Discord has no arm64 Linux build.

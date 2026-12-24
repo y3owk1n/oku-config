@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # Every package and font that more than one OS gets. What macOS alone gets is
 # in darwin.toml.
 # A ref that starts with ../packages/ is a manifest in this repo. A github: ref

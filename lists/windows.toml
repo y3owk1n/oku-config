@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # What Windows alone gets. ../oku.toml includes this list under
 # when = { os = "windows" }.
 

@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # Agent skills, the global instructions file and the quick agent.
 # The steps to add or update a skill: ../files/skills/add-skill/SKILL.md
 

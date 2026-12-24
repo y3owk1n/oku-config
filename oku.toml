@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # My machines, described for oku. `oku sync` applies this file and the lists it
 # includes. Nothing here needs root. What does is in bootstrap/.
 

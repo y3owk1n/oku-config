@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # What macOS alone gets. ../oku.toml includes this list under
 # when = { os = "darwin" }, so no entry here needs a when of its own.
 # The defaults tables are in macos.toml.

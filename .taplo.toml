@@ -1,0 +1,11 @@
+# Taplo reads this in place of files/nvim/taplo.toml, so the include is the same.
+include = ["**/*.toml", "**/*.toml.tmpl"]
+
+# The manifests get their schema here and not from a #:schema comment. An edit
+# of a manifest changes its hash, and oku would install the package again.
+[[rule]]
+include = ["packages/*.toml"]
+
+[rule.schema]
+enabled = true
+url = "https://github.com/y3owk1n/oku/releases/latest/download/oku.pkg.schema.json"

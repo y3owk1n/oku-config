@@ -1,3 +1,5 @@
+#:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
+
 # macOS settings of the user. oku writes these through /usr/bin/defaults in
 # user scope. Nothing here needs root. What does is in bootstrap/macos.sh.
 #
