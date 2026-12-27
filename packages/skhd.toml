@@ -27,3 +27,4 @@ app = ["skhd.app"]
 name = "skhd"
 command = "bin/skhd"
 restart = "always"
+interactive = true
