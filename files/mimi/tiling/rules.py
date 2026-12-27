@@ -20,7 +20,10 @@ import sys
 # to a number pads those displays only: "right": {2: 320}.
 PADDING = {"top": 0, "bottom": 0, "left": 0, "right": 0}
 
-def serve(layout):
+COMMANDS = []
+
+
+def serve(layout, commands=None):
     """Run `layout(inp)` for every input the daemon sends, in either mode
     mimi runs a layout: once, for one document on stdin (`layout_mode =
     "oneshot"`, the default), or once per line for as long as stdin stays
@@ -31,6 +34,10 @@ def serve(layout):
     itself instead: it builds the inputs the daemon would, runs itself once
     per display, applies the frames, and exits. That is how a layout is
     used as a one-shot command with tiling off and no daemon running."""
+    # Every layout answers padding, through area(). One that says nothing about
+    # its commands sends no list, and mimi then refuses none.
+    COMMANDS[:] = [] if commands is None else [*commands, "padding"]
+
     if sys.stdin.isatty():
         run_once()
         return
@@ -246,6 +253,8 @@ def write_output(frames, state, focus=None, unmanaged=None, stacks=None, target=
         for number, frame in frames
     ]
     out = {"frames": frames, "state": state}
+    if COMMANDS:
+        out["commands"] = COMMANDS
     if focus is not None:
         out["focus"] = focus
     if unmanaged:

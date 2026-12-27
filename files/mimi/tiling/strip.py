@@ -431,6 +431,17 @@ def main(inp):
                 after=mouse_after(inp),
             )
             return
+    elif event["kind"] == "tab_move":
+        # A tab was dropped among the tabs of a column, its own or another.
+        into = column_of(columns, event["into"])
+        number = event["windows"][0]
+        index = column_of(columns, number)
+        if into is not None and index is not None:
+            target = columns[into]
+            columns[index]["windows"].remove(number)
+            target["windows"].insert(event["index"], number)
+            columns[:] = [c for c in columns if c["windows"]]
+            at = column_of(columns, focused)
     elif option_drag:
         # An option-drag floats the window where it was dropped.
         for number in event.get("windows", []):
@@ -548,4 +559,18 @@ def main(inp):
 
 
 if __name__ == "__main__":
-    serve(main)
+    serve(
+        main,
+        commands=[
+            "focus",
+            "move",
+            "scroll",
+            "consume",
+            "expel",
+            "width",
+            "center",
+            "togglestack",
+            "togglefloat",
+            "togglemax",
+        ],
+    )

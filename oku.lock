@@ -234,7 +234,7 @@ verified = 'published'
 [[package]]
 name = 'binaryen'
 ref = 'github:y3owk1n/fude#.oku/binaryen.toml'
-commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
+commit = '3f81f3ec70b092e55f3eef20dc10ebdc9c5ffe12'
 manifest_sha256 = '0ca832aee0604733c3a3cbb9d002d43c15834de8a87dd4ce640a4a1dddf2302b'
 version = '134.a'
 tag = 'version_134.a'
@@ -701,29 +701,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'fude'
 ref = 'github:y3owk1n/fude#fude-main'
-commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
+commit = '3f81f3ec70b092e55f3eef20dc10ebdc9c5ffe12'
 manifest_sha256 = 'e7b62d128cc51ef76c11fe285a35709985b0b9f3bdad1703bea96cb531698ae0'
-version = '2026.12.26-45e7281'
+version = '2026.12.27-3f81f3e'
 tag = 'main'
-tag_commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
+tag_commit = '3f81f3ec70b092e55f3eef20dc10ebdc9c5ffe12'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = 'e68a721c2da0f4f9ab5719ce9a993146fbcc379bc28d7b713893f9bb39d85237'
+vendor_sha256 = 'f47e814e07704d45864f4fd1054dd919fe74145c168d09ae2745e6a14ca216b0'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = 'e68a721c2da0f4f9ab5719ce9a993146fbcc379bc28d7b713893f9bb39d85237'
+vendor_sha256 = 'f47e814e07704d45864f4fd1054dd919fe74145c168d09ae2745e6a14ca216b0'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = 'e68a721c2da0f4f9ab5719ce9a993146fbcc379bc28d7b713893f9bb39d85237'
+vendor_sha256 = 'f47e814e07704d45864f4fd1054dd919fe74145c168d09ae2745e6a14ca216b0'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/fude#.oku/go.toml'
-commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
+commit = '3f81f3ec70b092e55f3eef20dc10ebdc9c5ffe12'
 manifest_sha256 = '4e86afdeda4063d8c7cc15bedb7857112496c03e8608295229e30bd61a6dd9d8'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -750,7 +750,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'fzf'
 ref = 'github:junegunn/fzf'
-commit = 'd93e5f50dda634a158f4f857a8df397a3e22c4a8'
+commit = 'f344eab223f217f3ab2bad8005c4eedb19a96634'
 manifest_sha256 = 'faeb904b44161238caefcffb88c80fa6f790053860ba757580a7ec433e0e42d2'
 version = '0.76.0'
 tag = 'v0.76.0'
@@ -1936,7 +1936,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = '8615ef2929e2afda8e1feadfade3d60e11e611a5'
+commit = '61ec8f19055355ec9e7cf7b19a30b470d27858ff'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2177,11 +2177,11 @@ verified = 'published'
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = '8ae1f3f6e79c06a72a1778d56bb9b7e49fec2148'
+commit = '0ee472138ee2a5b00077adbb6d57594e3b8b8d71'
 manifest_sha256 = 'b24e855f32d900889ed8075621c6c0f47d3bca5669658dc23b86c91d54841ea5'
-version = '2026.12.26-8ae1f3f'
+version = '2026.12.27-0ee4721'
 tag = 'main'
-tag_commit = '8ae1f3f6e79c06a72a1778d56bb9b7e49fec2148'
+tag_commit = '0ee472138ee2a5b00077adbb6d57594e3b8b8d71'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2191,7 +2191,7 @@ vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca6
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = '8ae1f3f6e79c06a72a1778d56bb9b7e49fec2148'
+commit = '0ee472138ee2a5b00077adbb6d57594e3b8b8d71'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2258,29 +2258,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '86f860e1983f1d4adc805edf40f2285b6926d87b'
+commit = 'efd8da27e7866d21fc41744dea3c4729148a19e9'
 manifest_sha256 = 'fe5a63ab370ac13b789eef1237b29dd3183624add4684cacbc11294f0d57a522'
-version = '2026.12.26-86f860e'
+version = '2026.12.27-efd8da2'
 tag = 'main'
-tag_commit = '86f860e1983f1d4adc805edf40f2285b6926d87b'
+tag_commit = 'efd8da27e7866d21fc41744dea3c4729148a19e9'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = 'b39814120dacdc5f582cea5a06fe040aebc261bbb478755edfac71d66f4097dd'
+vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54edad'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = 'b39814120dacdc5f582cea5a06fe040aebc261bbb478755edfac71d66f4097dd'
+vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54edad'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = 'b39814120dacdc5f582cea5a06fe040aebc261bbb478755edfac71d66f4097dd'
+vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54edad'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '86f860e1983f1d4adc805edf40f2285b6926d87b'
+commit = 'efd8da27e7866d21fc41744dea3c4729148a19e9'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2360,13 +2360,13 @@ verified = 'first-use'
 name = 'orbstack'
 ref = './packages/orbstack.toml'
 manifest_sha256 = '915ec733324f697c7c6f293200751e04e91d24e9f882f74c2435400cb98ee618'
-version = '2.3.1_25428'
+version = '2.3.2_25458'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://cdn-updates.orbstack.dev/arm64/OrbStack_v2.3.1_25428_arm64.dmg'
-sha256 = '468bc1e2912913ab8b231b6698d844adfb0254c8f0cf285ae5642b7402f435c9'
+url = 'https://cdn-updates.orbstack.dev/arm64/OrbStack_v2.3.2_25458_arm64.dmg'
+sha256 = 'e131c9f385f65fa61fcbc73829121f116f788fb774fad2833d01725fd2299ce5'
 verified = 'first-use'
 
 [[package]]
@@ -4203,7 +4203,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = 'b07f3fc764d50379c0f3301f3ebd7abe3abd5f08'
+commit = 'fd3a76f49ccfd6a5caadd1f2414fedc96f366803'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
@@ -4354,7 +4354,7 @@ verified = 'first-use'
 [[package]]
 name = 'tinygo'
 ref = 'github:y3owk1n/fude#.oku/tinygo.toml'
-commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
+commit = '3f81f3ec70b092e55f3eef20dc10ebdc9c5ffe12'
 manifest_sha256 = '04dabcfad170880f2d1a5a020e7b9b89faa843fb46a4079ad3da5101c6a39542'
 version = '0.43.0'
 tag = 'v0.43.0'
