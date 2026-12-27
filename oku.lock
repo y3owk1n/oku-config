@@ -234,7 +234,7 @@ verified = 'published'
 [[package]]
 name = 'binaryen'
 ref = 'github:y3owk1n/fude#.oku/binaryen.toml'
-commit = '3597489e44e036577777de8c5f3f634ed98990d1'
+commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
 manifest_sha256 = '0ca832aee0604733c3a3cbb9d002d43c15834de8a87dd4ce640a4a1dddf2302b'
 version = '134.a'
 tag = 'version_134.a'
@@ -436,7 +436,7 @@ vendor_sha256 = '9e2b544906cef85c54fa15a06960d8d2fa249aa7e65f183bf831d56a39458b4
 name = 'rust'
 ref = './packages/rust.toml'
 manifest_sha256 = '71649119111a90a09672c0315ca6b3e44704ffc9649bfc1c74e02570ad8b42a5'
-version = '1.100.1'
+version = '1.101.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
@@ -652,29 +652,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'friendly'
 ref = 'git+https://git.getfriend.ly/ai/cli'
-commit = '68e36dea1f7484cca6aa40384fe598c21aa7b37a'
-manifest_sha256 = 'be656ed494e6459d129948f54b32a3ec42fa4da0788f3684cf2d9a2fdd9385ff'
-version = '2026.12.17-68e36de'
+commit = 'f56c74d7fb918d2a6d50deff97e408cb72415994'
+manifest_sha256 = 'b32f086a518050f3237a65d4577dc1ea4f1799af35a7200025ab8adcfd89cbf1'
+version = '2026.12.25-f56c74d'
 tag = 'main'
-tag_commit = '68e36dea1f7484cca6aa40384fe598c21aa7b37a'
+tag_commit = 'f56c74d7fb918d2a6d50deff97e408cb72415994'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = 'd6164773eebf1af0b9bd0bbea4cf6d75c21a543bb55c3f3f09158af936b229d9'
+vendor_sha256 = '70c9dc6d8291ccaa1684bf027b22fe2f7089aec4855e1bf15535ab7d70cff78e'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = 'd6164773eebf1af0b9bd0bbea4cf6d75c21a543bb55c3f3f09158af936b229d9'
+vendor_sha256 = '70c9dc6d8291ccaa1684bf027b22fe2f7089aec4855e1bf15535ab7d70cff78e'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = 'd6164773eebf1af0b9bd0bbea4cf6d75c21a543bb55c3f3f09158af936b229d9'
+vendor_sha256 = '70c9dc6d8291ccaa1684bf027b22fe2f7089aec4855e1bf15535ab7d70cff78e'
 
 [[package.dep]]
 name = 'go'
 ref = 'git+https://git.getfriend.ly/ai/cli#.oku/go.toml'
-commit = '68e36dea1f7484cca6aa40384fe598c21aa7b37a'
+commit = 'f56c74d7fb918d2a6d50deff97e408cb72415994'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -701,11 +701,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'fude'
 ref = 'github:y3owk1n/fude#fude-main'
-commit = '3597489e44e036577777de8c5f3f634ed98990d1'
-manifest_sha256 = '66ff60bd58747a7f6a11d5f2db10a376f39b677863725ee8414bc0b8c5bb4b0d'
-version = '2026.12.18-3597489'
+commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
+manifest_sha256 = 'e7b62d128cc51ef76c11fe285a35709985b0b9f3bdad1703bea96cb531698ae0'
+version = '2026.12.26-45e7281'
 tag = 'main'
-tag_commit = '3597489e44e036577777de8c5f3f634ed98990d1'
+tag_commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -723,7 +723,7 @@ vendor_sha256 = 'e68a721c2da0f4f9ab5719ce9a993146fbcc379bc28d7b713893f9bb39d8523
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/fude#.oku/go.toml'
-commit = '3597489e44e036577777de8c5f3f634ed98990d1'
+commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
 manifest_sha256 = '4e86afdeda4063d8c7cc15bedb7857112496c03e8608295229e30bd61a6dd9d8'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -750,7 +750,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'fzf'
 ref = 'github:junegunn/fzf'
-commit = '9438a918fbdefe05b1ead1fcfe598d906c3011f1'
+commit = 'd93e5f50dda634a158f4f857a8df397a3e22c4a8'
 manifest_sha256 = 'faeb904b44161238caefcffb88c80fa6f790053860ba757580a7ec433e0e42d2'
 version = '0.76.0'
 tag = 'v0.76.0'
@@ -998,7 +998,7 @@ version = '0.23.4.1'
 name = 'imagemagick'
 ref = './packages/imagemagick.toml'
 manifest_sha256 = 'dafa1a42d27ddba413f442cb61e5f1ac09ada39c48ca5da281ae84aaa1f4d376'
-version = '7.1.2-38'
+version = '7.1.2-39'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -1936,7 +1936,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = '8e5fe4a2dcb7c6c5b2f13f86684fa05410ae25d8'
+commit = '8615ef2929e2afda8e1feadfade3d60e11e611a5'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2000,28 +2000,28 @@ verified = 'manifest'
 name = 'lazygit'
 ref = './packages/lazygit.toml'
 manifest_sha256 = 'cc927bbbb42456c52ec496797aba9c4d1a42bb8b17b22595eb43fa5acf3fe6f8'
-version = '0.68.0'
-tag = 'v0.68.0'
+version = '0.69.0'
+tag = 'v0.69.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz'
-sha256 = 'fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e'
+url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_arm64.tar.gz'
+sha256 = '244401b25c72483ca2dba9d82d0f1bcc966d8a9447416248e40fcfda02afd71c'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz'
-sha256 = 'a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4'
+url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz'
+sha256 = 'd4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz'
-sha256 = '13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce'
+url = 'https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz'
+sha256 = 'ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93'
 verified = 'checksum-file'
 commands = true
 
@@ -2177,11 +2177,11 @@ verified = 'published'
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = '367c64000b3b30fdf4db642135f9a10c181c9a97'
-manifest_sha256 = '2c7999c154ad608bb29beefbfe24aebed04fe008f223bb06d94216a812c8c9c4'
-version = '2026.12.24-367c640'
+commit = '8ae1f3f6e79c06a72a1778d56bb9b7e49fec2148'
+manifest_sha256 = 'b24e855f32d900889ed8075621c6c0f47d3bca5669658dc23b86c91d54841ea5'
+version = '2026.12.26-8ae1f3f'
 tag = 'main'
-tag_commit = '367c64000b3b30fdf4db642135f9a10c181c9a97'
+tag_commit = '8ae1f3f6e79c06a72a1778d56bb9b7e49fec2148'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2191,7 +2191,7 @@ vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca6
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = '367c64000b3b30fdf4db642135f9a10c181c9a97'
+commit = '8ae1f3f6e79c06a72a1778d56bb9b7e49fec2148'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2258,29 +2258,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '05384af8fb003ad09f6ca95d368daf090b144fef'
-manifest_sha256 = 'aa1f1bbbd5cd57870d50b8a6516c76738b4ab3c9dd371043823898cc0aed2ab5'
-version = '2026.12.24-05384af'
+commit = '86f860e1983f1d4adc805edf40f2285b6926d87b'
+manifest_sha256 = 'fe5a63ab370ac13b789eef1237b29dd3183624add4684cacbc11294f0d57a522'
+version = '2026.12.26-86f860e'
 tag = 'main'
-tag_commit = '05384af8fb003ad09f6ca95d368daf090b144fef'
+tag_commit = '86f860e1983f1d4adc805edf40f2285b6926d87b'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = 'a741016b324ccdd9db4a8ac5ee770abb521d8d5a6adb331633828a4739591859'
+vendor_sha256 = 'b39814120dacdc5f582cea5a06fe040aebc261bbb478755edfac71d66f4097dd'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = 'a741016b324ccdd9db4a8ac5ee770abb521d8d5a6adb331633828a4739591859'
+vendor_sha256 = 'b39814120dacdc5f582cea5a06fe040aebc261bbb478755edfac71d66f4097dd'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = 'a741016b324ccdd9db4a8ac5ee770abb521d8d5a6adb331633828a4739591859'
+vendor_sha256 = 'b39814120dacdc5f582cea5a06fe040aebc261bbb478755edfac71d66f4097dd'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '05384af8fb003ad09f6ca95d368daf090b144fef'
+commit = '86f860e1983f1d4adc805edf40f2285b6926d87b'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2308,27 +2308,27 @@ verified = 'checksum-file'
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.23-27b9b65'
+version = '2026.12.26-fccbf60'
 tag = 'nightly'
-tag_commit = '27b9b65f1c35eb4b42a28bf7c8e7f7a421349775'
+tag_commit = 'fccbf6028b2cb197d295a64d4f968dfe53d0590f'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = '6b5c1c70063f3783f518b687bbe58208c329fbbcaffefeaf5e5ed6a155058a9c'
+sha256 = '45c6a74129426fdbe817b1cff706fb36cf62b42d7ec438ddc736b42665e9c356'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = '77643ea3205960e026d43a01fae74b1544efe7a5329e5202d7a0a6c10d5a1222'
+sha256 = '99416c05c3267e3ca70f4cf5305928b4dd2774f8e8f58199b0bee7df950a7695'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = '4c6d2e8c841490cbe242017cba143288ec111e78c551ce2669be52f7468ef5d2'
+sha256 = 'd5a5e3c2fa782d57462e951498f4b8c4c23f7a83acc295422117e7f7a81fa9f5'
 verified = 'published'
 
 [[package]]
@@ -2360,13 +2360,13 @@ verified = 'first-use'
 name = 'orbstack'
 ref = './packages/orbstack.toml'
 manifest_sha256 = '915ec733324f697c7c6f293200751e04e91d24e9f882f74c2435400cb98ee618'
-version = '2.2.5_21124'
+version = '2.3.1_25428'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://cdn-updates.orbstack.dev/arm64/OrbStack_v2.2.5_21124_arm64.dmg'
-sha256 = 'f2b887d26a21e0a12147eb005297782794b26f461f77c6b9cdfb57f576ad5e6d'
+url = 'https://cdn-updates.orbstack.dev/arm64/OrbStack_v2.3.1_25428_arm64.dmg'
+sha256 = '468bc1e2912913ab8b231b6698d844adfb0254c8f0cf285ae5642b7402f435c9'
 verified = 'first-use'
 
 [[package]]
@@ -2401,7 +2401,7 @@ vendor_sha256 = '54e379e8254c0a9b244e3bc31d1dae84ab2e56eb038cc36ea2d2313ba1b5a64
 name = 'rust'
 ref = './packages/rust.toml'
 manifest_sha256 = '71649119111a90a09672c0315ca6b3e44704ffc9649bfc1c74e02570ad8b42a5'
-version = '1.100.1'
+version = '1.101.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
@@ -3996,13 +3996,13 @@ verified = 'checksum-file'
 name = 'rex'
 ref = './packages/rex.toml'
 manifest_sha256 = 'e012882653e5ae9f2a26739a61ef95c964030b5761437e54c238c94fd25d273f'
-version = '1.0.1+2429'
+version = '1.0.2+2522'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.1-2429.dmg'
-sha256 = 'cc238bab7283b756937d3af2b960f61fd894b4ac36c20d9b585e3a0cc0c07f05'
+url = 'https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.2-2522.dmg'
+sha256 = 'cf0828390391bf631e5b3624ac1f8e7a3936a741164aa8d5bada913a9cec36d4'
 verified = 'first-use'
 commands = true
 
@@ -4063,7 +4063,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'skhd'
 ref = './packages/skhd.toml'
-manifest_sha256 = 'd0e262774664d05952535f01e2123ee26e526c274c9b2bf60ca36a230c7ad499'
+manifest_sha256 = '7d10df90103ca2455118c56a46833c9f8414dacac8da6d567444404d5a772694'
 version = '0.2.4'
 tag = 'v0.2.4'
 
@@ -4132,9 +4132,9 @@ strategy = 'build'
 name = 'skills-emil'
 ref = './packages/skills-emil.toml'
 manifest_sha256 = '088a5cf1c5645235c33a1dd2a1d6aa9d2377dc8ed319c13ff4ff23d7b2e72119'
-version = '2026.12.17-82d613b'
+version = '2026.12.26-3ee2f06'
 tag = 'main'
-tag_commit = '82d613b20ae1ef6e8c1951232d8f8edabf784f95'
+tag_commit = '3ee2f065beba5b627beba0217d79d17b9c2a8423'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4150,9 +4150,9 @@ strategy = 'build'
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
 manifest_sha256 = '47b97bec9d729d06e1bd8b68840066f11a00b79bb0258ad157b8907d11c122d1'
-version = '2026.12.21-62166b6'
+version = '2026.12.24-340e829'
 tag = 'main'
-tag_commit = '62166b669cc8e4accd4ae9faf8b23e00197fc7e3'
+tag_commit = '340e829872be0f85363f0e863ba966bcd5be287f'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4168,9 +4168,9 @@ strategy = 'build'
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.24-3f0c4ac'
+version = '2026.12.25-7d685c2'
 tag = 'main'
-tag_commit = '3f0c4acdb926c227e3d39f500802815f8de261c3'
+tag_commit = '7d685c2bd1f478c9227ccf762c5724d98d15bbcd'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4203,7 +4203,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = '62b7cbeefba567e07f05bcae71acfcb703d6d298'
+commit = 'b07f3fc764d50379c0f3301f3ebd7abe3abd5f08'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
@@ -4354,7 +4354,7 @@ verified = 'first-use'
 [[package]]
 name = 'tinygo'
 ref = 'github:y3owk1n/fude#.oku/tinygo.toml'
-commit = '3597489e44e036577777de8c5f3f634ed98990d1'
+commit = '45e728112afc1e431b9c1efbe48941b840dd82d4'
 manifest_sha256 = '04dabcfad170880f2d1a5a020e7b9b89faa843fb46a4079ad3da5101c6a39542'
 version = '0.43.0'
 tag = 'v0.43.0'
@@ -4424,29 +4424,29 @@ verified = 'published'
 [[package]]
 name = 'uts'
 ref = 'github:y3owk1n/uts#uts-main'
-commit = '06a5a7b61bade78d673a26ee498d8f2c4affa178'
+commit = '04aee9c624eabf98a3583b79fe701c4c4df7edcd'
 manifest_sha256 = '7b2c97b713d0483ee76a36599d1134c2b3a11d983628ef58a5c5d7a5adc77f57'
-version = '2026.12.20-06a5a7b'
+version = '2026.12.26-04aee9c'
 tag = 'main'
-tag_commit = '06a5a7b61bade78d673a26ee498d8f2c4affa178'
+tag_commit = '04aee9c624eabf98a3583b79fe701c4c4df7edcd'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '64fe64b674862bc08235b1e067b9d87224d9cd4c53c138cca80faa0d3fecaa42'
+vendor_sha256 = '839132e98fbe0eace8e4b8d97020fed619d69f1da06270302b94b840c1c9bcf8'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = '64fe64b674862bc08235b1e067b9d87224d9cd4c53c138cca80faa0d3fecaa42'
+vendor_sha256 = '839132e98fbe0eace8e4b8d97020fed619d69f1da06270302b94b840c1c9bcf8'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = '64fe64b674862bc08235b1e067b9d87224d9cd4c53c138cca80faa0d3fecaa42'
+vendor_sha256 = '839132e98fbe0eace8e4b8d97020fed619d69f1da06270302b94b840c1c9bcf8'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/uts#.oku/go.toml'
-commit = '06a5a7b61bade78d673a26ee498d8f2c4affa178'
+commit = '04aee9c624eabf98a3583b79fe701c4c4df7edcd'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -4757,8 +4757,8 @@ strategy = 'build'
 name = 'lz4'
 ref = './packages/lz4.toml'
 manifest_sha256 = '0f4bf67abebf77f5ce4beca19bfd4ab1b4d01925cfcb1e2cfa8d8dae3fcb92db'
-version = '1.11.1'
-tag = 'v1.11.1'
+version = '1.12.0'
+tag = 'v1.12.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
@@ -4774,8 +4774,8 @@ strategy = 'build'
 name = 'lz4'
 ref = './packages/lz4.toml'
 manifest_sha256 = '0f4bf67abebf77f5ce4beca19bfd4ab1b4d01925cfcb1e2cfa8d8dae3fcb92db'
-version = '1.11.1'
-tag = 'v1.11.1'
+version = '1.12.0'
+tag = 'v1.12.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
