@@ -52,7 +52,7 @@ status is-interactive; and begin
         alias ls eza
         alias lt 'eza --tree'
     end
-    if set -q REX_SESSION
+    if set -q REX_BLOCK
         alias s rex-sesh
     else if type -q sesh
         alias s 'sesh connect $(sesh list --icons | fzf --ansi)'
