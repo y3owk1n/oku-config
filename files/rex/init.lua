@@ -227,3 +227,6 @@ prefix("ctrl+t", "float_terminal")
 prefix("ctrl+d", "float_friendly")
 -- The navigator takes ctrl+l, so ctrl+b ctrl+l sends it, as the plugin does.
 prefix("ctrl+l", "pane.send_key", { key = "ctrl+l" })
+
+-- Bring lazygit back when Rex restores a session, as it does for claude.
+rex.set("resume.trust.lazygit", { command = { "lazygit" }, detect = true })
