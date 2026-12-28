@@ -5,7 +5,7 @@ homepage = "https://nodejs.org"
 license = "MIT"
 
 # Every release line is here, so a list picks its line with a constraint such
-# as "^22", and `oku update` follows that line's patch releases.
+# as "^24", and `oku update` follows that line's patch releases.
 [version]
 from = "github-releases"
 repo = "nodejs/node"

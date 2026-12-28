@@ -135,10 +135,10 @@ commands = true
 [[package]]
 name = 'bash-language-server'
 ref = 'npm:bash-language-server'
-manifest_sha256 = 'bbf6bf5915590997814e07f0d59fece2ebcc0c2e7fa9e0167e9ca2c717dfd99b'
+manifest_sha256 = '9d14ea7c1ee87c18bb01722905a9ed97c7101507b6439925b1ccb7dea3f31fb2'
 version = '5.8.1'
 inferred = true
-manifest = "[package]\nname = \"bash-language-server\"\nhomepage = \"https://www.npmjs.com/package/bash-language-server\"\n\n[version]\nfrom = \"npm\"\nrepo = \"bash-language-server\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"bash-language-server\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"bash-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/bash-language-server/out/cli.js\"] },\n] }\n"
+manifest = "[package]\nname = \"bash-language-server\"\nhomepage = \"https://www.npmjs.com/package/bash-language-server\"\n\n[version]\nfrom = \"npm\"\nrepo = \"bash-language-server\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"bash-language-server\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"bash-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/bash-language-server/out/cli.js\"] },\n] }\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -156,53 +156,53 @@ vendor_sha256 = '90d3f5e39ab327bea4f69955db3b589836e0851db641214d3e3a22be8838af0
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package]]
@@ -579,10 +579,10 @@ verified = 'published'
 [[package]]
 name = 'fish-lsp'
 ref = 'npm:fish-lsp'
-manifest_sha256 = '22dc6435c7c3291b59244ef2647e7bca19ce0ef782f0640e406c60cd3df3a18d'
+manifest_sha256 = 'ea72608ed06ca79bd70c0ad3e42a05fe6945187208005ddc47d561a13f53d96a'
 version = '1.1.5'
 inferred = true
-manifest = "[package]\nname = \"fish-lsp\"\nhomepage = \"https://www.npmjs.com/package/fish-lsp\"\n\n[version]\nfrom = \"npm\"\nrepo = \"fish-lsp\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"fish-lsp\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"fish-lsp\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/fish-lsp/dist/fish-lsp\"] },\n] }\n"
+manifest = "[package]\nname = \"fish-lsp\"\nhomepage = \"https://www.npmjs.com/package/fish-lsp\"\n\n[version]\nfrom = \"npm\"\nrepo = \"fish-lsp\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"fish-lsp\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"fish-lsp\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/fish-lsp/dist/fish-lsp\"] },\n] }\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -600,53 +600,53 @@ vendor_sha256 = '052b75b2adc5a27a67de66690103caf62f29abd6b15e329172d7248356d2c6f
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package]]
@@ -808,7 +808,7 @@ commands = true
 [[package]]
 name = 'gh-actions-language-server'
 ref = './packages/gh-action-language-server.toml'
-manifest_sha256 = '6afe247a479ce8f4f740f34162b31810d2205a138d88cff9485760ddba1491df'
+manifest_sha256 = '1ca5916a69b731b4e5c567ceb77f282fb58726e3d5324d5417150fd2de951d38'
 version = '0.3.62'
 
 [package.platform]
@@ -833,27 +833,27 @@ verified = 'published'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package]]
@@ -3922,10 +3922,10 @@ verified = 'checksum-file'
 [[package]]
 name = 'prettierd'
 ref = 'npm:@fsouza/prettierd'
-manifest_sha256 = '0c5ec02d4c59953f8fff3dab03d657c9bc2dff16356b0e968f369cbe6035244a'
+manifest_sha256 = '784e2b8d1ed7eb0056c126051d3724af417363bdf63b0be345d12ac76982f464'
 version = '0.29.0'
 inferred = true
-manifest = "[package]\nname = \"prettierd\"\nhomepage = \"https://www.npmjs.com/package/@fsouza/prettierd\"\n\n[version]\nfrom = \"npm\"\nrepo = \"@fsouza/prettierd\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"@fsouza/prettierd\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"prettierd\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/@fsouza/prettierd/bin/prettierd\"] },\n] }\n"
+manifest = "[package]\nname = \"prettierd\"\nhomepage = \"https://www.npmjs.com/package/@fsouza/prettierd\"\n\n[version]\nfrom = \"npm\"\nrepo = \"@fsouza/prettierd\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"@fsouza/prettierd\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"prettierd\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/@fsouza/prettierd/bin/prettierd\"] },\n] }\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -3943,53 +3943,53 @@ vendor_sha256 = '62fc7f6aa5bf2da521ef14c26b703fe3367f7dd7a1023cff97104216eb30fe6
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package]]
@@ -4525,10 +4525,10 @@ verified = 'published'
 [[package]]
 name = 'vscode-langservers-extracted'
 ref = 'npm:vscode-langservers-extracted'
-manifest_sha256 = '1d0f200ea6b591e4ec117f78d8b1acb32bf23eafc86212a76e62012953508576'
+manifest_sha256 = '608c10626e26c091df9e130d304063c96a56b6655970db4e403d2cf0d0cf6d0b'
 version = '4.10.0'
 inferred = true
-manifest = "[package]\nname = \"vscode-langservers-extracted\"\nhomepage = \"https://www.npmjs.com/package/vscode-langservers-extracted\"\n\n[version]\nfrom = \"npm\"\nrepo = \"vscode-langservers-extracted\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"vscode-langservers-extracted\"\nscripts = [\"core-js\"]\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"vscode-css-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-css-language-server\"] },\n  { name = \"vscode-eslint-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-eslint-language-server\"] },\n  { name = \"vscode-html-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-html-language-server\"] },\n  { name = \"vscode-json-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-json-language-server\"] },\n  { name = \"vscode-markdown-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-markdown-language-server\"] },\n] }\n"
+manifest = "[package]\nname = \"vscode-langservers-extracted\"\nhomepage = \"https://www.npmjs.com/package/vscode-langservers-extracted\"\n\n[version]\nfrom = \"npm\"\nrepo = \"vscode-langservers-extracted\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"vscode-langservers-extracted\"\nscripts = [\"core-js\"]\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"vscode-css-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-css-language-server\"] },\n  { name = \"vscode-eslint-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-eslint-language-server\"] },\n  { name = \"vscode-html-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-html-language-server\"] },\n  { name = \"vscode-json-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-json-language-server\"] },\n  { name = \"vscode-markdown-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/vscode-langservers-extracted/bin/vscode-markdown-language-server\"] },\n] }\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4549,53 +4549,53 @@ vendor_sha256 = '82e13674de56d0089177cffec31095ae9cf58cfc0d9d18a850e306178f24632
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package]]
@@ -4640,10 +4640,10 @@ verified = 'published'
 [[package]]
 name = 'yaml-language-server'
 ref = 'npm:yaml-language-server'
-manifest_sha256 = '6e0c9ee4eec2dc67c9fdbbf645d7736320f99b9831519156317580990a7ca2d7'
+manifest_sha256 = '3a4c6f86325fe32e240360078d6e119761d2fff62babf34a3c3cd4a5582fc7da'
 version = '2.0.0'
 inferred = true
-manifest = "[package]\nname = \"yaml-language-server\"\nhomepage = \"https://www.npmjs.com/package/yaml-language-server\"\n\n[version]\nfrom = \"npm\"\nrepo = \"yaml-language-server\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^22\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"yaml-language-server\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"yaml-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/yaml-language-server/bin/yaml-language-server\"] },\n] }\n"
+manifest = "[package]\nname = \"yaml-language-server\"\nhomepage = \"https://www.npmjs.com/package/yaml-language-server\"\n\n[version]\nfrom = \"npm\"\nrepo = \"yaml-language-server\"\n\n[runtime]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[build]\ndeps = [{ ref = \"./packages/node.toml\", version = \"^24\" }]\n\n[[build.step]]\nvendor = \"npm\"\npackage = \"yaml-language-server\"\n\n[[build.step]]\ninstall = { bin = [\n  { name = \"yaml-language-server\", run = \"{{dep.node.prefix}}/bin/node\", args = [\"{{prefix}}/lib/node_modules/yaml-language-server/bin/yaml-language-server\"] },\n] }\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4661,53 +4661,53 @@ vendor_sha256 = 'd7884bc6cf857e81c461caae7f635cf34875a0064c01b0485bb6b53536d47fc
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'dac06b5356b71310287375b86870692576109d54d5cca334ee7c9b039722e572'
-version = '22.24.0'
-tag = 'v22.24.0'
+manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+version = '24.24.0'
+tag = 'v24.24.0'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz'
-sha256 = '3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz'
+sha256 = 'a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz'
-sha256 = '041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz'
+sha256 = 'dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937'
 verified = 'checksum-file'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz'
-sha256 = 'c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85'
+url = 'https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz'
+sha256 = 'b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8'
 verified = 'checksum-file'
 
 [[package]]
