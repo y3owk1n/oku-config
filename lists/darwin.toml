@@ -24,7 +24,6 @@ orbstack = "../packages/orbstack.toml"
 rex = "../packages/rex.toml"
 utm = "../packages/utm.toml"
 whatsapp = "../packages/whatsapp.toml"
-# virtualbuddy = "../packages/virtualbuddy.toml"
 
 # window management and keys
 mimi = { ref = "github:y3owk1n/mimi#mimi-main", service = true }
