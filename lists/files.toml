@@ -63,10 +63,6 @@
 # neru. Each OS list sets {{neru-shell}} and {{neru-shell-arg}}.
 "{{config}}/neru/config.toml" = { render = "../files/neru/config.toml.tmpl" }
 
-# opencode
-"{{config}}/opencode/tui.json" = { link = "../files/opencode/tui.json" }
-"{{config}}/opencode/themes/stylix.json" = { render = "../files/opencode/themes/stylix.json.tmpl" }
-
 # fude
 "{{config}}/fude/config.toml" = { render = "../files/fude/config.toml.tmpl" }
 "{{config}}/fude/taplo.toml" = { link = "../files/fude/taplo.toml" }

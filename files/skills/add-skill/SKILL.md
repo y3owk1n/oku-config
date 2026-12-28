@@ -9,9 +9,9 @@ The config repo is `~/.config/oku`. Three places control all skills:
 
 - `files/skills/<name>/` holds each local skill
 - `packages/skills-<source>.toml` pins one external skill repo to one commit
-- `lists/ai.toml` lists the packages and links every skill into the three targets, one entry per skill
+- `lists/ai.toml` lists the packages and links every skill into both targets, one entry per skill
 
-The targets are `~/.claude/skills`, `~/.agents/skills` and `~/.config/opencode/skills`. Each entry names the first as its key and the other two in `also`. oku writes the links. Nothing else installs a skill.
+The targets are `~/.claude/skills` and `~/.agents/skills`. Each entry names the first as its key and the second in `also`. oku writes the links. Nothing else installs a skill.
 
 `lists/ai.toml` is a local include, which oku reads as it is. After an edit of it `oku sync` applies it, and resolves and locks a package that is new to the list.
 
@@ -21,7 +21,7 @@ The targets are `~/.claude/skills`, `~/.agents/skills` and `~/.config/opencode/s
 2. Add one entry to `[files]` in `lists/ai.toml`, under the local skills:
 
 ```toml
-"{{home}}/.claude/skills/<name>" = { link = "../files/skills/<name>", also = ["{{home}}/.agents/skills/<name>", "{{config}}/opencode/skills/<name>"] }
+"{{home}}/.claude/skills/<name>" = { link = "../files/skills/<name>", also = ["{{home}}/.agents/skills/<name>"] }
 ```
 
 3. Run `oku sync`.
@@ -61,7 +61,7 @@ skills-<source> = "../packages/skills-<source>.toml"
 Add one entry under `[files]` for each skill you want, under the external skills:
 
 ```toml
-"{{home}}/.claude/skills/<prefix>_<skill>" = { link = "{{pkg.skills-<source>}}/<path-to-skill>", also = ["{{home}}/.agents/skills/<prefix>_<skill>", "{{config}}/opencode/skills/<prefix>_<skill>"] }
+"{{home}}/.claude/skills/<prefix>_<skill>" = { link = "{{pkg.skills-<source>}}/<path-to-skill>", also = ["{{home}}/.agents/skills/<prefix>_<skill>"] }
 ```
 
 Skill id format: `<prefix>_<skill>`, such as `cursor_unslop`. The prefix names the source. One repo with two skill directories gets two prefixes, as `cursor` and `cursor-team-kit` do. A skill is only installed when it has a link entry. The rest of the repo stays in the store, unused.
@@ -85,4 +85,4 @@ Browse at [skills.sh](https://skills.sh/) or see `SOURCES.md` for recommended re
 
 ## Completion
 
-Done when: the skill directory or the package file exists, `lists/ai.toml` links the skill into all three targets, and `oku sync` has run. Checkable: `ls ~/.claude/skills/<id>/SKILL.md ~/.agents/skills/<id>/SKILL.md ~/.config/opencode/skills/<id>/SKILL.md` prints three paths.
+Done when: the skill directory or the package file exists, `lists/ai.toml` links the skill into both targets, and `oku sync` has run. Checkable: `ls ~/.claude/skills/<id>/SKILL.md ~/.agents/skills/<id>/SKILL.md` prints two paths.

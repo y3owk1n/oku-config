@@ -18,7 +18,7 @@ way or not at all.
 | `lists/packages.toml` | Packages and fonts for every OS, prebuilt or built from source, grouped by what they are for |
 | `lists/apps.toml` | Desktop apps for more than one OS, written from the Homebrew cask data |
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
-| `lists/ai.toml` | Agent skills and instructions, linked into three tools |
+| `lists/ai.toml` | Agent skills and instructions, linked into Claude Code and `~/.agents` |
 | `lists/darwin.toml` | What macOS alone gets: apps, the window tools, the system-scope apps, configs and `[host]` |
 | `lists/macos.toml` | 202 macOS settings, included from `lists/darwin.toml` |
 | `lists/linux.toml`, `lists/windows.toml` | What Linux or Windows alone gets |
@@ -157,8 +157,8 @@ mistakes first.
 
 `[vars.theme]` in `oku.toml` holds the sixteen base16 colours. Every `.tmpl`
 under `files/` uses them as `{{theme.base00}}` and so on. Change a colour, run
-`oku sync`, and ghostty, fish, starship, lazygit, bat, btop, mimi, neru,
-opencode and the nvim palette file render again in one generation. Then run
+`oku sync`, and ghostty, fish, starship, lazygit, bat, btop, mimi, neru and
+the nvim palette file render again in one generation. Then run
 `bat cache --build` and restart the terminal. Rex keeps its own copy of the
 theme, so import `~/.config/rex/themes/stylix` again, as in step 9 of a new
 Mac, and pick the new copy.

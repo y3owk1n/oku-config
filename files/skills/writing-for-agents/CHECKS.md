@@ -43,7 +43,7 @@ diff <(grep -o '"\.\./files/skills/[a-z-]*"' ../lists/ai.toml \
        | sed 's|.*/||' | tr -d '"' | sort -u) <(ls skills/ | sort)
 
 # 7. Every installed link resolves to a skill
-for l in ~/.claude/skills/* ~/.agents/skills/* ~/.config/opencode/skills/*; do
+for l in ~/.claude/skills/* ~/.agents/skills/*; do
   [ -L "$l" ] || continue
   [ -f "$l/SKILL.md" ] || echo "broken: $l"
 done
