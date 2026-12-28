@@ -1,4 +1,5 @@
-editor: nvim
+# Empty, so gh takes GIT_EDITOR from oku.toml.
+editor:
 git_protocol: ssh
 prefer_editor_prompt: disabled
 prompt: enabled

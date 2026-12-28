@@ -31,4 +31,9 @@ gui:
     unstagedChangesColor:
     - '#{{theme.base08}}'
 os:
-  editPreset: nvim-remote
+  # lazygit has no preset for fude. oku writes \{{ as two braces.
+  edit: 'fude \{{filename}}'
+  editAtLine: 'fude \{{filename}}:\{{line}}'
+  editAtLineAndWait: 'fude \{{filename}}:\{{line}}'
+  editInTerminal: true
+  openDirInEditor: 'fude \{{dir}}'
