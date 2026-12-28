@@ -1,8 +1,7 @@
 # Programs that oku installed come first on PATH.
 test -x "$HOME/.local/bin/oku"; and "$HOME/.local/bin/oku" hook fish | source
 
-# Session variables, set once per login tree. A shell inside tmux keeps the
-# TERM that tmux gave it, because the guard is exported.
+# Session variables, set once per login tree, because the guard is exported.
 if not set -q __session_vars_set
     set -gx __session_vars_set 1
     set -q XDG_CONFIG_HOME; or set -gx XDG_CONFIG_HOME $HOME/.config
@@ -21,10 +20,8 @@ end
 # fzf. The colours come from conf.d/theme.fish, which oku renders.
 # An empty FZF_CTRL_R_COMMAND turns the history widget off, atuin owns ctrl-r.
 set -gx FZF_DEFAULT_COMMAND 'fd --type f --hidden --exclude .git'
-set -gx FZF_DEFAULT_OPTS "--style full --layout reverse --tmux center $theme_fzf_colors"
+set -gx FZF_DEFAULT_OPTS "--style full --layout reverse $theme_fzf_colors"
 set -gx FZF_CTRL_R_COMMAND ''
-set -gx FZF_TMUX 1
-set -gx FZF_TMUX_OPTS '-p 50%'
 
 # functions/__autols_hook.fish has an event hook, so it must be sourced.
 # fish does not autoload a function for an event.
@@ -47,12 +44,7 @@ status is-interactive; and begin
         alias ls eza
         alias lt 'eza --tree'
     end
-    if set -q REX_BLOCK
-        alias s rex-sesh
-    else if type -q sesh
-        alias s 'sesh connect $(sesh list --icons | fzf --ansi)'
-    end
-    type -q tmux; and alias tx 'tmux kill-server'
+    set -q REX_BLOCK; and alias s rex-sesh
     alias vim fude
     alias x exit
 

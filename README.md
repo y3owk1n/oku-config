@@ -89,8 +89,8 @@ way or not at all.
 8. Once, by hand: `bat cache --build`, `gh auth login`, `atuin login`. Grant
    Accessibility to mimi, neru and skhd when macOS asks.
 
-9. The sync installed Rex, the terminal and multiplexer in place of tmux and
-   sesh, linked `~/.config/rex/init.lua` and set its settings, Remote Control
+9. The sync installed Rex, the terminal and multiplexer,
+   linked `~/.config/rex/init.lua` and set its settings, Remote Control
    included. Import the theme, then pick
    `stylix` as the Dark theme in Settings > Themes:
 
@@ -157,7 +157,7 @@ mistakes first.
 
 `[vars.theme]` in `oku.toml` holds the sixteen base16 colours. Every `.tmpl`
 under `files/` uses them as `{{theme.base00}}` and so on. Change a colour, run
-`oku sync`, and ghostty, tmux, fish, starship, lazygit, bat, btop, mimi, neru,
+`oku sync`, and ghostty, fish, starship, lazygit, bat, btop, mimi, neru,
 opencode and the nvim palette file render again in one generation. Then run
 `bat cache --build` and restart the terminal. Rex keeps its own copy of the
 theme, so import `~/.config/rex/themes/stylix` again, as in step 9 of a new

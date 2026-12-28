@@ -50,7 +50,7 @@ karabiner-driver = { ref = "../packages/karabiner-driver.toml", service = true, 
 "{{config}}/mimi/tiling" = { link = "../files/mimi/tiling" }
 "{{config}}/skhd/skhdrc" = { link = "../files/skhd/skhdrc" }
 
-# Rex, my terminal and multiplexer in place of tmux and sesh. themes/stylix
+# Rex, my terminal and multiplexer. themes/stylix
 # is the theme in Ghostty's format. Rex imports it once, see the README.
 "{{config}}/rex/init.lua" = { link = "../files/rex/init.lua" }
 "{{config}}/rex/sessions.lua" = { link = "../files/rex/sessions.lua" }
