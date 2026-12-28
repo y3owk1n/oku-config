@@ -2177,11 +2177,11 @@ verified = 'published'
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = '0ee472138ee2a5b00077adbb6d57594e3b8b8d71'
+commit = '1cd9c119e1892e47d9d3e2f31a34cc17ee210e12'
 manifest_sha256 = 'b24e855f32d900889ed8075621c6c0f47d3bca5669658dc23b86c91d54841ea5'
-version = '2026.12.27-0ee4721'
+version = '2026.12.27-1cd9c11'
 tag = 'main'
-tag_commit = '0ee472138ee2a5b00077adbb6d57594e3b8b8d71'
+tag_commit = '1cd9c119e1892e47d9d3e2f31a34cc17ee210e12'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2191,7 +2191,7 @@ vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca6
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = '0ee472138ee2a5b00077adbb6d57594e3b8b8d71'
+commit = '1cd9c119e1892e47d9d3e2f31a34cc17ee210e12'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
 version = '1.27.5'
 tag = 'go1.27.5'

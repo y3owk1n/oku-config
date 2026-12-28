@@ -9,14 +9,15 @@ here touches a file.
 
 A leaf can hold more than one window, as yabai stacks. They share the whole
 area, so only the focused one is seen, and with [tiling.stackbar] enabled mimi
-draws the rest as cards behind it. stack moves a window into its
+draws a tab bar over them. stack moves a window into its
 neighbour that way, unstack gives it an area of its own again, and next and
 prev move round the windows sharing one. A swap or a drag moves a whole leaf,
 so a stack travels together.
 
 Commands the layout answers (mimi gives them no meaning; this file does):
 
-  mimi tiling cmd swap <left|right|up|down>   swap with the neighbour that way
+  mimi tiling cmd swap <left|right|up|down>   swap with the neighbour that way,
+                                              also called move
   mimi tiling cmd togglesplit                 flip the focused window's split
   mimi tiling cmd ratio <delta>               grow (+) or shrink (-) the focused
                                               window's share of its split
@@ -37,7 +38,9 @@ Commands the layout answers (mimi gives them no meaning; this file does):
 
 With tiling.relayout_on_drag set, dragging any edge of any window resizes the
 split that edge belongs to, and the rest of the tree follows; dragging a
-window and dropping it on another swaps the two, as Hyprland does.
+window and dropping it on another swaps the two, as Hyprland does. A tab
+dragged out of a stack splits the area it was dropped on, and one dropped among
+tabs joins them there.
 
 A layout program: reads the tiling input on stdin, prints the output on
 stdout. Copy, edit, own. Standard library only.
@@ -116,14 +119,11 @@ def leaves(node):
 
 def rename(state, renames):
     """Put each window that took another's place, such as a native tab
-    brought to the front, where that one was: in its leaf, among the floats,
-    and in the placements a resize is read against."""
+    brought to the front, where that one was: in its leaf and in the placements a resize is read against."""
     for leaf in leaves(state.get("tree")):
         leaf["win"] = renames.get(leaf["win"], leaf["win"])
         if "order" in leaf:
             leaf["order"] = [renames.get(n, n) for n in leaf["order"]]
-    if "floating" in state:
-        state["floating"] = [renames.get(n, n) for n in state["floating"]]
     if "placed" in state:
         state["placed"] = {str(renames.get(int(k), int(k))): f for k, f in state["placed"].items()}
 
@@ -351,11 +351,11 @@ def main(inp):
     focused_win = inp["windows"][inp["focused"]] if inp["focused"] >= 0 else None
     focused = focused_win["number"] if focused_win else None
 
-    # togglefloat first: it changes which windows belong in the tree. The
-    # shared rules never see this list, so it lives in the state. An
+    # togglefloat first: it changes which windows belong in the tree. mimi
+    # remembers the floating windows, across a switch of layout too. An
     # option-drag of a floating window tiles it again, where it was dropped.
     keys = modifiers(inp)
-    floats = set(state.get("floating", []))
+    floats = set(inp.get("unmanaged", []))
     if command(inp, "togglefloat") is not None and focused:
         floats ^= {focused}
     # A move and a resize both count. A window leaving a row changes size
@@ -422,6 +422,17 @@ def main(inp):
             now = by_number[number]["frame"]
             centre = (now["x"] + now["width"] / 2, now["y"] + now["height"] / 2)
             other = leaf_at(rects, number, centre)
+            if event.get("tab"):
+                # A tab dragged out of its stack splits the leaf it was dropped
+                # on. Dropped on no other leaf, it splits its own.
+                rect = rects[other if other is not None else number]
+                rest = [n for n in members(leaf_holding(tree, number)) if n != number]
+                beside = other if other is not None else next(iter(rest), None)
+                if beside is not None:
+                    tree = remove(tree, number)
+                    beside = leaf_holding(tree, beside)["win"]
+                    tree = insert(tree, beside, number, {beside: rect})
+                continue
             if other is None:
                 continue
             if "shift" in keys:
@@ -434,6 +445,16 @@ def main(inp):
             else:
                 swap_leaves(tree, number, other)
                 target = (other, "swap")
+    elif event["kind"] == "tab_move":
+        # A tab was dropped among a leaf's tabs, its own or another's.
+        number = event["windows"][0]
+        tree = remove(tree, number)
+        into = leaf_holding(tree, event["into"])
+        if into is not None:
+            order = list(members(into))
+            order.insert(event["index"], number)
+            set_members(into, order)
+            surface(into, number)
     elif event["kind"] == "window_resize":
         placed = state.get("placed", {})
         for number in event.get("windows", []):
@@ -462,7 +483,7 @@ def main(inp):
             if other:
                 into = leaf_holding(tree, other)
                 focus = into["win"] if into else other
-        elif name == "swap" and args:
+        elif name in ("swap", "move") and args:
             rects = {}
             layout(tree, box, rects)
             other = neighbour(rects, focused, args[0])
@@ -527,4 +548,19 @@ def main(inp):
 
 
 if __name__ == "__main__":
-    serve(main)
+    serve(
+        main,
+        commands=[
+            "focus",
+            "move",
+            "swap",
+            "next",
+            "prev",
+            "stack",
+            "unstack",
+            "togglesplit",
+            "ratio",
+            "togglefloat",
+            "togglemax",
+        ],
+    )
