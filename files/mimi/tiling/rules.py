@@ -329,12 +329,17 @@ def min_sizes(inp):
     return sizes
 
 
+# The least fit() leaves a window that has no known minimum, in points.
+LEAST = 100.0
+
+
 def fit(sizes, mins):
     """sizes with each raised to its minimum, the extra taken from the rest
-    in proportion to what they have to spare. When they have too little to
-    spare the overflow stays, and something overlaps, which is what
+    in proportion to what they have to spare, down to LEAST. When they have too
+    little to spare the overflow stays, and something overlaps, which is what
     happens anyway when the minimums do not fit."""
     sizes = list(sizes)
+    mins = [max(m, min(s, LEAST)) for s, m in zip(sizes, mins)]
     short = [max(0.0, m - s) for s, m in zip(sizes, mins)]
     need = sum(short)
     if need <= 0:
