@@ -26,11 +26,6 @@ set -gx FZF_CTRL_R_COMMAND ''
 set -gx FZF_TMUX 1
 set -gx FZF_TMUX_OPTS '-p 50%'
 
-# Append so that oku's programs keep precedence over Homebrew ones
-if test -x /opt/homebrew/bin/brew
-    fish_add_path --append --path /opt/homebrew/bin /opt/homebrew/sbin
-end
-
 # functions/__autols_hook.fish has an event hook, so it must be sourced.
 # fish does not autoload a function for an event.
 source $__fish_config_dir/functions/__autols_hook.fish
@@ -72,14 +67,6 @@ status is-interactive; and begin
 
     if test -n "$GHOSTTY_RESOURCES_DIR"
         source "$GHOSTTY_RESOURCES_DIR/shell-integration/fish/vendor_conf.d/ghostty-shell-integration.fish"
-    end
-
-    if test -d /opt/homebrew
-        set -gx MANPATH /opt/homebrew/share/man $MANPATH
-
-        if not contains /opt/homebrew/share/fish/vendor_completions.d $fish_complete_path
-            set -g fish_complete_path $fish_complete_path /opt/homebrew/share/fish/vendor_completions.d
-        end
     end
 
     command -q fzf; and fzf --fish | source
