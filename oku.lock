@@ -2252,11 +2252,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '543448ebf462e62c40f711f4fc50d823798c7165'
+commit = '10e8e6d7bd3725582c07c2642b015dc6b285e770'
 manifest_sha256 = 'fe5a63ab370ac13b789eef1237b29dd3183624add4684cacbc11294f0d57a522'
-version = '2026.12.28-543448e'
+version = '2026.12.28-10e8e6d'
 tag = 'main'
-tag_commit = '543448ebf462e62c40f711f4fc50d823798c7165'
+tag_commit = '10e8e6d7bd3725582c07c2642b015dc6b285e770'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2274,7 +2274,7 @@ vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54eda
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '543448ebf462e62c40f711f4fc50d823798c7165'
+commit = '10e8e6d7bd3725582c07c2642b015dc6b285e770'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
