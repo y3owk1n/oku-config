@@ -20,7 +20,6 @@ vim.lsp.config("lua_ls", {
       vim.api.nvim_get_runtime_file("lua/base16-pro-max", false)[1],
       vim.api.nvim_get_runtime_file("lua/conform", false)[1],
       vim.api.nvim_get_runtime_file("lua/notifier", false)[1],
-      vim.api.nvim_get_runtime_file("lua/nvim-tmux-navigation", false)[1],
       vim.api.nvim_get_runtime_file("lua/nvim-treesitter", false)[1],
       vim.api.nvim_get_runtime_file("lua/supermaven-nvim", false)[1],
       vim.api.nvim_get_runtime_file("lua/undo-glow", false)[1],

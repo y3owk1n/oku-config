@@ -3,7 +3,6 @@
 -- =========================================================
 
 vim.pack.add({
-  "https://github.com/alexghergh/nvim-tmux-navigation",
   "https://github.com/dmtrKovalenko/fff.nvim",
   "https://github.com/neovim/nvim-lspconfig",
   "https://github.com/nvim-mini/mini.diff",

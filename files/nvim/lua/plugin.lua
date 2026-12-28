@@ -1,28 +1,23 @@
 -- =========================================================
---  Tmux navigation
+--  Window navigation
 -- =========================================================
-
-local nvim_tmux_navigation = require("nvim-tmux-navigation")
-
-nvim_tmux_navigation.setup({})
 
 -- In Rex, moving past the last window focuses the Rex pane that way, as
 -- ctrl+hjkl does outside an editor in ~/.config/rex/init.lua.
-local function navigate(tmux_cmd, wincmd, direction)
+local function navigate(wincmd, direction)
   return function()
-    if not vim.env.REX_BLOCK then return vim.cmd(tmux_cmd) end
     local win = vim.api.nvim_get_current_win()
     vim.cmd.wincmd(wincmd)
-    if vim.api.nvim_get_current_win() == win then
+    if vim.env.REX_BLOCK and vim.api.nvim_get_current_win() == win then
       vim.system({ "rex", "focus", direction, "--wrap" })
     end
   end
 end
 
-vim.keymap.set("n", "<c-h>", navigate("NvimTmuxNavigateLeft", "h", "left"), { desc = "Navigate left" })
-vim.keymap.set("n", "<c-j>", navigate("NvimTmuxNavigateDown", "j", "down"), { desc = "Navigate down" })
-vim.keymap.set("n", "<c-k>", navigate("NvimTmuxNavigateUp", "k", "up"), { desc = "Navigate up" })
-vim.keymap.set("n", "<c-l>", navigate("NvimTmuxNavigateRight", "l", "right"), { desc = "Navigate right" })
+vim.keymap.set("n", "<c-h>", navigate("h", "left"), { desc = "Navigate left" })
+vim.keymap.set("n", "<c-j>", navigate("j", "down"), { desc = "Navigate down" })
+vim.keymap.set("n", "<c-k>", navigate("k", "up"), { desc = "Navigate up" })
+vim.keymap.set("n", "<c-l>", navigate("l", "right"), { desc = "Navigate right" })
 
 -- =========================================================
 --  Formatting
@@ -334,7 +329,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   end,
 })
 
--- This only handles the neovim instance and does not highlight when switching panes in tmux
+-- This only handles the neovim instance and does not highlight when switching panes
 vim.api.nvim_create_autocmd("CursorMoved", {
   group = augroup,
   desc = "Highlight when cursor moved significantly",
@@ -343,7 +338,7 @@ vim.api.nvim_create_autocmd("CursorMoved", {
   end,
 })
 
--- This will handle highlights when focus gained, including switching panes in tmux
+-- This will handle highlights when focus gained, including switching panes
 vim.api.nvim_create_autocmd("FocusGained", {
   group = augroup,
   desc = "Highlight when focus gained",
