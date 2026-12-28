@@ -44,11 +44,6 @@
 - Never mirror implementation. Test through public
   interfaces. Mock at system boundaries only.
 
-## Search protocol
-
-- Public URLs -> ctx_fetch_and_index(url), then ctx_search.
-- Inline WebFetch only for private/authenticated URLs.
-
 ## Subagents
 
 Use **quick** for high-volume trivial work: file reads,
