@@ -51,7 +51,7 @@ Usage: bsp.py     (the gap is tiling.gap, else the macOS tiled-window margin)
 import sys
 
 from rules import clamp as clamp_to, fit, min_sizes, modifiers, shown, unmanaged_of
-from rules import area, command, gap, maximised, mouse_after, replaced, serve, write_output
+from rules import area, command, gap, maximised, replaced, serve, write_output
 
 # The gap, set from the input once it is read. The tree functions below read
 # it as a global.
@@ -545,7 +545,7 @@ def main(inp):
     state["placed"] = {
         str(number): {k: int(round(v)) for k, v in rect.items()} for number, rect in frames
     }
-    write_output(frames, state, focus, unmanaged=unmanaged_of(inp, state), stacks=stacks, target=target, after=mouse_after(inp))
+    write_output(frames, state, focus, unmanaged=unmanaged_of(inp, state), stacks=stacks, target=target)
 
 
 if __name__ == "__main__":

@@ -64,7 +64,7 @@ A layout program: reads the tiling input on stdin, prints the output on
 stdout. Copy, edit, own. Standard library only.
 """
 
-from rules import area, clamp, command, fit, gap, maximised, min_sizes, modifiers, mouse_after, replaced, serve, shown, unmanaged_of, write_output
+from rules import area, clamp, command, fit, gap, maximised, min_sizes, modifiers, replaced, serve, shown, unmanaged_of, write_output
 
 PRESETS = [1 / 4, 2 / 4, 3 / 4, 4 / 4]
 DEFAULT = 2 / 4
@@ -428,7 +428,6 @@ def main(inp):
                 state,
                 unmanaged=unmanaged_of(inp, state),
                 stacks=stacks_of(inp, columns, None),
-                after=mouse_after(inp),
             )
             return
     elif event["kind"] == "tab_move":
@@ -554,7 +553,6 @@ def main(inp):
         unmanaged=unmanaged_of(inp, state),
         stacks=stacks_of(inp, columns, focus),
         target=dropped_on,
-        after=mouse_after(inp),
     )
 
 

@@ -94,12 +94,21 @@ def area(inp, gap, state=None):
     """The visible frame of the display this input is for, inset by gap on
     every side and by PADDING at each edge. mimi runs a layout once per
     display, so this is the one area a run ever fills. Given `state`, a
-    `padding` command is applied to it first."""
+    `padding` command is applied to it first.
+
+    A window that needs more than the padding leaves gets the padding too, so
+    that it stays on the display."""
     if state is not None:
         padding_command(inp, state)
     v = inp["display"]["visible"]
     top, bottom = padding(inp, "top", state), padding(inp, "bottom", state)
     left, right = padding(inp, "left", state), padding(inp, "right", state)
+    floats = inp.get("unmanaged", [])
+    least = [size for number, size in min_sizes(inp).items() if number not in floats]
+    if max((w for w, _ in least), default=0) > v["width"] - 2 * gap - left - right:
+        left = right = 0.0
+    if max((h for _, h in least), default=0) > v["height"] - 2 * gap - top - bottom:
+        top = bottom = 0.0
     return {
         "x": v["x"] + gap + left,
         "y": v["y"] + gap + top,
@@ -176,20 +185,6 @@ def shown(inp, windows, focus=None):
     return min(windows, key=lambda number: order.get(number, 1 << 30))
 
 
-MOUSE_COMMAND = "command -v neru >/dev/null 2>&1 && neru action move_mouse --window"
-
-
-def mouse_after(inp):
-    """The after line that moves the mouse to the focused window, only on a
-    run for a `mimi tiling cmd` command. A drag, a click, or an app switch
-    leaves the mouse alone. mimi runs it once the frames have landed, so it
-    sees the new frame."""
-    if inp["event"]["kind"] != "command":
-        return []
-    # return [MOUSE_COMMAND]
-    return []
-
-
 def modifiers(inp):
     """The modifier keys held during a window_move or window_resize, as a
     set of "shift", "control", "option" and "command". Empty for any other
@@ -226,7 +221,7 @@ def replaced(inp):
     return {r["was"]: r["window"] for r in inp.get("replaced", [])}
 
 
-def write_output(frames, state, focus=None, unmanaged=None, stacks=None, target=None, after=None):
+def write_output(frames, state, focus=None, unmanaged=None, stacks=None, target=None):
     """Print the layout output: frames in whole points, the state to get
     back next time, the window to focus once the frames are applied, when
     the layout moved focus along its own structure, and the windows this
@@ -265,8 +260,6 @@ def write_output(frames, state, focus=None, unmanaged=None, stacks=None, target=
         ]
     if target is not None:
         out["target"] = {"window": target[0], "action": target[1]}
-    if after:
-        out["after"] = list(after)
     json.dump(out, sys.stdout)
     sys.stdout.write("\n")
 

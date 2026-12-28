@@ -366,7 +366,7 @@ verified = 'first-use'
 [[package]]
 name = 'difftastic'
 ref = 'github:Wilfred/difftastic'
-commit = 'b1c45a0af5a2995accce68c9b70a68aceef7cb06'
+commit = 'd835481887ebeb788d9089422d2764a5d16f6ddb'
 manifest_sha256 = '6f6be2ead2b9ee388a9218c1f131c1a15566e234dac7b6e65b933786219bd38f'
 version = '0.72.0'
 inferred = true
@@ -752,28 +752,28 @@ name = 'fzf'
 ref = 'github:junegunn/fzf'
 commit = 'f344eab223f217f3ab2bad8005c4eedb19a96634'
 manifest_sha256 = 'faeb904b44161238caefcffb88c80fa6f790053860ba757580a7ec433e0e42d2'
-version = '0.76.0'
-tag = 'v0.76.0'
+version = '0.77.0'
+tag = 'v0.77.0'
 inferred = true
 manifest = "[package]\nname = \"fzf\"\nhomepage = \"https://github.com/junegunn/fzf\"\n\n[version]\nfrom = \"github-releases\"\nrepo = \"junegunn/fzf\"\nstrip_prefix = \"v\"\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"amd64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_amd64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"amd64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-darwin_amd64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_arm64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"darwin\", arch = \"arm64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-darwin_arm64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"arm\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_armv7.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n\n[[artifact]]\nmatch = { os = \"linux\", arch = \"riscv64\" }\nurl = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf-{{version}}-linux_riscv64.tar.gz\"\nsha256_url = \"https://github.com/junegunn/fzf/releases/download/{{tag}}/fzf_{{version}}_checksums.txt\"\nbin = [\"fzf\"]\n"
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz'
-sha256 = 'f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a'
+url = 'https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-darwin_arm64.tar.gz'
+sha256 = 'f43e590fdba241a84b4414fce7d81dba0dce74fd03a4e58ce27f9598940d9483'
 verified = 'checksum-file'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz'
-sha256 = '7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5'
+url = 'https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz'
+sha256 = '20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831'
 verified = 'checksum-file'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz'
-sha256 = '1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4'
+url = 'https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_arm64.tar.gz'
+sha256 = '9411e9793b2f01e355b01ff20e9ebf31eed485b8ff85c9fd9ce0e8ef22f52c3e'
 verified = 'checksum-file'
 
 [[package]]
@@ -1936,7 +1936,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = '61ec8f19055355ec9e7cf7b19a30b470d27858ff'
+commit = '84882169b9b420547e3b2a28aa7c68570984d4b6'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2177,11 +2177,11 @@ verified = 'published'
 [[package]]
 name = 'mimi'
 ref = 'github:y3owk1n/mimi#mimi-main'
-commit = '1cd9c119e1892e47d9d3e2f31a34cc17ee210e12'
+commit = '9b85ab4bbfb2331391904cba2688fcbb59cd98a8'
 manifest_sha256 = 'b24e855f32d900889ed8075621c6c0f47d3bca5669658dc23b86c91d54841ea5'
-version = '2026.12.27-1cd9c11'
+version = '2026.12.28-9b85ab4'
 tag = 'main'
-tag_commit = '1cd9c119e1892e47d9d3e2f31a34cc17ee210e12'
+tag_commit = '9b85ab4bbfb2331391904cba2688fcbb59cd98a8'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2191,7 +2191,7 @@ vendor_sha256 = '9e3b40576c1b9e81b0675b83f148a50a7b1712b02bd3c79b2c0685bfc070ca6
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/mimi#.oku/go.toml'
-commit = '1cd9c119e1892e47d9d3e2f31a34cc17ee210e12'
+commit = '9b85ab4bbfb2331391904cba2688fcbb59cd98a8'
 manifest_sha256 = '850dfc0af428be9b5da144c08de9d6c247b2bd41a401c160d99a076a8ce62691'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2258,11 +2258,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = 'efd8da27e7866d21fc41744dea3c4729148a19e9'
+commit = '543448ebf462e62c40f711f4fc50d823798c7165'
 manifest_sha256 = 'fe5a63ab370ac13b789eef1237b29dd3183624add4684cacbc11294f0d57a522'
-version = '2026.12.27-efd8da2'
+version = '2026.12.28-543448e'
 tag = 'main'
-tag_commit = 'efd8da27e7866d21fc41744dea3c4729148a19e9'
+tag_commit = '543448ebf462e62c40f711f4fc50d823798c7165'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2280,7 +2280,7 @@ vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54eda
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = 'efd8da27e7866d21fc41744dea3c4729148a19e9'
+commit = '543448ebf462e62c40f711f4fc50d823798c7165'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -4168,9 +4168,9 @@ strategy = 'build'
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.25-7d685c2'
+version = '2026.12.28-42c55c5'
 tag = 'main'
-tag_commit = '7d685c2bd1f478c9227ccf762c5724d98d15bbcd'
+tag_commit = '42c55c5e1be513ae0229df1a328816b6bd116e62'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4203,7 +4203,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = 'fd3a76f49ccfd6a5caadd1f2414fedc96f366803'
+commit = '819f91c3286131bf8e07f11da94cf50c68de6603'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'

@@ -73,8 +73,9 @@ alt - h : @mimi_focus("left")
 alt - l : @mimi_focus("right")
 alt - j : @mimi_focus("down")
 alt - k : @mimi_focus("up")
-alt - f : @mimi_tile("togglefloat")
-alt - m : @mimi_tile("togglemax")
+alt - f : mimi action float_window
+alt - g : mimi action focus_window floating --cycle
+alt - m : mimi action maximize_window
 alt - t : @mimi_tile("togglestack")
 alt - r : @mimi_tile("width")
 alt - c : @mimi_tile("center")
