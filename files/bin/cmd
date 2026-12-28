@@ -10,6 +10,7 @@
 #
 # Uses fzf for interactive selection.
 
+# macOS runs this with bash 3.2, which has no mapfile.
 set -euo pipefail
 
 # ============================================================================
@@ -19,10 +20,9 @@ commands=()
 
 # Detect and parse commands from package.json (Node project)
 if [[ -f "package.json" ]]; then
-  mapfile -t npm_scripts < <(jq -r '.scripts | keys[]' package.json 2>/dev/null)
-  for script in "${npm_scripts[@]}"; do
+  while IFS= read -r script; do
     commands+=("npm run $script")
-  done
+  done < <(jq -r '.scripts // {} | keys[]' package.json 2>/dev/null)
 fi
 
 # Detect and parse commands from Justfile (Just task runner)
@@ -34,10 +34,9 @@ fi
 
 # Detect and parse Makefile targets
 if [[ -f "Makefile" ]]; then
-  mapfile -t make_targets < <(awk -F: '/^[a-zA-Z0-9][^$#\/\t=]*:/ {print $1}' Makefile | sort -u)
-  for target in "${make_targets[@]}"; do
+  while IFS= read -r target; do
     commands+=("make $target")
-  done
+  done < <(awk -F: '/^[a-zA-Z0-9][^$#\/\t=]*:/ {print $1}' Makefile | sort -u)
 fi
 
 # Add more project types here (e.g., poetry, rake, etc.)
