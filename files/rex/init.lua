@@ -206,6 +206,12 @@ for _, d in ipairs({ "left", "right", "up", "down" }) do
   prefix(d, "pane.focus", { direction = d })
   prefix("ctrl+" .. d, "pane.resize", { direction = d })
 end
+-- ctrl+b r keeps the arrows resizing until escape, like tmux's repeat-time.
+rex.mode("resize", { exclusive = true })
+prefix("r", "client.mode.enter", { name = "resize" })
+for _, d in ipairs({ "left", "right", "up", "down" }) do
+  rex.bind("resize/" .. d, "pane.resize", { direction = d })
+end
 prefix("s", "session.switch")
 prefix("shift+4", "session.rename")
 prefix("shift+9", "session.previous")
