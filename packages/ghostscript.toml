@@ -4,11 +4,11 @@ description = "Interpreter for PostScript and PDF"
 homepage = "https://www.ghostscript.com"
 license = "AGPL-3.0-or-later"
 
-# The release tag is the version without its dots, such as gs10080, which no
-# version source can turn into 10.08.0, so the version and the sha256 are
+# The release tag is the version without its dots, such as gs10081, which no
+# version source can turn into 10.08.1, so the version and the sha256 are
 # fixed. To take a newer release, change both, and the tag in the url.
 [version]
-value = "10.08.0"
+value = "10.08.1"
 
 # What the build needs of the machine, which oku checks and does not install.
 # The Command Line Tools give macOS its compiler, make and git. On Linux
@@ -23,7 +23,7 @@ make = { command = "make", apt = "build-essential", dnf = "make", pacman = "base
 # fonts are compiled into the program.
 [build]
 needs = ["cc", "make"]
-source = { url = "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-{{version}}.tar.xz", sha256 = "c20492bc8ebb96c87fa2e52a0926e1cda8cde95d66145e018ac713fed5da38cf", strip = 1 }
+source = { url = "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-{{version}}.tar.xz", sha256 = "d0fd005b1c4bdefdc7f4810c944854475579cd0d64dfdb4aca45203d8744eca8", strip = 1 }
 when = [{ os = "darwin" }, { os = "linux" }]
 
 [[build.step]]
