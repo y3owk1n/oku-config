@@ -48,6 +48,15 @@ preview() {
 	esac
 }
 
+# The last two parts of a path, such as Dev/oku, so that directories of one
+# name get sessions of their own.
+label() {
+	local rel=${1#"$HOME"/}
+	local parent=${rel%/*}
+	[ "$parent" = "$rel" ] || rel=${parent##*/}/${rel##*/}
+	tr . _ <<<"$rel"
+}
+
 case ${1:-} in
 list)
 	list "$2"
@@ -84,7 +93,8 @@ case $kind in
 session) rex do sesh_open "session_id=$target" >/dev/null ;;
 preset) rex do sesh_open "label=$target" >/dev/null ;;
 dir)
-	path=${target/#\~/$HOME}
-	rex do sesh_open "label=$(basename "$path" | tr . _)" "path=$path" >/dev/null
+	# realpath also fixes the case, so ~/dev/oku and ~/Dev/oku are one session.
+	path=$(/bin/realpath "${target/#\~/$HOME}")
+	rex do sesh_open "label=$(label "$path")" "path=$path" >/dev/null
 	;;
 esac
