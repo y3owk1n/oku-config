@@ -48,7 +48,9 @@ status is-interactive; and begin
     alias vim fude
     alias x exit
 
+    # Linux only, macOS has Rex.
     if type -q ghostty
+        set -gx TERMINAL ghostty
         alias ssh 'ghostty +ssh --'
     end
 

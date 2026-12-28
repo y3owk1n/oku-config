@@ -12,6 +12,12 @@ ssh = { command = "ssh", apt = "openssh-client", dnf = "openssh-clients", pacman
 neru-shell = "/bin/sh"
 neru-shell-arg = "-lc"
 
+[packages]
+# The terminal. macOS has Rex, which has no Linux app.
+ghostty = "../packages/ghostty.toml"
+
 [files]
+"{{config}}/ghostty/config" = { render = "../files/ghostty/config.tmpl" }
+"{{config}}/ghostty/themes/stylix" = { render = "../files/ghostty/themes/stylix.tmpl" }
 # ghostty loads the host's mesa through this, see packages/ghostty.toml.
 "{{config}}/ghostty/egl-mesa.json" = { link = "../files/ghostty/egl-mesa.json" }

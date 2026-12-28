@@ -65,7 +65,6 @@ PAGER = "less"
 LESS = "-R"
 CLICOLOR = "1"
 COLORTERM = "truecolor"
-TERMINAL = "ghostty"
 KEYTIMEOUT = "1"
 SYSTEMD_COLORS = "true"
 

@@ -157,8 +157,8 @@ mistakes first.
 
 `[vars.theme]` in `oku.toml` holds the sixteen base16 colours. Every `.tmpl`
 under `files/` uses them as `{{theme.base00}}` and so on. Change a colour, run
-`oku sync`, and ghostty, fish, starship, lazygit, bat, btop, mimi, neru and
-the nvim palette file render again in one generation. Then run
+`oku sync`, and Rex's theme file, ghostty, fish, starship, lazygit, bat, btop,
+mimi, neru and the nvim palette file render again in one generation. Then run
 `bat cache --build` and restart the terminal. Rex keeps its own copy of the
 theme, so import `~/.config/rex/themes/stylix` again, as in step 9 of a new
 Mac, and pick the new copy.

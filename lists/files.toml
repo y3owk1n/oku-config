@@ -35,10 +35,6 @@
 # gh. hosts.yml holds a token and stays out of this repo.
 "{{config}}/gh/config.yml" = { link = "../files/gh/config.yml" }
 
-# ghostty
-"{{config}}/ghostty/config" = { render = "../files/ghostty/config.tmpl" }
-"{{config}}/ghostty/themes/stylix" = { render = "../files/ghostty/themes/stylix.tmpl" }
-
 # lazygit
 "{{config}}/lazygit/config.yml" = { render = "../files/lazygit/config.yml.tmpl" }
 

@@ -4,18 +4,6 @@ description = "Fast, native terminal emulator"
 homepage = "https://ghostty.org"
 license = "MIT"
 
-# Each artifact follows its own source. The app follows Ghostty's update feed,
-# which names a release once its download exists. Ghostty publishes no
-# checksum for it, so oku pins the first download. Set `auto-update = off` in the Ghostty
-# config, so that the app does not replace itself behind oku.
-[[artifact]]
-match = { os = "darwin" }
-version = { from = "sparkle", repo = "https://release.files.ghostty.org/appcast.xml" }
-url = "https://release.files.ghostty.org/{{version}}/Ghostty.dmg"
-app = ["Ghostty.app"]
-bin = ["Ghostty.app/Contents/MacOS/ghostty"]
-man = ["Ghostty.app/Contents/Resources/man/man1/ghostty.1"]
-
 # The AppImage mounts itself through FUSE to run, which oku checks and does not
 # install. bootstrap/linux.sh installs it.
 [host]
