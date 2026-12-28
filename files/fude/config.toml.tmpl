@@ -151,9 +151,6 @@ lsp = ["taplo"]
 [filetype.lua]
 lsp = ["lua_ls"]
 
-[filetype.nix]
-lsp = ["nixd"]
-
 [filetype.rust]
 lsp = ["rust_analyzer"]
 
@@ -408,18 +405,6 @@ root = [
   ".git",
 ]
 settings = { Lua = { telemetry = { enable = false } } }
-
-[lsp.nixd]
-root = ["flake.nix", ".git"]
-
-# nixd completes nixpkgs and this Mac's darwin options from the system
-# flake.
-[lsp.nixd.settings.nixd]
-nixpkgs = { expr = 'import (builtins.getFlake "{{home}}/nix-system-config-v2").inputs.nixpkgs { }' }
-
-[lsp.nixd.settings.nixd.options]
-darwin = { expr = '(builtins.getFlake "{{home}}/nix-system-config-v2").darwinConfigurations."Kyles-MacBook-Air".options' }
-flake-parts = { expr = '(builtins.getFlake "{{home}}/nix-system-config-v2").debug.options' }
 
 # A Cargo workspace gets one server, not one for each crate.
 [lsp.rust_analyzer]
