@@ -41,6 +41,7 @@ skills-vercel = "../packages/skills-vercel.toml"
 # external skills, named <prefix>_<skill>
 "{{home}}/.claude/skills/anthropic_frontend-design" = { link = "{{pkg.skills-anthropic}}/skills/frontend-design", also = ["{{home}}/.agents/skills/anthropic_frontend-design", "{{config}}/opencode/skills/anthropic_frontend-design"] }
 "{{home}}/.claude/skills/caveman_caveman" = { link = "{{pkg.skills-caveman}}/skills/caveman", also = ["{{home}}/.agents/skills/caveman_caveman", "{{config}}/opencode/skills/caveman_caveman"] }
+"{{home}}/.claude/skills/cursor_technical-writing" = { link = "{{pkg.skills-cursor}}/pstack/skills/technical-writing", also = ["{{home}}/.agents/skills/cursor_technical-writing", "{{config}}/opencode/skills/cursor_technical-writing"] }
 "{{home}}/.claude/skills/cursor_unslop" = { link = "{{pkg.skills-cursor}}/pstack/skills/unslop", also = ["{{home}}/.agents/skills/cursor_unslop", "{{config}}/opencode/skills/cursor_unslop"] }
 "{{home}}/.claude/skills/cursor-team-kit_deslop" = { link = "{{pkg.skills-cursor}}/cursor-team-kit/skills/deslop", also = ["{{home}}/.agents/skills/cursor-team-kit_deslop", "{{config}}/opencode/skills/cursor-team-kit_deslop"] }
 "{{home}}/.claude/skills/emil_animation-vocabulary" = { link = "{{pkg.skills-emil}}/skills/animation-vocabulary", also = ["{{home}}/.agents/skills/emil_animation-vocabulary", "{{config}}/opencode/skills/emil_animation-vocabulary"] }
