@@ -2303,11 +2303,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'niwa'
 ref = 'github:y3owk1n/niwa#niwa-main'
-commit = '2abe02eb41f96707de9850191e13b0faedc400e9'
-manifest_sha256 = '6703d1f4e3005e4af3d85cd59a809c9a0853dbe23848d710d568ad2d56db11e3'
-version = '2026.12.29-2abe02e'
+commit = 'ea376e184cd0e4f8a22486c6656aed9f39c56fa9'
+manifest_sha256 = 'bf05d64674d675935a724122bdd891e8d5bd3a2d71864fdcd8748e4e79a2b543'
+version = '2026.12.29-ea376e1'
 tag = 'main'
-tag_commit = '2abe02eb41f96707de9850191e13b0faedc400e9'
+tag_commit = 'ea376e184cd0e4f8a22486c6656aed9f39c56fa9'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2317,7 +2317,7 @@ vendor_sha256 = 'fbbdf43736628e204bb55be2befab986e1fbf01c95a1fc415675a4995907494
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/niwa#.oku/go.toml'
-commit = '2abe02eb41f96707de9850191e13b0faedc400e9'
+commit = 'ea376e184cd0e4f8a22486c6656aed9f39c56fa9'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2332,7 +2332,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'lima'
 ref = 'github:y3owk1n/niwa#.oku/lima.toml'
-commit = '2abe02eb41f96707de9850191e13b0faedc400e9'
+commit = 'ea376e184cd0e4f8a22486c6656aed9f39c56fa9'
 manifest_sha256 = '4d00f3c82f663ed00751c59761877a91efd5e36a62a41ba255039c34db92a5ae'
 version = '2.3.2'
 signer_workflow = 'lima-vm/lima/.github/workflows/release.yml'
@@ -2348,7 +2348,7 @@ verified = 'sigstore'
 [[package.dep]]
 name = 'qemu'
 ref = 'github:y3owk1n/niwa#.oku/qemu.toml'
-commit = '2abe02eb41f96707de9850191e13b0faedc400e9'
+commit = 'ea376e184cd0e4f8a22486c6656aed9f39c56fa9'
 manifest_sha256 = '9f43f53555d0ef962e95979e34d1cd6fc4e16047647d45d38b3a40a89cc8073f'
 version = '11.2.0'
 
