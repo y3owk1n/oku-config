@@ -18,7 +18,7 @@ way or not at all.
 | `lists/packages.toml` | Packages and fonts for every OS, prebuilt or built from source, grouped by what they are for |
 | `lists/apps.toml` | Desktop apps for more than one OS, written from the Homebrew cask data |
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
-| `lists/ai.toml` | Agent skills and instructions, linked into Claude Code and `~/.agents` |
+| `lists/ai.toml` | Agent skills and instructions, linked into Claude Code and `~/.agents`, and the Claude Code settings |
 | `lists/darwin.toml` | What macOS alone gets: apps, the window tools, the system-scope apps, configs and `[host]` |
 | `lists/macos.toml` | 216 macOS settings, included from `lists/darwin.toml` |
 | `lists/linux.toml`, `lists/windows.toml` | What Linux or Windows alone gets |
@@ -36,10 +36,11 @@ way or not at all.
    xcode-select --install
    ```
 
-   Then install oku, 0.19.0 or newer:
+   Then install oku, 0.20.0 or newer. Until that release is out, take the
+   nightly, because 0.19.0 does not know the `merge` entry in `lists/ai.toml`:
 
    ```sh
-   curl -fsSL https://raw.githubusercontent.com/y3owk1n/oku/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/y3owk1n/oku/main/install.sh | OKU_VERSION=nightly sh
    ```
 
    Add the hook line it prints to the shell startup file, and open a new shell.
@@ -150,6 +151,8 @@ oku doctor           # check the setup, including the age key
 
 Edit a config under `files/` that is a `link` (nvim, kanata, fish, the agent
 files) and it is live at once. Edit a `.tmpl` or a list and run `oku sync`.
+Edit `files/claude/settings.json` and sync too. A key in it that changes inside
+Claude Code goes back to the value here on the next sync.
 Rex reads `files/rex/` only on `rex config reload`. `rex config check` finds
 mistakes first.
 
