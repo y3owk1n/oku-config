@@ -884,7 +884,7 @@ verified = 'manifest'
 [[package]]
 name = 'ghostty'
 ref = './packages/ghostty.toml'
-manifest_sha256 = '08867ecefda407aadea701ce807e15b094894904549244eae47aa8ae65dda494'
+manifest_sha256 = 'd3e8023dccc36e7d9af3fe6daed42b353770e4372027e23f2998ae5273badd30'
 version = '1.4.0'
 tag = 'v1.4.0'
 
@@ -2254,11 +2254,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '10e8e6d7bd3725582c07c2642b015dc6b285e770'
+commit = '57b669e740608e40d5e2364f424dce7a78c6dcb7'
 manifest_sha256 = 'fe5a63ab370ac13b789eef1237b29dd3183624add4684cacbc11294f0d57a522'
-version = '2026.12.28-10e8e6d'
+version = '2026.12.29-57b669e'
 tag = 'main'
-tag_commit = '10e8e6d7bd3725582c07c2642b015dc6b285e770'
+tag_commit = '57b669e740608e40d5e2364f424dce7a78c6dcb7'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2276,7 +2276,7 @@ vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54eda
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '10e8e6d7bd3725582c07c2642b015dc6b285e770'
+commit = '57b669e740608e40d5e2364f424dce7a78c6dcb7'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2361,27 +2361,27 @@ impure = true
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.26-fccbf60'
+version = '2026.12.29-9e12583'
 tag = 'nightly'
-tag_commit = 'fccbf6028b2cb197d295a64d4f968dfe53d0590f'
+tag_commit = '9e12583694a2458e713123b716b23839eac9c93e'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = '45c6a74129426fdbe817b1cff706fb36cf62b42d7ec438ddc736b42665e9c356'
+sha256 = 'f991626b0d8e329b7a9923f7a779d0cc93dc68d5ca9903f15cb969201be1c585'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = '99416c05c3267e3ca70f4cf5305928b4dd2774f8e8f58199b0bee7df950a7695'
+sha256 = '1202e3d062f39f1c7d56b0c7fb959a1926368f3839dc742a05dbd0ddd5386010'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = 'd5a5e3c2fa782d57462e951498f4b8c4c23f7a83acc295422117e7f7a81fa9f5'
+sha256 = '6dc5ca8a5333d9824a190d260fff093a976c181949384299d5d6bb755ed89e95'
 verified = 'published'
 
 [[package]]
@@ -4167,9 +4167,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f5fb6b8d4db5a4ef631c49cf9459234ec5141ad3c2c2de02720d29e60067f3cf'
-version = '2026.12.28-515153c'
+version = '2026.12.29-21a2ea8'
 tag = 'main'
-tag_commit = '515153c48278e228906827ef27ff4b20584603b8'
+tag_commit = '21a2ea88a5d73022a8f8079f6a710399e343113b'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4203,9 +4203,9 @@ strategy = 'build'
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
 manifest_sha256 = '9338b945009a34d51acfd09edf984acdb3ca2653e901908eb92fa2bcc8330985'
-version = '2026.12.24-340e829'
+version = '2026.12.29-09d3502'
 tag = 'main'
-tag_commit = '340e829872be0f85363f0e863ba966bcd5be287f'
+tag_commit = '09d35021026cae7542b17d4df529a1a0b4ec3546'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4256,7 +4256,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = '819f91c3286131bf8e07f11da94cf50c68de6603'
+commit = 'f3d4879bcd3a55305b2e46d387b503c4a19d2fdb'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
