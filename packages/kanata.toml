@@ -9,13 +9,8 @@ from = "github-releases"
 repo = "jtroo/kanata"
 strip_prefix = "v"
 
-# kanata needs root and the Karabiner VirtualHIDDevice driver on macOS, and
-# access to /dev/uinput on Linux. oku installs the program only, the owner
-# starts it by hand as before. Upstream builds Linux for x86-64 only.
-# Upstream stopped publishing sha256sums in v1.13.0, so oku checks the
-# digest GitHub publishes for each asset.
-# kanata's docs/setup-macos.md names the supported Karabiner driver version
-# (v8.0.0 as of v1.13.0). Move packages/karabiner-driver.toml together.
+# kanata's docs/setup-macos.md names the driver it needs, so move
+# packages/karabiner-driver.toml along.
 [[artifact]]
 match = { os = "darwin", arch = "arm64" }
 url = "https://github.com/jtroo/kanata/releases/download/{{tag}}/macos-binaries-arm64.zip"

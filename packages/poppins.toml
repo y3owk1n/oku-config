@@ -4,8 +4,7 @@ description = "Poppins, a geometric sans serif family"
 homepage = "https://github.com/itfoundry/Poppins"
 license = "OFL-1.1"
 
-# The foundry repo keeps the built fonts in its tree and attaches nothing to
-# its newest releases, so this pins the file at the tag that nixpkgs uses.
+# The newest releases have no files, so this pins the tree of a tag.
 [version]
 value = "4.003"
 

@@ -8,8 +8,6 @@ license = "GPL-2.0-only"
 from = "github-releases"
 repo = "fish-shell/fish-shell"
 
-# The macOS download is an app bundle that holds a relocatable fish. Upstream
-# signs its source archive only and publishes no checksum file.
 [[artifact]]
 match = { os = "darwin" }
 url = "https://github.com/fish-shell/fish-shell/releases/download/{{tag}}/fish-{{version}}.app.zip"
@@ -21,7 +19,6 @@ bin = [
 ]
 man = ["Contents/Resources/base/usr/local/share/man/man1/fish.1"]
 
-# One static program that holds its own functions and completions.
 [[artifact]]
 match = { os = "linux", arch = "arm64" }
 url = "https://github.com/fish-shell/fish-shell/releases/download/{{tag}}/fish-{{version}}-linux-aarch64.tar.xz"

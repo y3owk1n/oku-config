@@ -4,18 +4,11 @@ description = "Library that renders fonts"
 homepage = "https://freetype.org"
 license = "FTL OR GPL-2.0-or-later"
 
-# The tags of the project look like VER-2-14-3, so the version comes from
-# SourceForge, whose link to the newest file redirects to a path that holds
-# it. The project publishes no checksum, so oku pins the first download of
-# each version.
 [version]
 from = "redirect"
 repo = "https://sourceforge.net/projects/freetype/files/latest/download"
 regex = '/freetype2/([0-9.]+)/'
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -32,11 +25,6 @@ when = [{ os = "darwin" }, { os = "linux" }]
 [runtime]
 deps = [{ ref = "./libpng.toml", version = "~1.6" }]
 
-# zlib and bzip2 come from the system. HarfBuzz and brotli stay off, so the
-# library needs libpng alone.
-# The two RPATH flags are for Linux. cmake passes its own -rpath, so the linker
-# ignores the LD_RUN_PATH that oku sets, and cmake drops the paths on install.
-# With the flags a library finds the others of this package and its deps.
 [[build.step]]
 run = """
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX={{prefix}} \

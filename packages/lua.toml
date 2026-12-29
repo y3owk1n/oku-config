@@ -4,13 +4,10 @@ description = "Lua 5.1, the version Neovim plugins are written for"
 homepage = "https://www.lua.org"
 license = "MIT"
 
-# Held at the last 5.1 release on purpose. lua.org publishes no later 5.1.
+# The last 5.1 release.
 [version]
 value = "5.1.5"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -20,8 +17,6 @@ make = { command = "make", apt = "build-essential", dnf = "make", pacman = "base
 needs = ["cc", "make"]
 source = { url = "https://www.lua.org/ftp/lua-{{version}}.tar.gz", sha256 = "2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333", strip = 1 }
 
-# oku links man pages from share/man only, and lua installs to man by default.
-# luaconf.h searches /usr/local for modules unless LUA_ROOT names the package.
 [[build.step]]
 run = """
 sed -i.bak 's|#define LUA_ROOT.*|#define LUA_ROOT "{{prefix}}/"|' src/luaconf.h
@@ -31,9 +26,7 @@ make install INSTALL_TOP={{prefix}} INSTALL_MAN={{prefix}}/share/man/man1
 shell = "sh"
 when = { os = "darwin" }
 
-# `make linux` needs the readline headers, which a plain machine lacks. This is
-# the same build without readline: POSIX, and dlopen for the C modules that
-# luarocks installs. Only the prompt of `lua` loses line editing.
+# `make linux` needs the readline headers. This is the same build without them.
 [[build.step]]
 run = """
 sed -i.bak 's|#define LUA_ROOT.*|#define LUA_ROOT "{{prefix}}/"|' src/luaconf.h

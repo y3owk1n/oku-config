@@ -3,20 +3,11 @@ name = "orbstack"
 description = "Docker containers and Linux machines, a replacement for Docker Desktop"
 homepage = "https://orbstack.dev"
 
-# OrbStack updates itself in ~/Applications. oku replaces that copy on the next
-# `oku update` of this package. The download link redirects to a file named
-# after the version and a build number, such as 2.2.3_20963, and oku takes
-# both as the version. OrbStack publishes no checksum, so oku pins the first
-# download of each version.
 [version]
 from = "redirect"
 repo = "https://orbstack.dev/download/stable/latest/arm64"
 regex = '/OrbStack_v([0-9.]+_[0-9]+)_arm64\.dmg'
 
-# orb, orbctl, docker and kubectl run the app's copy in ~/Applications while it
-# is this version, and the copy in the oku store once the app updates itself.
-# docker, docker-buildx and docker-compose are links to docker-tools,
-# which picks the program by the name it was called with.
 [[artifact]]
 match = { os = "darwin", arch = "arm64" }
 url = "https://cdn-updates.orbstack.dev/arm64/OrbStack_v{{version}}_arm64.dmg"

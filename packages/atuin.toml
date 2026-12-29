@@ -33,8 +33,7 @@ strip = 1
 bin = ["atuin"]
 completions = { generate = "atuin gen-completions --shell {{shell}}" }
 
-# The same command the home-manager module runs for atuin 18.13.0 and newer.
-# It needs `[daemon] enabled = true` in ~/.config/atuin/config.toml.
+# Needs `[daemon] enabled = true` in ~/.config/atuin/config.toml.
 [[service]]
 name = "atuin"
 command = "bin/atuin"

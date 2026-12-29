@@ -9,7 +9,6 @@ from = "github-releases"
 repo = "jackielii/skhd.zig"
 strip_prefix = "v"
 
-# Upstream publishes no checksum file, so oku pins the first download.
 [[artifact]]
 match = { os = "darwin", arch = "arm64" }
 url = "https://github.com/jackielii/skhd.zig/releases/download/{{tag}}/skhd-arm64-macos.tar.gz"
@@ -22,7 +21,6 @@ url = "https://github.com/jackielii/skhd.zig/releases/download/{{tag}}/skhd-x86_
 bin = ["skhd.app/Contents/MacOS/skhd", "skhd.app/Contents/MacOS/skhd-grabber"]
 app = ["skhd.app"]
 
-# skhd reads ~/.config/skhd/skhdrc by default.
 [[service]]
 name = "skhd"
 command = "bin/skhd"

@@ -4,8 +4,7 @@ description = "TOML toolkit and language server"
 homepage = "https://github.com/tamasfe/taplo"
 license = "MIT"
 
-# A manifest here, not github:tamasfe/taplo, because GitHub's API answers 422
-# to commits/HEAD for this repo and oku cannot resolve the ref (oku#499).
+# Not github:tamasfe/taplo, GitHub's API answers 422 for it (oku#499).
 [version]
 from = "github-releases"
 repo = "tamasfe/taplo"

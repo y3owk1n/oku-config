@@ -4,19 +4,12 @@ description = "PDF rendering library with pdftoppm, pdftotext and other tools"
 homepage = "https://poppler.freedesktop.org"
 license = "GPL-2.0-only OR GPL-3.0-only"
 
-# The archives are on the project's own server, and its tags on
-# gitlab.freedesktop.org lag behind them, so the version is the first archive
-# that the home page names, which is the newest. The project signs its
-# archives but publishes no checksum, so oku pins the first download of each
-# version.
+# The tags on gitlab.freedesktop.org lag, so the version comes from the home page.
 [version]
 from = "page"
 repo = "https://poppler.freedesktop.org/"
 regex = 'poppler-([0-9.]+)\.tar\.xz'
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -32,15 +25,6 @@ when = [{ os = "darwin" }, { os = "linux" }]
 [runtime]
 deps = ["./brotli.toml", "./freetype.toml", "./fontconfig.toml", "./jpeg-turbo.toml", { ref = "./libpng.toml", version = "~1.6" }, "./libtiff.toml", "./openjpeg.toml"]
 
-# The command line tools and the library they share, nothing else. cairo is
-# off, so there is no pdftocairo. The glib, Qt and C++ bindings, signatures
-# (NSS, GPGME), curl, Boost, HarfBuzz and colour management (lcms2) are off
-# as well.
-# JPEG 2000 images decode through openjpeg. Brotli streams decode through
-# brotli, which cmake finds with pkg-config. zlib comes from the system.
-# The two RPATH flags are for Linux. cmake passes its own -rpath, so the linker
-# ignores the LD_RUN_PATH that oku sets, and cmake drops the paths on install.
-# With the flags a library finds the others of this package and its deps.
 [[build.step]]
 run = """
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX={{prefix}} \

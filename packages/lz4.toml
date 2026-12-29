@@ -4,15 +4,11 @@ description = "Extremely fast compression algorithm"
 homepage = "https://lz4.org"
 license = "BSD-2-Clause"
 
-# The source is a git tag, which needs no sha256, so oku follows new releases.
 [version]
 from = "github-releases"
 repo = "lz4/lz4"
 strip_prefix = "v"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }

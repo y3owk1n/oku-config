@@ -4,14 +4,10 @@ description = "Library that finds and configures fonts, with fc-list and fc-matc
 homepage = "https://www.freedesktop.org/wiki/Software/fontconfig/"
 license = "MIT"
 
-# Newer releases build with meson alone. 2.15.0 is the last archive that holds
-# a configure script, so the version is fixed on purpose.
+# The last release with a configure script, newer ones need meson.
 [version]
 value = "2.15.0"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -29,10 +25,6 @@ when = [{ os = "darwin" }, { os = "linux" }]
 [runtime]
 deps = ["./freetype.toml", { ref = "./libpng.toml", version = "~1.6" }]
 
-# expat comes from the system, and configure finds it and freetype through
-# pkg-config. The font directories are those of macOS. The store is read-only,
-# so the cache that matters is the one in the user's home, and make install
-# must not fill a cache inside the sandbox.
 [[build.step]]
 run = """
 ./configure --prefix={{prefix}} --disable-silent-rules --disable-dependency-tracking --disable-docs --disable-nls \

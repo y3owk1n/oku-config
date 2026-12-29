@@ -9,8 +9,6 @@ from = "github-releases"
 repo = "Kitware/CMake"
 strip_prefix = "v"
 
-# Kitware's own universal build. The archive holds CMake.app, and strip = 3
-# leaves its Contents directory, so bin/cmake finds share/cmake-* next to it.
 [[artifact]]
 match = { os = "darwin" }
 url = "https://github.com/Kitware/CMake/releases/download/{{tag}}/cmake-{{version}}-macos-universal.tar.gz"

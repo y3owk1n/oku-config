@@ -4,26 +4,16 @@ description = "Lossy PNG compressor"
 homepage = "https://pngquant.org"
 license = "GPL-3.0-or-later"
 
-# The git repo keeps libimagequant in a submodule, which a tag archive leaves
-# out. The crate from crates.io is complete and has its Cargo.lock, so the
-# version follows crates.io, and oku checks each .crate against the sha256
-# that crates.io publishes for it.
 [version]
 from = "crates"
 repo = "pngquant"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
 
-# The static feature makes libpng-sys and lcms2-sys compile their bundled C
-# with cc alone, so the build needs no cmake and no pkg-config. The libpng that
-# the locked libpng-sys 1.1.9 bundles includes <fp.h> when
-# TARGET_OS_MAC is defined. Apple clang now defines it by itself and the macOS
-# SDK has no fp.h, so the macOS build turns those built-in macros off.
+# The bundled libpng includes <fp.h> when TARGET_OS_MAC is defined. Apple clang
+# defines it and the SDK has no fp.h, so the macOS build turns it off.
 [build]
 needs = ["cc"]
 deps = ["./rust.toml"]

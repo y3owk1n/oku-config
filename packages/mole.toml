@@ -4,22 +4,15 @@ description = "Clean, uninstall, analyze and monitor a Mac from the terminal"
 homepage = "https://github.com/tw93/Mole"
 license = "MIT"
 
-# The tags start with a capital V.
 [version]
 from = "github-releases"
 repo = "tw93/Mole"
 strip_prefix = "V"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 git = { command = "git", apt = "git", dnf = "git", pacman = "git", when = { os = "linux" } }
 
-# The release holds the two Go helpers only. The mole program is a shell script
-# that wants lib/ and bin/ next to itself, so the tree goes to libexec and
-# bin/mole links to it. The script follows the link to find its files.
 [build]
 needs = ["git"]
 deps = [{ ref = "./go.toml", version = "~1.26" }]
@@ -48,6 +41,5 @@ ln -s ../libexec/mole/mo {{prefix}}/bin/mo
 """
 shell = "sh"
 
-# The script finds lib/ next to itself, so it runs from the source tree.
 [[build.step]]
 install = { completions = { generate = "./mole completion {{shell}}", name = "mole" } }

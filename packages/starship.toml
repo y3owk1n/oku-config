@@ -9,7 +9,6 @@ from = "github-releases"
 repo = "starship/starship"
 strip_prefix = "v"
 
-# Completions come from the program itself, the release holds none.
 [[artifact]]
 match = { os = "linux", arch = "amd64", libc = "glibc" }
 url = "https://github.com/starship/starship/releases/download/{{tag}}/starship-x86_64-unknown-linux-gnu.tar.gz"

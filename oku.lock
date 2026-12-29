@@ -106,7 +106,7 @@ commands = true
 [[package]]
 name = 'atuin'
 ref = './packages/atuin.toml'
-manifest_sha256 = '7c90e9c1e0f945008cebd35931706479f6238c65581adf9bbc2c5f23caebe902'
+manifest_sha256 = '142a4010d2e0715fc0c3f09bb9befe0fa74296d8ea677aa4ac53e8578365ef03'
 version = '18.29.0'
 tag = 'v18.29.0'
 
@@ -156,7 +156,7 @@ vendor_sha256 = '90d3f5e39ab327bea4f69955db3b589836e0851db641214d3e3a22be8838af0
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -182,7 +182,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -261,7 +261,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'brotli'
 ref = './packages/brotli.toml'
-manifest_sha256 = '0f201ff5339c6e5760e6cd10188923ada2e13d5e1b0dbc7a05086095216abaf4'
+manifest_sha256 = 'ff73059406d5e360b2e4838ffc0d97f3b2df7d9661f33fd2ba81cbf84f73c9b7'
 version = '1.2.1'
 tag = 'v1.2.1'
 
@@ -278,7 +278,7 @@ strategy = 'build'
 [[package.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -304,7 +304,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'btop'
 ref = './packages/btop.toml'
-manifest_sha256 = 'ad1ccd6aabfdda409fa611c6ffebaa8c75897e496eb81108586e10d0b8cf4a04'
+manifest_sha256 = 'c28e74ecb24fd407ebcfe08efa162a11de65550a84f65f5e03b1c2cdb67264f0'
 version = '1.4.8'
 tag = 'v1.4.8'
 
@@ -352,7 +352,7 @@ verified = 'first-use'
 [[package]]
 name = 'coreutils'
 ref = './packages/coreutils.toml'
-manifest_sha256 = 'de2e3354f5586b2a17628f517eb8efd5b6fbd16bad662dbb00c08bebb8781cd2'
+manifest_sha256 = 'a0ac2ab29bf20ff61263a52b78a205df2fbb82c6fb3e5cd005b17db3798938fc'
 version = '9.13'
 tag = 'v9.13'
 
@@ -394,7 +394,7 @@ verified = 'published'
 [[package]]
 name = 'discord'
 ref = './packages/discord.toml'
-manifest_sha256 = '5bdd325fd3556b3a92c8a9e4b1a46d4e8dd39cf0694d0889e99d5af457f97daf'
+manifest_sha256 = 'a6c3ea04550c02d55de50e02b6235d8f0d231ca062c39f28c9be68008be152a7'
 version = '0.0.429'
 
 [package.platform]
@@ -415,7 +415,7 @@ version = '1.0.177'
 [[package]]
 name = 'eza'
 ref = './packages/eza.toml'
-manifest_sha256 = 'ee02bbceee69cf8a5f9d363dad25b748fa507a7d8bd29d674ca11eb8825fb78f'
+manifest_sha256 = 'cf52d6ba2e157ad6245cdb4f53a6199debdf8770e6fe8629a758db5f4d63b28e'
 version = '0.23.5'
 tag = 'v0.23.5'
 
@@ -435,7 +435,7 @@ vendor_sha256 = '9e2b544906cef85c54fa15a06960d8d2fa249aa7e65f183bf831d56a39458b4
 [[package.dep]]
 name = 'rust'
 ref = './packages/rust.toml'
-manifest_sha256 = '71649119111a90a09672c0315ca6b3e44704ffc9649bfc1c74e02570ad8b42a5'
+manifest_sha256 = '3b32c19d1d6afa362ce5d238bbdb495a80a7114ad2f08423d73cc4ab8bb3cb31'
 version = '1.101.0'
 
 [package.dep.platform]
@@ -477,7 +477,7 @@ verified = 'published'
 [[package]]
 name = 'ffmpeg'
 ref = './packages/ffmpeg.toml'
-manifest_sha256 = '39c883b8b6fa4ef53ab7bf199062b651b6eb78e915ffbfe488274aad0307218b'
+manifest_sha256 = 'ce4ffee605c894fb0fcbd24eba59279039a8a28044a644cdb565b8414de50f75'
 version = '6.1.1'
 tag = 'b6.1.1'
 
@@ -503,7 +503,7 @@ verified = 'published'
 [[package]]
 name = 'ffprobe'
 ref = './packages/ffprobe.toml'
-manifest_sha256 = '4fc4dd3232895be15f3b7e94e00b7eec703327f2e08115483c4e611d0d5cc9ad'
+manifest_sha256 = 'd552e6582afc5a0dd4c0b1b66b461131ddf500ebc937d780c56f40381bc50e49'
 version = '6.1.1'
 tag = 'b6.1.1'
 
@@ -529,7 +529,7 @@ verified = 'published'
 [[package]]
 name = 'firefox'
 ref = './packages/firefox.toml'
-manifest_sha256 = 'a6f57aa3dd145c6d801bca7cf79189f1d7fd03e9f9412e714d60d73efb047829'
+manifest_sha256 = '11fa4e9fd2a91f6f2cd57270d7c79032cd2077fef4b7b80fd91d826adcd99d6f'
 version = '162.0.2'
 
 [package.platform]
@@ -554,7 +554,7 @@ verified = 'first-use'
 [[package]]
 name = 'fish'
 ref = './packages/fish.toml'
-manifest_sha256 = '2d18094e86e081400f8bb91455042a7433f9952038c754d02f004f38bf8ef97c'
+manifest_sha256 = '10653ff4d4eabf564a0b686d4b4423f82e2cf7d43f29cca9c604a6314347d4c8'
 version = '4.10.0'
 
 [package.platform]
@@ -600,7 +600,7 @@ vendor_sha256 = '052b75b2adc5a27a67de66690103caf62f29abd6b15e329172d7248356d2c6f
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -626,7 +626,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -833,7 +833,7 @@ verified = 'published'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -859,7 +859,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'ghostscript'
 ref = './packages/ghostscript.toml'
-manifest_sha256 = '3e38eb055e52536a140aab572ba6dc1f5bf7865350c17816b00e6c975720015e'
+manifest_sha256 = '36b2049152cb38f6930ad4e17848643211785179801c51f98ccbb0eb5d5eed15'
 version = '10.08.1'
 
 [package.platform]
@@ -908,7 +908,7 @@ tag = 'v1.4.0'
 [[package]]
 name = 'gifsicle'
 ref = './packages/gifsicle.toml'
-manifest_sha256 = 'caae6c2c2648f3aad8796b5f42b6392983fc48e75d6a6cbea57c3a2be4338e6e'
+manifest_sha256 = 'a37f2174b579db1c73577c86b8210b81beecc31418ac94a0a4ee7e3209674790'
 version = '1.100'
 tag = 'v1.100'
 
@@ -963,7 +963,7 @@ verified = 'published'
 [[package]]
 name = 'helium'
 ref = './packages/helium.toml'
-manifest_sha256 = '0e0c023eb52987b367e21942550bec43c878761c8915a661e439be1bbb78981f'
+manifest_sha256 = 'c42e88f46b4835f2519fbb16e4e043295f2179e92f8e42c3b04c86bbaa038e4c'
 version = '0.23.4.1'
 
 [package.platform]
@@ -991,7 +991,7 @@ version = '0.23.4.1'
 [[package]]
 name = 'imagemagick'
 ref = './packages/imagemagick.toml'
-manifest_sha256 = 'dafa1a42d27ddba413f442cb61e5f1ac09ada39c48ca5da281ae84aaa1f4d376'
+manifest_sha256 = 'eb66e6d9d303670c78358859617de5045dbf814a3dae33df2547454c586c5016'
 version = '7.1.2-39'
 
 [package.platform]
@@ -1007,7 +1007,7 @@ strategy = 'build'
 [[package.dep]]
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
-manifest_sha256 = '240a68735aeef089a4c9246edd7ddfea0101df8a152bb92ac6cf07e09422a1bc'
+manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
 version = '3.0.11'
 tag = 'pkgconf-3.0.11'
 
@@ -1033,7 +1033,7 @@ verified = 'published'
 [[package.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.platform]
@@ -1049,7 +1049,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1075,7 +1075,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -1101,7 +1101,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'libtiff'
 ref = './packages/libtiff.toml'
-manifest_sha256 = 'bea7941f4ddcada559e1dbc150a222aef98a067a8add5bc824a343a11165505f'
+manifest_sha256 = '4a2ff8c9f7d152dda54f4cd7c3dad5d3c59dd5d76137621014403f882f8703c4'
 version = '4.7.2'
 tag = 'v4.7.2'
 
@@ -1127,7 +1127,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1153,7 +1153,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -1169,7 +1169,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1195,7 +1195,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -1211,7 +1211,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1237,7 +1237,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'libwebp-lib'
 ref = './packages/libwebp-lib.toml'
-manifest_sha256 = '3a80f68c33be2c4a7cd427393bcef093ada97a288a68e6022ca50f15c96a4786'
+manifest_sha256 = '2005d87f94fb6c00058c30abdb0897dfe48c2cb7a08ad7a8fbcfe78069f2f55e'
 version = '1.6.0'
 tag = 'v1.6.0'
 
@@ -1263,7 +1263,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1289,7 +1289,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.platform]
@@ -1314,7 +1314,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1340,7 +1340,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -1366,7 +1366,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -1392,7 +1392,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'xz'
 ref = './packages/xz.toml'
-manifest_sha256 = 'ef8b06ff9333527e1c886c37753766a0eb562bdf17024a518817d1e595453bc3'
+manifest_sha256 = '54f66070f39e4475cafe3f2cd0769772ff8b306d16f81f9b1ebee771a55ed566'
 version = '5.8.5'
 tag = 'v5.8.5'
 
@@ -1418,7 +1418,7 @@ verified = 'published'
 [[package.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.platform]
@@ -1434,7 +1434,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1460,7 +1460,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -1486,7 +1486,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'libtiff'
 ref = './packages/libtiff.toml'
-manifest_sha256 = 'bea7941f4ddcada559e1dbc150a222aef98a067a8add5bc824a343a11165505f'
+manifest_sha256 = '4a2ff8c9f7d152dda54f4cd7c3dad5d3c59dd5d76137621014403f882f8703c4'
 version = '4.7.2'
 tag = 'v4.7.2'
 
@@ -1512,7 +1512,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1538,7 +1538,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -1554,7 +1554,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1580,7 +1580,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -1596,7 +1596,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1622,7 +1622,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'libwebp-lib'
 ref = './packages/libwebp-lib.toml'
-manifest_sha256 = '3a80f68c33be2c4a7cd427393bcef093ada97a288a68e6022ca50f15c96a4786'
+manifest_sha256 = '2005d87f94fb6c00058c30abdb0897dfe48c2cb7a08ad7a8fbcfe78069f2f55e'
 version = '1.6.0'
 tag = 'v1.6.0'
 
@@ -1648,7 +1648,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1674,7 +1674,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.platform]
@@ -1699,7 +1699,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1725,7 +1725,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -1751,7 +1751,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -1777,7 +1777,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'xz'
 ref = './packages/xz.toml'
-manifest_sha256 = 'ef8b06ff9333527e1c886c37753766a0eb562bdf17024a518817d1e595453bc3'
+manifest_sha256 = '54f66070f39e4475cafe3f2cd0769772ff8b306d16f81f9b1ebee771a55ed566'
 version = '5.8.5'
 tag = 'v5.8.5'
 
@@ -1829,7 +1829,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jpegoptim'
 ref = './packages/jpegoptim.toml'
-manifest_sha256 = '56b4993de1da97f17d5812a7caeee903c28fd574bb66650e35a8d87649cb4915'
+manifest_sha256 = '998eb6e3192a61f76276befa93aa6d36242b9e69d38469a22c6536c6713b094a'
 version = '1.5.7'
 tag = 'v1.5.7'
 
@@ -1846,7 +1846,7 @@ strategy = 'build'
 [[package.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.platform]
@@ -1862,7 +1862,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1888,7 +1888,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.platform]
@@ -1904,7 +1904,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -1960,7 +1960,7 @@ verified = 'sigstore'
 [[package]]
 name = 'kanata'
 ref = './packages/kanata.toml'
-manifest_sha256 = '70eeced58de3471d91f8ae0f496819f8b099046e6c928752f2484aff75ef3df7'
+manifest_sha256 = 'f255153f4c8ef249dbd44b5b2dfbcbd82e0cce984977e14483e83f589f297fbe'
 version = '1.13.0'
 tag = 'v1.13.0'
 
@@ -1980,7 +1980,7 @@ verified = 'published'
 [[package]]
 name = 'karabiner-driver'
 ref = './packages/karabiner-driver.toml'
-manifest_sha256 = '18eabbb0832e914a6b6224edf1226c9c2390d7de5406ab7d72afdc70a02d0738'
+manifest_sha256 = '6a0dea13dbf807a77dbc76ade7c4f13fe06eb4dad120633692718b2935a97654'
 version = '8.0.0'
 
 [package.platform]
@@ -1993,7 +1993,7 @@ verified = 'manifest'
 [[package]]
 name = 'lazygit'
 ref = './packages/lazygit.toml'
-manifest_sha256 = 'cc927bbbb42456c52ec496797aba9c4d1a42bb8b17b22595eb43fa5acf3fe6f8'
+manifest_sha256 = '82bd659c23a2fb6d5d338065a36ce081f1124cfce0d0b8bd05b2b74a02e33c44'
 version = '0.69.0'
 tag = 'v0.69.0'
 
@@ -2022,7 +2022,7 @@ commands = true
 [[package]]
 name = 'libwebp'
 ref = './packages/libwebp.toml'
-manifest_sha256 = 'aaa7c4a8e3c46f92d884e3369b94c432e0febbc706d5e5d3cbf42dc5415d6dc0'
+manifest_sha256 = '2d5cb844d24d37508d94b022170ede41b4f3d595aeb603e2750c85b7cbd76fd3'
 version = '1.6.0'
 tag = 'v1.6.0'
 
@@ -2036,16 +2036,18 @@ sha256 = 'bc6bf84cc70f3f8574fba797d1e4a7dea4feebe9fa4be919f202413ea2b3b8f2'
 strategy = 'artifact'
 url = 'https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0-linux-x86-64.tar.gz'
 sha256 = '1c5ffab71efecefa0e3c23516c3a3a1dccb45cc310ae1095c6f14ae268e38067'
+verified = 'first-use'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0-linux-aarch64.tar.gz'
 sha256 = '69f5eebe203e0f3942fe37986209a1725741be19c152950a4283b376c95ec798'
+verified = 'first-use'
 
 [[package]]
 name = 'lua'
 ref = './packages/lua.toml'
-manifest_sha256 = '97d21d9fbc1ad4062d055bc05082c68ebd95eefc5ec22e05bbf676b8b21c8392'
+manifest_sha256 = 'c4811d07eac2952fe8b1902e107f2f31cb8c4ffdf675a35837d08d4ad1ac165b'
 version = '5.1.5'
 
 [package.platform]
@@ -2070,7 +2072,7 @@ verified = 'manifest'
 [[package]]
 name = 'luarocks'
 ref = './packages/luarocks.toml'
-manifest_sha256 = 'b39dab346ce97911d75757166f54ffc33e30081ce6612e5bfe1b24ec05084e10'
+manifest_sha256 = 'aba3a10d2e6d122bbd8fc9d9ede40379d2d3233fc0f89de50723600547c54ede'
 version = '3.13.0'
 tag = 'v3.13.0'
 
@@ -2096,7 +2098,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'lua'
 ref = './packages/lua.toml'
-manifest_sha256 = '97d21d9fbc1ad4062d055bc05082c68ebd95eefc5ec22e05bbf676b8b21c8392'
+manifest_sha256 = 'c4811d07eac2952fe8b1902e107f2f31cb8c4ffdf675a35837d08d4ad1ac165b'
 version = '5.1.5'
 
 [package.dep.platform]
@@ -2121,7 +2123,7 @@ verified = 'manifest'
 [[package.dep]]
 name = 'lua'
 ref = './packages/lua.toml'
-manifest_sha256 = '97d21d9fbc1ad4062d055bc05082c68ebd95eefc5ec22e05bbf676b8b21c8392'
+manifest_sha256 = 'c4811d07eac2952fe8b1902e107f2f31cb8c4ffdf675a35837d08d4ad1ac165b'
 version = '5.1.5'
 
 [package.dep.platform]
@@ -2146,7 +2148,7 @@ verified = 'manifest'
 [[package]]
 name = 'marksman'
 ref = './packages/marksman.toml'
-manifest_sha256 = '47a802ac909c5f0c52029abdfe25c8b5e03b60b1e93fa60a26c53b955b4da36f'
+manifest_sha256 = '48073fcc6f11c5397492e6884c94c6004618415bb6f69558ffd282943ffa032d'
 version = '2026-12-18'
 
 [package.platform]
@@ -2226,7 +2228,7 @@ sha256 = 'b98f2cc69fd9147fe4d405d859c57504571adec0d3611c3eefd04107c7ac00d0'
 [[package]]
 name = 'mole'
 ref = './packages/mole.toml'
-manifest_sha256 = 'b3eab2b99ef01741e7a15eb8138099a633c61409907c5abbdfb39c0ab3b2b5da'
+manifest_sha256 = '59917e78f7ad13d6f2bcdb1f2b2944fd0e1020d3cf7cdbb64b946e8bcd427de4'
 version = '1.78.0'
 tag = 'V1.78.0'
 
@@ -2328,7 +2330,7 @@ verified = 'published'
 [[package]]
 name = 'optipng'
 ref = './packages/optipng.toml'
-manifest_sha256 = '10a174fef3b6cb1a00524ba075e02b898799dc21dc47736c040e93132f79026e'
+manifest_sha256 = '931913d2f4b4e199af04238a41d71b73f8e421ebc9534885117b730eec2e4b63'
 version = '7.9.1'
 
 [package.platform]
@@ -2353,7 +2355,7 @@ verified = 'first-use'
 [[package]]
 name = 'orbstack'
 ref = './packages/orbstack.toml'
-manifest_sha256 = '915ec733324f697c7c6f293200751e04e91d24e9f882f74c2435400cb98ee618'
+manifest_sha256 = '3d37c875ebc46214f068eb8dd050dfbf90d30bb92ec28b7a0ebdc3bc8df859ba'
 version = '2.3.2_25458'
 
 [package.platform]
@@ -2366,7 +2368,7 @@ verified = 'first-use'
 [[package]]
 name = 'pngquant'
 ref = './packages/pngquant.toml'
-manifest_sha256 = 'a5bf822b8ddb5bc531233051c570bcae281662d9ea0e07df6e1e0d7202a4d4ab'
+manifest_sha256 = 'ee7b702f8b0edb9e6c216e7672e792751d4e56b87b6a77fe33ae5ba36eeaf04c'
 version = '3.0.3'
 
 [package.platform]
@@ -2394,7 +2396,7 @@ vendor_sha256 = '54e379e8254c0a9b244e3bc31d1dae84ab2e56eb038cc36ea2d2313ba1b5a64
 [[package.dep]]
 name = 'rust'
 ref = './packages/rust.toml'
-manifest_sha256 = '71649119111a90a09672c0315ca6b3e44704ffc9649bfc1c74e02570ad8b42a5'
+manifest_sha256 = '3b32c19d1d6afa362ce5d238bbdb495a80a7114ad2f08423d73cc4ab8bb3cb31'
 version = '1.101.0'
 
 [package.dep.platform]
@@ -2410,7 +2412,7 @@ strategy = 'build'
 [[package]]
 name = 'poppins'
 ref = './packages/poppins.toml'
-manifest_sha256 = 'e83b3e96e61d3a8da4541403e063cbba2374206b21e1eab116fd417f14352443'
+manifest_sha256 = 'ea3072331fc2663b14cb7f0e41fe73926a4654c9b77ad4bd71b09ac0c67df7b1'
 version = '4.003'
 
 [package.platform]
@@ -2435,7 +2437,7 @@ verified = 'manifest'
 [[package]]
 name = 'poppler'
 ref = './packages/poppler.toml'
-manifest_sha256 = '14b01f33b698f516a5e6a9249f76fa157eb65c9586d0514a934237a310b7025a'
+manifest_sha256 = '01fdaf70fbe4e69457a69688542ebe8911d29a965aaa5abe2d114467f35d9c06'
 version = '26.12.0'
 
 [package.platform]
@@ -2460,7 +2462,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -2486,7 +2488,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
-manifest_sha256 = '240a68735aeef089a4c9246edd7ddfea0101df8a152bb92ac6cf07e09422a1bc'
+manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
 version = '3.0.11'
 tag = 'pkgconf-3.0.11'
 
@@ -2512,7 +2514,7 @@ verified = 'published'
 [[package.dep]]
 name = 'brotli'
 ref = './packages/brotli.toml'
-manifest_sha256 = '0f201ff5339c6e5760e6cd10188923ada2e13d5e1b0dbc7a05086095216abaf4'
+manifest_sha256 = 'ff73059406d5e360b2e4838ffc0d97f3b2df7d9661f33fd2ba81cbf84f73c9b7'
 version = '1.2.1'
 tag = 'v1.2.1'
 
@@ -2529,7 +2531,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -2555,7 +2557,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.platform]
@@ -2580,7 +2582,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -2606,7 +2608,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2632,7 +2634,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2658,7 +2660,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'fontconfig'
 ref = './packages/fontconfig.toml'
-manifest_sha256 = '5f726f59c59f1c627f4287e2bbbae7fb6f7950218a3762fa38c9d5a48436d5d3'
+manifest_sha256 = '6941d0f38d585dd1bcb9f42addc48fe4823524d0cc1728231aa1fca0bb96c220'
 version = '2.15.0'
 
 [package.dep.platform]
@@ -2683,7 +2685,7 @@ verified = 'manifest'
 [[package.dep.dep]]
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
-manifest_sha256 = '240a68735aeef089a4c9246edd7ddfea0101df8a152bb92ac6cf07e09422a1bc'
+manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
 version = '3.0.11'
 tag = 'pkgconf-3.0.11'
 
@@ -2709,7 +2711,7 @@ verified = 'published'
 [[package.dep.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.dep.platform]
@@ -2734,7 +2736,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -2760,7 +2762,7 @@ verified = 'checksum-file'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2786,7 +2788,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2812,7 +2814,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2838,7 +2840,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.dep.platform]
@@ -2863,7 +2865,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -2889,7 +2891,7 @@ verified = 'checksum-file'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2915,7 +2917,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2941,7 +2943,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -2967,7 +2969,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.platform]
@@ -2983,7 +2985,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3009,7 +3011,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3035,7 +3037,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'libtiff'
 ref = './packages/libtiff.toml'
-manifest_sha256 = 'bea7941f4ddcada559e1dbc150a222aef98a067a8add5bc824a343a11165505f'
+manifest_sha256 = '4a2ff8c9f7d152dda54f4cd7c3dad5d3c59dd5d76137621014403f882f8703c4'
 version = '4.7.2'
 tag = 'v4.7.2'
 
@@ -3061,7 +3063,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3087,7 +3089,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -3103,7 +3105,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3129,7 +3131,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -3145,7 +3147,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3171,7 +3173,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'openjpeg'
 ref = './packages/openjpeg.toml'
-manifest_sha256 = '514db145803799940ddee1dbca3aefbf8996f7c65ccd40b6f5f94899325ed349'
+manifest_sha256 = '4c7ef97ec6658f5fe987f1f915a94c0b28840584d7d331947ced8f8aa5170370'
 version = '2.5.4'
 tag = 'v2.5.4'
 
@@ -3188,7 +3190,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3214,7 +3216,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'brotli'
 ref = './packages/brotli.toml'
-manifest_sha256 = '0f201ff5339c6e5760e6cd10188923ada2e13d5e1b0dbc7a05086095216abaf4'
+manifest_sha256 = 'ff73059406d5e360b2e4838ffc0d97f3b2df7d9661f33fd2ba81cbf84f73c9b7'
 version = '1.2.1'
 tag = 'v1.2.1'
 
@@ -3231,7 +3233,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3257,7 +3259,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.platform]
@@ -3282,7 +3284,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3308,7 +3310,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3334,7 +3336,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3360,7 +3362,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'fontconfig'
 ref = './packages/fontconfig.toml'
-manifest_sha256 = '5f726f59c59f1c627f4287e2bbbae7fb6f7950218a3762fa38c9d5a48436d5d3'
+manifest_sha256 = '6941d0f38d585dd1bcb9f42addc48fe4823524d0cc1728231aa1fca0bb96c220'
 version = '2.15.0'
 
 [package.dep.platform]
@@ -3385,7 +3387,7 @@ verified = 'manifest'
 [[package.dep.dep]]
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
-manifest_sha256 = '240a68735aeef089a4c9246edd7ddfea0101df8a152bb92ac6cf07e09422a1bc'
+manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
 version = '3.0.11'
 tag = 'pkgconf-3.0.11'
 
@@ -3411,7 +3413,7 @@ verified = 'published'
 [[package.dep.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.dep.platform]
@@ -3436,7 +3438,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3462,7 +3464,7 @@ verified = 'checksum-file'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3488,7 +3490,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3514,7 +3516,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3540,7 +3542,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'freetype'
 ref = './packages/freetype.toml'
-manifest_sha256 = '55256ce5ef95fba5ae7e8b9ca93f51a5e484b643ff0b7a20806e51639f70a024'
+manifest_sha256 = '1291c653a4748a874c064d6c3aa178f35243f6e32095919943e20fdbfa6ac83f'
 version = '2.15.0'
 
 [package.dep.dep.platform]
@@ -3565,7 +3567,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3591,7 +3593,7 @@ verified = 'checksum-file'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3617,7 +3619,7 @@ verified = 'first-use'
 [[package.dep.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3643,7 +3645,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3669,7 +3671,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.platform]
@@ -3685,7 +3687,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3711,7 +3713,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'libpng'
 ref = './packages/libpng.toml'
-manifest_sha256 = 'bf03c7e3cb9a314c328249909922e3e099aa64b7b9a6e8dcc068cdce97e36ab6'
+manifest_sha256 = '3eda3f65067bb807f1325081d60499c09b3e74dccb9841d32e3c73228b17d51a'
 version = '1.6.59'
 tag = 'v1.6.59'
 
@@ -3737,7 +3739,7 @@ verified = 'first-use'
 [[package.dep]]
 name = 'libtiff'
 ref = './packages/libtiff.toml'
-manifest_sha256 = 'bea7941f4ddcada559e1dbc150a222aef98a067a8add5bc824a343a11165505f'
+manifest_sha256 = '4a2ff8c9f7d152dda54f4cd7c3dad5d3c59dd5d76137621014403f882f8703c4'
 version = '4.7.2'
 tag = 'v4.7.2'
 
@@ -3763,7 +3765,7 @@ verified = 'first-use'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3789,7 +3791,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -3805,7 +3807,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3831,7 +3833,7 @@ verified = 'checksum-file'
 [[package.dep.dep]]
 name = 'jpeg-turbo'
 ref = './packages/jpeg-turbo.toml'
-manifest_sha256 = '729c7b6b407ca273367b97bf13aa394a99977bdbe277e4844d9ae760015bdd3b'
+manifest_sha256 = '9cb4544fdc64da142a2868d8d3f54a6bb1c55b61518a452799f645602f18f249'
 version = '3.2.2'
 
 [package.dep.dep.platform]
@@ -3847,7 +3849,7 @@ strategy = 'build'
 [[package.dep.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3873,7 +3875,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'openjpeg'
 ref = './packages/openjpeg.toml'
-manifest_sha256 = '514db145803799940ddee1dbca3aefbf8996f7c65ccd40b6f5f94899325ed349'
+manifest_sha256 = '4c7ef97ec6658f5fe987f1f915a94c0b28840584d7d331947ced8f8aa5170370'
 version = '2.5.4'
 tag = 'v2.5.4'
 
@@ -3890,7 +3892,7 @@ strategy = 'build'
 [[package.dep.dep]]
 name = 'cmake'
 ref = './packages/cmake.toml'
-manifest_sha256 = 'f9e61186d096055ff52ad1c66b792bfb2b4d9db4d767fce2cf1f2fbecbd18de0'
+manifest_sha256 = '5385150bb753f50951708f27974fc8eff73c6e4352a1c0219c7fed5b2af10b87'
 version = '4.5.2'
 tag = 'v4.5.2'
 
@@ -3937,7 +3939,7 @@ vendor_sha256 = '62fc7f6aa5bf2da521ef14c26b703fe3367f7dd7a1023cff97104216eb30fe6
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -3963,7 +3965,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -3989,7 +3991,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'rex'
 ref = './packages/rex.toml'
-manifest_sha256 = 'e012882653e5ae9f2a26739a61ef95c964030b5761437e54c238c94fd25d273f'
+manifest_sha256 = 'fed33ff34665e39ca0ebe2f3df9e27510f874daaa653d3fa0d15002377e8eb84'
 version = '1.0.2+2522'
 
 [package.platform]
@@ -4003,7 +4005,7 @@ commands = true
 [[package]]
 name = 'rip2'
 ref = './packages/rip2.toml'
-manifest_sha256 = 'ca7c6be190263e4797cd2c7d652b88952f3e2452615246b2e52dc1a55942e46f'
+manifest_sha256 = 'f6b43e347b07505bbecd45f7aaabb6f1b1d1f6088c6f1143e1fd480f28c9e775'
 version = '0.9.7'
 tag = 'v0.9.7'
 
@@ -4057,7 +4059,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'skhd'
 ref = './packages/skhd.toml'
-manifest_sha256 = '7d10df90103ca2455118c56a46833c9f8414dacac8da6d567444404d5a772694'
+manifest_sha256 = '9eb3ddeb85c057898586ea42da7d39ba0a5ac4de1621cf529db1f8fc4b1e3e76'
 version = '0.2.4'
 tag = 'v0.2.4'
 
@@ -4071,7 +4073,7 @@ verified = 'published'
 [[package]]
 name = 'skills-anthropic'
 ref = './packages/skills-anthropic.toml'
-manifest_sha256 = 'fe187ffaeb5c2bdca53d8a35297f870d2aa5a43b1087cc400af395ec85eb6e65'
+manifest_sha256 = '65e2032e0326e7a1e10ddc9df8d6f26590c9ddc23ec1abfdfc1d7fc9bfe3dccc'
 version = '2026.12.22-719bc4d'
 tag = 'main'
 tag_commit = '719bc4d770751e89b8937629f83a2f87bcdef070'
@@ -4089,7 +4091,7 @@ strategy = 'build'
 [[package]]
 name = 'skills-caveman'
 ref = './packages/skills-caveman.toml'
-manifest_sha256 = 'b537c338347eeb91180d1e710d8001df8043f5cf13ddcffb8762a65d840f2715'
+manifest_sha256 = 'a95c621288300f565f3c1137520ff779da977c45629d3b97886474ee7c891331'
 version = '2026.12.23-95227c7'
 tag = 'main'
 tag_commit = '95227c7c981aa64e97c2398cb3d704e2612fe4b7'
@@ -4107,10 +4109,10 @@ strategy = 'build'
 [[package]]
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
-manifest_sha256 = 'f14e9e0ad27c8f08839e713b96fadd53b11a7d4c53e662980666d0dcfd6c310e'
-version = '2026.12.28-5c659cc'
+manifest_sha256 = 'f5fb6b8d4db5a4ef631c49cf9459234ec5141ad3c2c2de02720d29e60067f3cf'
+version = '2026.12.28-515153c'
 tag = 'main'
-tag_commit = '5c659ccae591a23dd459999925ac3d5c4fe89ef5'
+tag_commit = '515153c48278e228906827ef27ff4b20584603b8'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4125,7 +4127,7 @@ strategy = 'build'
 [[package]]
 name = 'skills-emil'
 ref = './packages/skills-emil.toml'
-manifest_sha256 = '088a5cf1c5645235c33a1dd2a1d6aa9d2377dc8ed319c13ff4ff23d7b2e72119'
+manifest_sha256 = 'ef97f00aa0f52fbbe9167b6f471ee1d32aa72739ece44015abb6654bcaa8cdd0'
 version = '2026.12.26-3ee2f06'
 tag = 'main'
 tag_commit = '3ee2f065beba5b627beba0217d79d17b9c2a8423'
@@ -4143,7 +4145,7 @@ strategy = 'build'
 [[package]]
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
-manifest_sha256 = '47b97bec9d729d06e1bd8b68840066f11a00b79bb0258ad157b8907d11c122d1'
+manifest_sha256 = '9338b945009a34d51acfd09edf984acdb3ca2653e901908eb92fa2bcc8330985'
 version = '2026.12.24-340e829'
 tag = 'main'
 tag_commit = '340e829872be0f85363f0e863ba966bcd5be287f'
@@ -4161,10 +4163,10 @@ strategy = 'build'
 [[package]]
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
-manifest_sha256 = '7fba70fc11069a991452cc72d0a8a6cd292c9574f4c11c4e0ae4f07041f21dc0'
-version = '2026.12.28-42c55c5'
+manifest_sha256 = 'c61d238cab36f67c1d5e332af9a3c62b04fafc9b7f17500a666195de1eac88ab'
+version = '2026.12.28-00d00f6'
 tag = 'main'
-tag_commit = '42c55c5e1be513ae0229df1a328816b6bd116e62'
+tag_commit = '00d00f6a6c64c5854dcfa5be1351d9f00c57383c'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4179,7 +4181,7 @@ strategy = 'build'
 [[package]]
 name = 'skills-vercel'
 ref = './packages/skills-vercel.toml'
-manifest_sha256 = '3c97419c9799062d87ad2f01119d5a1da0661a5f3ed1d26304a719a9cd7ae0b0'
+manifest_sha256 = 'fff7388cc9de25fdf1e52d04a010a2bc1a6f2fe00bcc61100f79a47f50a92549'
 version = '2026.12.11-18e8440'
 tag = 'main'
 tag_commit = '18e8440f8e9eebe072fe1617bf19af957e942a97'
@@ -4226,7 +4228,7 @@ verified = 'sigstore'
 [[package]]
 name = 'starship'
 ref = './packages/starship.toml'
-manifest_sha256 = '7a5da54c5750b7c51ecc13eb23c5bdfcf3ea2915c70a1bfe9f22418d5c01b891'
+manifest_sha256 = '73294985135460db35daadc21d44ac085a5b5275c68b7497e5ec9395e1f846b3'
 version = '1.28.1'
 tag = 'v1.28.1'
 
@@ -4323,7 +4325,7 @@ verified = 'first-use'
 [[package]]
 name = 'taplo'
 ref = './packages/taplo.toml'
-manifest_sha256 = '0b26ee1293fa26ed7f142f3d1f68ca222032258eff4d933d8d0074b6511a3242'
+manifest_sha256 = '9b5054cea835982dfb8e8416eaddd78df0c41c366e9a74f7605a19a723ed4ec7'
 version = '0.10.0'
 
 [package.platform]
@@ -4375,7 +4377,7 @@ verified = 'published'
 [[package]]
 name = 'tree-sitter'
 ref = './packages/tree-sitter.toml'
-manifest_sha256 = '220260409f5ab1ebac7cadf96ce67d26188a02f4f98dd0c62285dd0c45e46ffe'
+manifest_sha256 = '1238c5fbdbafc16d6c149b994e15b56a59de16ab0d064083a4c7776642c61510'
 version = '0.27.3'
 tag = 'v0.27.3'
 
@@ -4467,7 +4469,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'vhs'
 ref = './packages/vhs.toml'
-manifest_sha256 = 'cdb1a97e9dea6e56fe47737e2d43c540357d9afba95d50e90c74ea01df51d97a'
+manifest_sha256 = '0fd1855abcc3dbe243834d74f7e796a7b4522f4b7028571a2ca79ad15a12abdd'
 version = '2.0.1'
 tag = 'v2.0.1'
 
@@ -4493,7 +4495,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'ffmpeg'
 ref = './packages/ffmpeg.toml'
-manifest_sha256 = '39c883b8b6fa4ef53ab7bf199062b651b6eb78e915ffbfe488274aad0307218b'
+manifest_sha256 = 'ce4ffee605c894fb0fcbd24eba59279039a8a28044a644cdb565b8414de50f75'
 version = '6.1.1'
 tag = 'b6.1.1'
 
@@ -4543,7 +4545,7 @@ vendor_sha256 = '82e13674de56d0089177cffec31095ae9cf58cfc0d9d18a850e306178f24632
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -4569,7 +4571,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -4595,7 +4597,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'whatsapp'
 ref = './packages/whatsapp.toml'
-manifest_sha256 = '899c45c2fb9ba4689b30e5aa2d93d556606c3cf234030f31f378111ac8ee6b96'
+manifest_sha256 = '063b3fb5403532acee172e1edc7d080747fd118d74595f2c1719736accf8426e'
 version = '27.1.19'
 
 [package.platform]
@@ -4608,7 +4610,7 @@ verified = 'first-use'
 [[package]]
 name = 'xz'
 ref = './packages/xz.toml'
-manifest_sha256 = 'ef8b06ff9333527e1c886c37753766a0eb562bdf17024a518817d1e595453bc3'
+manifest_sha256 = '54f66070f39e4475cafe3f2cd0769772ff8b306d16f81f9b1ebee771a55ed566'
 version = '5.8.5'
 tag = 'v5.8.5'
 
@@ -4655,7 +4657,7 @@ vendor_sha256 = 'd7884bc6cf857e81c461caae7f635cf34875a0064c01b0485bb6b53536d47fc
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -4681,7 +4683,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'node'
 ref = './packages/node.toml'
-manifest_sha256 = 'ab4a88d28ece5e1a806d3ba74374d2f93bcbbd231a9164bc828464f445225a59'
+manifest_sha256 = '595b2d1eda733353da854e0bb4b0aee5ea03b54fbcb28929f4e1f97f8898bad3'
 version = '24.24.0'
 tag = 'v24.24.0'
 
@@ -4733,7 +4735,7 @@ verified = 'published'
 [[package]]
 name = 'zstd'
 ref = './packages/zstd.toml'
-manifest_sha256 = '512e2204e50b4a08e57bd85ab835b73853292af73bca021af1c43e9588819ff0'
+manifest_sha256 = '28a7c2a66bd0170e760282ccdc43b34a2a83b98b5a30e325b01ff6c06cbbdf78'
 version = '1.6.0'
 tag = 'v1.6.0'
 
@@ -4750,7 +4752,7 @@ strategy = 'build'
 [[package.dep]]
 name = 'lz4'
 ref = './packages/lz4.toml'
-manifest_sha256 = '0f4bf67abebf77f5ce4beca19bfd4ab1b4d01925cfcb1e2cfa8d8dae3fcb92db'
+manifest_sha256 = 'c958432bafcf320b3d6d79a8fcb2fa34c4807ef792189e8f46fc2c38492c5328'
 version = '1.12.0'
 tag = 'v1.12.0'
 
@@ -4767,7 +4769,7 @@ strategy = 'build'
 [[package.dep]]
 name = 'lz4'
 ref = './packages/lz4.toml'
-manifest_sha256 = '0f4bf67abebf77f5ce4beca19bfd4ab1b4d01925cfcb1e2cfa8d8dae3fcb92db'
+manifest_sha256 = 'c958432bafcf320b3d6d79a8fcb2fa34c4807ef792189e8f46fc2c38492c5328'
 version = '1.12.0'
 tag = 'v1.12.0'
 

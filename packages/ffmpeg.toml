@@ -4,9 +4,6 @@ description = "Static ffmpeg from the ffmpeg-static project"
 homepage = "https://github.com/eugeneware/ffmpeg-static"
 license = "GPL-3.0-or-later"
 
-# FFmpeg itself publishes source only. These are the static builds that the
-# ffmpeg-static npm package downloads. They trail upstream, and the project
-# publishes no checksum file.
 [version]
 from = "github-releases"
 repo = "eugeneware/ffmpeg-static"

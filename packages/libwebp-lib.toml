@@ -4,20 +4,13 @@ description = "WebP codec libraries and headers, built from source"
 homepage = "https://developers.google.com/speed/webp"
 license = "BSD-3-Clause"
 
-# libwebp.toml installs upstream's prebuilt tools. That archive holds static
-# libraries and no .pc file, and ImageMagick finds WebP through pkg-config
-# alone. This package builds the libraries with their .pc files. The version
-# follows the git tags, as libwebp.toml does, so both stay on one release.
-# Google publishes no checksum, so oku.lock pins each version's archive when
-# oku first downloads it.
+# ImageMagick finds WebP through pkg-config, and the prebuilt tools of
+# libwebp.toml have no .pc files.
 [version]
 from = "git-tags"
 repo = "https://github.com/webmproject/libwebp"
 strip_prefix = "v"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -29,9 +22,6 @@ source = { url = "https://storage.googleapis.com/downloads.webmproject.org/relea
 deps = ["./cmake.toml"]
 when = [{ os = "darwin" }, { os = "linux" }]
 
-# The two RPATH flags are for Linux. cmake passes its own -rpath, so the linker
-# ignores the LD_RUN_PATH that oku sets, and cmake drops the paths on install.
-# With the flags a library finds the others of this package and its deps.
 [[build.step]]
 run = """
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX={{prefix}} \

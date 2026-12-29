@@ -4,20 +4,12 @@ description = "Fast, native terminal emulator"
 homepage = "https://ghostty.org"
 license = "MIT"
 
-# The AppImage mounts itself through FUSE to run, which oku checks and does not
-# install. bootstrap/linux.sh installs it.
 [host]
 fuse = { apt = "libfuse2t64", dnf = "fuse-libs", pacman = "fuse2", when = { os = "linux" } }
 
-# Upstream ships no Linux binary. The AppImage comes from pkgforge-dev, which
-# the install page of ghostty.org links, and follows that repo's releases,
-# whose files GitHub reports a sha256 for. An AppImage needs FUSE, which
-# bootstrap/linux.sh installs.
-#
-# The arm64 machine is a Fedora VM whose virgl GPU stops at OpenGL 4.1, and
-# ghostty needs 4.3. The mesa in the AppImage has only softpipe, at 3.3, so the
-# launcher points EGL at the host's mesa, whose llvmpipe has 4.6. The same fix
-# as nixGL with LIBGL_ALWAYS_SOFTWARE in the nix config.
+# Upstream ships no Linux binary, so this is the AppImage of pkgforge-dev. Its
+# mesa has OpenGL 3.3 and ghostty needs 4.3, so the launcher points EGL at the
+# host's mesa.
 [[artifact]]
 match = { os = "linux", arch = "arm64" }
 version = { from = "github-releases", repo = "pkgforge-dev/ghostty-appimage", strip_prefix = "v" }

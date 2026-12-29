@@ -9,8 +9,6 @@ from = "github-releases"
 repo = "charmbracelet/vhs"
 strip_prefix = "v"
 
-# vhs runs ffmpeg from PATH, so it is a runtime dep. From v2 it runs the shell
-# itself and draws the frames, with no ttyd and no browser.
 [runtime]
 deps = ["./ffmpeg.toml"]
 

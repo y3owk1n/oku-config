@@ -4,17 +4,11 @@ description = "Finds the compiler and linker flags of a library, with a pkg-conf
 homepage = "https://github.com/pkgconf/pkgconf"
 license = "ISC"
 
-# The release archive holds the configure script, a git tag does not. The
-# project publishes it as a file of its GitHub release, so oku checks it
-# against the sha256 that GitHub reports.
 [version]
 from = "github-releases"
 repo = "pkgconf/pkgconf"
 strip_prefix = "pkgconf-"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -25,10 +19,6 @@ needs = ["cc", "make"]
 source = { url = "https://github.com/pkgconf/pkgconf/releases/download/{{tag}}/pkgconf-{{version}}.tar.xz", strip = 1 }
 when = [{ os = "darwin" }, { os = "linux" }]
 
-# Configure scripts ask for the name pkg-config, so the link gives it to them.
-# The search path comes from PKG_CONFIG_PATH, which oku sets for every build
-# dep. On macOS oku adds the .pc files of the system libraries there too, such
-# as zlib and libxml-2.0, because macOS ships none.
 [[build.step]]
 run = """
 ./configure --prefix={{prefix}} --disable-silent-rules --with-pkg-config-dir={{prefix}}/lib/pkgconfig \
@@ -37,9 +27,6 @@ run = """
 shell = "sh"
 when = { os = "darwin" }
 
-# On Linux the libraries of the system, such as zlib and expat, have .pc files
-# in the directories of the distro. Debian and Ubuntu keep them under the name
-# of the machine, such as /usr/lib/aarch64-linux-gnu.
 [[build.step]]
 run = """
 triplet=$(cc -dumpmachine)

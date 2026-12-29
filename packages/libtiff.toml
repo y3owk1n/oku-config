@@ -4,17 +4,11 @@ description = "Library and tools for TIFF images"
 homepage = "https://libtiff.gitlab.io/libtiff/"
 license = "libtiff"
 
-# The version follows the project's GitLab releases, which leave out the
-# release candidates it tags as v4.7.2rc2. GitLab reports no checksum, so
-# oku.lock pins each version's archive when oku first downloads it.
 [version]
 from = "gitlab-releases"
 repo = "libtiff/libtiff"
 strip_prefix = "v"
 
-# What the build needs of the machine, which oku checks and does not install.
-# The Command Line Tools give macOS its compiler, make and git. On Linux
-# bootstrap/linux.sh installs these packages.
 [host]
 xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
 cc = { command = "cc", apt = "build-essential", dnf = "gcc-c++", pacman = "base-devel", when = { os = "linux" } }
@@ -30,11 +24,6 @@ when = [{ os = "darwin" }, { os = "linux" }]
 [runtime]
 deps = ["./jpeg-turbo.toml"]
 
-# zlib comes from the system. JPEG is the one codec from another package, and
-# the rest stay off so the library has one runtime dep.
-# The two RPATH flags are for Linux. cmake passes its own -rpath, so the linker
-# ignores the LD_RUN_PATH that oku sets, and cmake drops the paths on install.
-# With the flags a library finds the others of this package and its deps.
 [[build.step]]
 run = """
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX={{prefix}} \

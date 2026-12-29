@@ -4,19 +4,15 @@ description = "Language server for Markdown"
 homepage = "https://github.com/artempyanykh/marksman"
 license = "MIT"
 
-# Upstream tags are dates, such as 2026-02-08, and it publishes no checksums.
 [version]
 from = "github-releases"
 repo = "artempyanykh/marksman"
 
-# A universal binary.
 [[artifact]]
 match = { os = "darwin" }
 url = "https://github.com/artempyanykh/marksman/releases/download/{{tag}}/marksman-macos"
 bin = ["marksman"]
 
-# marksman is a .NET program, which stops at start on a Linux machine without
-# libicu. It needs no locale data, so the variable turns that lookup off.
 [[artifact]]
 match = { os = "linux", arch = "arm64", libc = "glibc" }
 url = "https://github.com/artempyanykh/marksman/releases/download/{{tag}}/marksman-linux-arm64"

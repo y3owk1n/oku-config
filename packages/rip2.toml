@@ -9,7 +9,6 @@ from = "github-releases"
 repo = "MilesCranmer/rip2"
 strip_prefix = "v"
 
-# Completions come from the program itself, the release holds none.
 [[artifact]]
 match = { os = "linux", arch = "amd64" }
 url = "https://github.com/MilesCranmer/rip2/releases/download/{{tag}}/rip-Linux-x86_64-musl.tar.gz"

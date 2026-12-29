@@ -4,8 +4,6 @@ description = "WebP tools, cwebp and dwebp among them"
 homepage = "https://developers.google.com/speed/webp"
 license = "BSD-3-Clause"
 
-# Versions come from the tags of the GitHub mirror, the downloads from the
-# WebM project bucket. Upstream publishes a PGP signature and no checksum file.
 [version]
 from = "git-tags"
 repo = "https://github.com/webmproject/libwebp"

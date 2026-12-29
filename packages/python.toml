@@ -1,9 +1,4 @@
-# python for [runtimes] python. The programs of a pypi: package run through it,
-# and uv installs the package for this python.
-#
-# python-build-standalone names each download after the python version and the
-# date of its release, so this manifest pins both. To move to a newer python,
-# change the version and the release date together.
+# To take a newer python, change the version and the release date together.
 [package]
 name = "python"
 description = "Python interpreter from python-build-standalone"
@@ -55,8 +50,6 @@ sha256_url = "https://github.com/astral-sh/python-build-standalone/releases/down
 strip = 1
 bin = ["bin/python3"]
 
-# A Windows build has no python of the system, so a pypi: package there needs
-# this one.
 [[artifact]]
 match = { os = "windows", arch = "amd64" }
 url = "https://github.com/astral-sh/python-build-standalone/releases/download/20260901/cpython-{{version}}+20260901-x86_64-pc-windows-msvc-install_only.tar.gz"

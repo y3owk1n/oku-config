@@ -4,17 +4,13 @@ description = "Web browser"
 homepage = "https://www.mozilla.org/firefox/"
 license = "MPL-2.0"
 
-# Firefox updates itself in ~/Applications. oku replaces that copy on the next
-# `oku update` of this package. Versions come from Mozilla's product details.
-# Mozilla's SHA256SUMS names both Linux files firefox-<version>.tar.xz, so
-# sha256_url cannot tell them apart, and oku pins the first download of each
-# version.
+# Mozilla's SHA256SUMS gives both Linux files one name, so sha256_url cannot tell
+# them apart.
 [version]
 from = "page"
 repo = "https://product-details.mozilla.org/1.0/firefox_versions.json"
 regex = '"LATEST_FIREFOX_VERSION"\s*:\s*"([0-9][0-9A-Za-z._+-]*)"'
 
-# The image holds one app for both Intel and Apple silicon, in US English.
 [[artifact]]
 match = { os = "darwin", arch = "arm64" }
 url = "https://download-installer.cdn.mozilla.net/pub/firefox/releases/{{version}}/mac/en-US/Firefox%20{{version}}.dmg"
