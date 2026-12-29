@@ -5,10 +5,6 @@ ref = './lists/packages.toml'
 sha256 = ''
 
 [[include]]
-ref = './lists/apps.toml'
-sha256 = ''
-
-[[include]]
 ref = './lists/files.toml'
 sha256 = ''
 

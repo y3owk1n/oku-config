@@ -15,8 +15,7 @@ way or not at all.
 | `oku.lock` | Resolved versions and hashes. oku writes it, change it with oku commands only |
 | `config.toml` | Settings of oku itself, such as how long `oku gc` keeps old generations |
 | `.taplo.toml` | The schema that taplo checks `packages/` against |
-| `lists/packages.toml` | Packages and fonts for every OS, prebuilt or built from source, grouped by what they are for |
-| `lists/apps.toml` | Desktop apps for more than one OS, written from the Homebrew cask data |
+| `lists/packages.toml` | Packages, desktop apps and fonts for every OS, prebuilt or built from source, grouped by what they are for |
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
 | `lists/ai.toml` | Agent skills and instructions, linked into Claude Code, and the Claude Code settings |
 | `lists/darwin.toml` | What macOS alone gets: apps, the window tools, the system-scope apps, configs and `[host]` |

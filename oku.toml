@@ -4,8 +4,7 @@
 # includes. Nothing here needs root. What does is in bootstrap/.
 
 include = [
-	"./lists/packages.toml", # every shared package and font
-	"./lists/apps.toml",     # desktop apps that are not macOS-only
+	"./lists/packages.toml", # every shared package, app and font
 	"./lists/files.toml",    # program configs, templates and the SSH key
 	"./lists/ai.toml",       # agent skills and instructions
 	# What one OS alone gets. Nothing inside these needs a when of its own.

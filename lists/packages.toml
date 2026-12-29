@@ -1,6 +1,6 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# Every package and font that more than one OS gets. What macOS alone gets is
+# Every package, desktop app and font that more than one OS gets. What macOS alone gets is
 # in darwin.toml.
 # A ref that starts with ../packages/ is a manifest in this repo. A github: ref
 # with no #name has no manifest, oku infers one from the newest release.
@@ -81,6 +81,11 @@ sops = "github:getsops/sops"
 
 # coding agents
 claude-code = "../packages/claude-code.toml"
+
+# desktop apps. Discord has no arm64 Linux build.
+discord = { ref = "../packages/discord.toml", when = [{ os = "darwin" }, { os = "linux", arch = "amd64" }] }
+firefox = "../packages/firefox.toml"
+helium = "../packages/helium.toml"
 
 # keyboard remapper, which upstream builds for x86-64 Linux only
 kanata = { ref = "../packages/kanata.toml", when = [
