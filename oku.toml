@@ -34,6 +34,7 @@ email = "62775956+y3owk1n@users.noreply.github.com"
 githubuser = "y3owk1n"
 sshpubkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINE+DcJD2D/tw74/b0mh4E+rnZNSLqCYHB5igImNo6Ol"
 font = "JetBrainsMono Nerd Font Propo"
+font-label = "JetBrainsMonoNLNFP-Bold" # the labels that neru draws, by PostScript name
 
 # Forest Ink, my base16 scheme. Hex without the leading #. Change a colour here
 # and `oku sync` renders every themed config again, in one generation.
