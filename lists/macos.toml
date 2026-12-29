@@ -42,13 +42,13 @@ tilesize = 48
 wvous-tl-corner = 13
 wvous-tl-modifier = 131072
 wvous-br-corner = 1
-# Launchpad animation times. Whole numbers in the Nix config, so integers.
+# Launchpad animation times, as integers.
 springboard-show-duration = 0
 springboard-hide-duration = 0
 springboard-page-duration = 0
 
 # Finder. Restart Finder to see a change (killall Finder).
-# NewWindowTarget "PfLo" is what nix-darwin writes for "Other", it uses NewWindowTargetPath.
+# NewWindowTarget "PfLo" is the folder in NewWindowTargetPath.
 [defaults."com.apple.finder"]
 AppleShowAllExtensions = true
 AppleShowAllFiles = true
@@ -68,7 +68,8 @@ ShowStatusBar = true
 _FXShowPosixPathInTitle = true
 _FXSortFoldersFirst = true
 
-# Trackpad. nix-darwin writes the same keys to the built-in and the Bluetooth domain.
+# Trackpad. The built-in and the Bluetooth one each have a domain, with the
+# same keys.
 # ActuationStrength 0 is silent clicking.
 [defaults."com.apple.AppleMultitouchTrackpad"]
 ActuationStrength = 0
@@ -148,7 +149,7 @@ StandardHideWidgets = true
 [defaults-currenthost."com.apple.controlcenter"]
 BatteryShowPercentage = true
 
-# Global domain, the options nix-darwin knows.
+# Global domain, which every app reads.
 # Floats: NSWindowResizeTime, com.apple.sound.beep.volume, com.apple.trackpad.scaling.
 [defaults.NSGlobalDomain]
 AppleEnableSwipeNavigateWithScrolls = true
@@ -188,7 +189,6 @@ PMPrintingExpandedStateForPrint2 = true
 "com.apple.swipescrolldirection" = true
 "com.apple.trackpad.enableSecondaryClick" = true
 "com.apple.trackpad.scaling" = 3.0
-# From CustomUserPreferences.NSGlobalDomain.
 WebKitDeveloperExtras = true
 AppleMiniaturizeOnDoubleClick = false
 NSAutomaticTextCompletionEnabled = true
@@ -196,7 +196,7 @@ NSAutomaticTextCompletionEnabled = true
 NSTextMovementDefaultKeyTimeout = 0.03
 NSToolbarTitleViewRolloverDelay = 0
 
-# The same global domain under its file name, as in the Nix config.
+# The same global domain under its file name.
 # com.apple.mouse.scaling is a float.
 [defaults.".GlobalPreferences"]
 "com.apple.mouse.scaling" = 9.0
@@ -291,7 +291,7 @@ allowApplePersonalizedAdvertising = false
 [defaults."com.apple.print.PrintingPrefs"]
 "Quit When Finished" = true
 
-# Software Update, user scope, as CustomUserPreferences wrote it.
+# Software Update, user scope.
 # The copy that the system reads is set in bootstrap/macos.sh.
 [defaults."com.apple.SoftwareUpdate"]
 AutomaticCheckEnabled = true

@@ -2,10 +2,7 @@
 # bootstrap/macos.sh
 #
 # One-time setup of a new Mac for the things that oku cannot do, because they
-# need root. oku writes user settings only (lists/macos.toml). This script is
-# the rest of what nix-darwin did: modules/darwin/base.nix, defaults.nix
-# (loginwindow, SoftwareUpdate, commerce, startup chime), karabiner.nix and
-# tailscale.nix.
+# need root. oku writes user settings only (lists/macos.toml).
 #
 # Run it once by hand, as your own user, NOT with sudo:
 #
@@ -18,13 +15,13 @@
 set -eu
 
 # ---------------------------------------------------------------------------
-# Values, taken from the Nix config
+# Values
 # ---------------------------------------------------------------------------
 
-HOST_NAME="Kyles-MacBook-Air"          # hosts/default.nix, hostname
-TIME_ZONE="Asia/Kuala_Lumpur"          # base.nix, time.timeZone
-MAXFILES="524288"                      # base.nix, launchd daemon limits.maxfile
-MAXPROC="2048"                         # base.nix, launchd daemon limits.maxproc
+HOST_NAME="Kyles-MacBook-Air"
+TIME_ZONE="Asia/Kuala_Lumpur"
+MAXFILES="524288"
+MAXPROC="2048"
 
 KARABINER_APP="/Applications/.Karabiner-VirtualHIDDevice-Manager.app"
 KARABINER_BIN="${KARABINER_APP}/Contents/MacOS/Karabiner-VirtualHIDDevice-Manager"
@@ -95,7 +92,6 @@ fi
 # ---------------------------------------------------------------------------
 # 1. Computer name and host name
 # ---------------------------------------------------------------------------
-# nix-darwin sets all three names from networking.hostName and computerName.
 # ComputerName is the friendly name, HostName is what the shell shows,
 # LocalHostName is the Bonjour name (name.local).
 
@@ -113,9 +109,7 @@ fi
 # ---------------------------------------------------------------------------
 # 2. Application firewall
 # ---------------------------------------------------------------------------
-# base.nix networking.applicationFirewall: enable = true, blockAllIncoming =
-# false, enableStealthMode = true, allowSigned = true, allowSignedApp = true.
-# These are the same socketfilterfw calls that nix-darwin makes.
+# Signed apps may take connections, everything else is asked about.
 
 group "Application firewall"
 say "Will: turn the firewall on, not block all incoming, turn stealth mode on,"
@@ -131,8 +125,7 @@ fi
 # ---------------------------------------------------------------------------
 # 3. Time zone
 # ---------------------------------------------------------------------------
-# nix-darwin runs "systemsetup -settimezone". That still works on current
-# macOS, as root. It can print "Error:-99 File:... InternetServices" lines,
+# "systemsetup -settimezone" works on current macOS, as root. It can print "Error:-99 File:... InternetServices" lines,
 # which are noise. The check below reads /etc/localtime to see the real result.
 # A fixed zone only holds when "Set time zone automatically" is off in
 # System Settings > General > Date & Time.
@@ -156,13 +149,9 @@ fi
 # ---------------------------------------------------------------------------
 # 4. Settings in /Library/Preferences
 # ---------------------------------------------------------------------------
-# defaults.nix system.defaults.loginwindow writes
-# /Library/Preferences/com.apple.loginwindow, which needs root.
-#
-# SoftwareUpdate and commerce: defaults.nix set them under
-# CustomUserPreferences, so in USER scope, and lists/macos.toml keeps those.
-# But softwareupdated and the App Store read the copy in /Library/Preferences,
-# so the user copy alone does not do much. This group writes the system copy.
+# SoftwareUpdate and commerce are in lists/macos.toml too, in user scope. But
+# softwareupdated and the App Store read the copy in /Library/Preferences, so
+# the user copy alone does not do much. This group writes the system copy.
 
 group "Login window, Software Update and App Store (system scope)"
 say "Will write, as root:"
@@ -188,8 +177,7 @@ fi
 # ---------------------------------------------------------------------------
 # 5. Startup chime
 # ---------------------------------------------------------------------------
-# defaults.nix system.startup.chime = false. nix-darwin sets the NVRAM variable
-# StartupMute to %01 for that (%00 turns the chime on).
+# The NVRAM variable StartupMute mutes the chime at %01. %00 turns it on.
 
 group "Startup chime off"
 say "Now: $(nvram StartupMute 2>/dev/null || echo 'StartupMute is unset')"
@@ -200,8 +188,8 @@ fi
 # ---------------------------------------------------------------------------
 # 6. Launch daemons for maxfiles and maxproc
 # ---------------------------------------------------------------------------
-# base.nix launchd.daemons "limits.maxfile" and "limits.maxproc". Each runs
-# "launchctl limit" once at boot. The plist is the same as nix-darwin made.
+# Two daemons, limits.maxfile and limits.maxproc. Each runs "launchctl limit"
+# once at boot.
 #
 # NOTE on maxproc: on the Mac this was written on, "launchctl limit maxproc"
 # shows 5333 8000 although the daemon asks for 2048 2048, so macOS did not take
@@ -262,24 +250,13 @@ fi
 # ---------------------------------------------------------------------------
 # 7. Touch ID for sudo
 # ---------------------------------------------------------------------------
-# base.nix security.pam.services.sudo_local had three lines:
-#
-#   auth optional   pam_reattach.so   (Nix package pam-reattach)
-#   auth sufficient pam_tid.so        (part of macOS)
-#   auth sufficient pam_watchid.so    (Nix package pam-watchid)
-#
-# Only pam_tid.so is on a stock Mac, so only that line is written here. The
-# other two pointed into /nix/store and are NOT included. What is lost:
-#   - pam_reattach: Touch ID for sudo INSIDE tmux or screen. Without it sudo
-#     asks for the password there. Outside tmux Touch ID works as before.
-#   - pam_watchid: unlocking sudo with the Apple Watch.
-# To get them back, install the modules some other way (both build from source,
-# pam-reattach is also in Homebrew) and add their lines by hand, with
-# pam_reattach.so above pam_tid.so.
+# pam_tid.so is part of macOS. Two modules that are not could join it by hand,
+# both built from source. pam_reattach, on a line above pam_tid.so, is for a
+# multiplexer in which Touch ID does not come up. pam_watchid unlocks sudo with
+# the Apple Watch.
 #
 # /etc/pam.d/sudo_local survives macOS updates, and /etc/pam.d/sudo includes it
-# since macOS 14. A sudo_local left by nix-darwin still points into /nix/store,
-# which breaks once Nix is gone, so this group replaces the whole file.
+# since macOS 14. This group replaces the whole file.
 
 group "Touch ID for sudo (/etc/pam.d/sudo_local)"
 if [ -f /etc/pam.d/sudo_local ]; then
@@ -307,7 +284,6 @@ fi
 # ---------------------------------------------------------------------------
 # 8. fish from oku as the login shell
 # ---------------------------------------------------------------------------
-# base.nix: users.users.<name>.shell = pkgs.fish and environment.shells.
 # chsh only takes a shell that is listed in /etc/shells. The path goes through
 # oku's "current" link, so it stays valid when oku updates fish.
 # Run "oku sync" first, so that the file exists.
@@ -360,7 +336,7 @@ fi
 # on its network extension, and you approve that and the VPN configuration
 # once and sign in. None of that can be done unattended.
 #
-# Why the standalone app and not tailscaled, which tailscale.nix ran:
+# Why the standalone app and not tailscaled:
 #   - it is signed and notarised by Tailscale,
 #   - it uses the system network extension, so MagicDNS and split DNS work as
 #     macOS expects, and it has the menu bar app, Taildrop and exit node picker,
@@ -376,10 +352,9 @@ fi
 group "Tailscale (advice only)"
 say "Open Tailscale from /Applications once, approve its extension and sign in."
 if [ -f /Library/LaunchDaemons/com.tailscale.tailscaled.plist ]; then
-    say "NOTE: the tailscaled daemon from nix-darwin is still installed"
+    say "NOTE: a tailscaled daemon is installed too"
     say "      (/Library/LaunchDaemons/com.tailscale.tailscaled.plist)."
-    say "      Remove it with nix-darwin's uninstaller, two Tailscale daemons on"
-    say "      one Mac fight over the network."
+    say "      Remove it, two Tailscale daemons on one Mac fight over the network."
 fi
 
 say ""

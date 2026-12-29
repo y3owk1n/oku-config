@@ -69,9 +69,8 @@
 # friendly
 "{{config}}/friendly/theme.toml" = { render = "../files/friendly/theme.toml.tmpl" }
 
-# My own scripts, which were Nix packages. They are links, so they keep their
-# execute bit. ~/.local/bin is on PATH through the oku hook, because oku lives
-# there.
+# My own scripts. They are links, so they keep their execute bit. ~/.local/bin
+# is on PATH through the oku hook, because oku lives there.
 "{{home}}/.local/bin/asr" = { link = "../files/bin/asr" }
 "{{home}}/.local/bin/cmd" = { link = "../files/bin/cmd" }
 "{{home}}/.local/bin/diagnose" = { link = "../files/bin/diagnose" }

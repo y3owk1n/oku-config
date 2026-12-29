@@ -1,7 +1,6 @@
 -- =========================================================
 --  My amazing base16 theme colorscheme
---  I am currently using stylix with my preferred colorscheme
---  on nix, so it's nice to have this here for consistency
+--  The colours come from [vars.theme] in oku.toml
 -- =========================================================
 
 require("base16-pro-max").setup({
