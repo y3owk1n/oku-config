@@ -98,7 +98,6 @@ MouseButtonMode = "TwoButton"
 [defaults."com.apple.driver.AppleMultitouchMouse.mouse"]
 MouseButtonMode = "TwoButton"
 
-# true keeps the quarantine question for downloaded apps.
 [defaults."com.apple.LaunchServices"]
 LSQuarantine = true
 
@@ -129,7 +128,6 @@ StageManagerHideWidgets = true
 StandardHideDesktopIcons = true
 StandardHideWidgets = true
 
-# macOS keeps this one per Mac.
 [defaults-currenthost."com.apple.controlcenter"]
 BatteryShowPercentage = true
 
@@ -202,7 +200,6 @@ CriticalUpdateInstall = 1
 [defaults."com.apple.TimeMachine"]
 DoNotOfferNewDisksForBackup = true
 
-# Photos and Image Capture do not open when a device is plugged in.
 [defaults."com.apple.ImageCapture"]
 disableHotPlug = true
 

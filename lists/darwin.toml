@@ -26,7 +26,7 @@ mimi = { ref = "github:y3owk1n/mimi#mimi-main", service = true }
 skhd = { ref = "../packages/skhd.toml", service = true }
 
 # cli
-coreutils = "../packages/coreutils.toml" # every program has a g prefix, such as gls
+coreutils = "../packages/coreutils.toml"
 mole = "../packages/mole.toml"
 
 # applied by `oku sync --system`

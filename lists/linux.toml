@@ -1,6 +1,5 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# files/git/config.tmpl sends github.com through ssh.
 [host]
 ssh = { command = "ssh", apt = "openssh-client", dnf = "openssh-clients", pacman = "openssh" }
 
@@ -14,5 +13,4 @@ ghostty = "../packages/ghostty.toml"
 [files]
 "{{config}}/ghostty/config" = { render = "../files/ghostty/config.tmpl" }
 "{{config}}/ghostty/themes/stylix" = { render = "../files/ghostty/themes/stylix.tmpl" }
-# ghostty loads the host's mesa through this, see packages/ghostty.toml.
 "{{config}}/ghostty/egl-mesa.json" = { link = "../files/ghostty/egl-mesa.json" }

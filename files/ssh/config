@@ -1,4 +1,3 @@
-# ssh skips an Include that matches no file.
 Include ~/.orbstack/ssh/config
 Include ~/.ssh/config-darwin
 

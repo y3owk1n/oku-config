@@ -1,7 +1,5 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# How to add or update a skill: ../files/skills/add-skill/SKILL.md
-
 [packages]
 skills-anthropic = "../packages/skills-anthropic.toml"
 skills-caveman = "../packages/skills-caveman.toml"
@@ -18,8 +16,6 @@ skills-vercel = "../packages/skills-vercel.toml"
 # merge, because Claude Code and Rex write this file too. Its env keys leave the
 # updates of Claude Code to oku, and keep those of its plugins on.
 "{{home}}/.claude/settings.json" = { merge = "../files/claude/settings.json" }
-
-# To give another agent a skill, add its path as `also`.
 
 # local skills from files/skills/
 "{{home}}/.claude/skills/add-skill" = { link = "../files/skills/add-skill" }

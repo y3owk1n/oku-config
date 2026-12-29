@@ -203,8 +203,6 @@ monitor_process() {
   local -a fd_samples=()
   local -a timestamps=()
 
-  # Watches a process for memory growth and CPU spikes.
-  # Usage: diagnose [duration_in_seconds]
   local cpu_spike_count=0
   local mem_spike_count=0
   local max_cpu=0

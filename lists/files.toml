@@ -4,7 +4,6 @@
 
 "{{config}}/nvim" = { link = "../files/nvim" }
 
-# the colours of nvim
 "{{config}}/stylix/palette.json" = { render = "../files/stylix/palette.json.tmpl" }
 
 "{{config}}/fish/config.fish" = { link = "../files/fish/config.fish" }
@@ -15,7 +14,6 @@
 
 "{{config}}/git/config" = { render = "../files/git/config.tmpl" }
 
-# Decrypted with the age key at ~/.config/sops/age/keys.txt.
 "{{home}}/.ssh/id_ed25519" = { secret = "../secrets/secrets.yaml", key = "ssh/id_ed25519" }
 "{{home}}/.ssh/config" = { link = "../files/ssh/config" }
 "{{home}}/.ssh/id_ed25519.pub" = { text = "{{sshpubkey}} {{email}}\n", mode = "0644" }
@@ -45,7 +43,6 @@
 
 "{{config}}/fude/config.toml" = { render = "../files/fude/config.toml.tmpl" }
 "{{config}}/fude/taplo.toml" = { link = "../files/fude/taplo.toml" }
-# fude writes this file through the link.
 "{{config}}/fude/plugins.lock" = { link = "../files/fude/plugins.lock" }
 
 "{{config}}/friendly/theme.toml" = { render = "../files/friendly/theme.toml.tmpl" }

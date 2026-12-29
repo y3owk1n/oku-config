@@ -1,6 +1,5 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# neru wants an absolute path.
 [vars]
 neru-shell = "C:/Windows/System32/cmd.exe"
 neru-shell-arg = "/c"

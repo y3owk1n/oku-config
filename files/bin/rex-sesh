@@ -1,9 +1,5 @@
 #!/usr/bin/env bash
-# A session picker for Rex, modelled on sesh. It lists Rex sessions, the
-# presets of ~/.config/rex/sessions.lua and zoxide's directories, and opens
-# the pick through the sesh_open action of ~/.config/rex/init.lua.
-# ctrl+b ctrl+b runs it in a floating pane. Switching a session from here
-# needs Remote Control on in Rex's settings, which lists/macos-apps.toml sets.
+# Session picker for Rex. Needs Remote Control on in Rex's settings.
 
 set -euo pipefail
 
@@ -48,8 +44,6 @@ preview() {
 	esac
 }
 
-# The last two parts of a path, such as Dev/oku, so that directories of one
-# name get sessions of their own.
 label() {
 	local rel=${1#"$HOME"/}
 	local parent=${rel%/*}

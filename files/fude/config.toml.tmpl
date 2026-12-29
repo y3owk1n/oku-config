@@ -1,4 +1,3 @@
-
 theme = "~/.config/stylix/palette.json"
 
 tab_width = 4
@@ -29,7 +28,6 @@ hl_search = false
 font = ["{{font}}"]
 font_size = 16
 
-# eob is the rows past the end.
 [fill_chars]
 eob = " "
 
@@ -177,7 +175,6 @@ root = [
 [lsp.gopls]
 root = ["go.work", "go.mod", ".git"]
 
-# These flags are for v2.
 [lsp.golangci_lint_ls]
 command = ["golangci-lint-langserver"]
 root = [
@@ -249,7 +246,6 @@ files = [
 ]
 init_options = {}
 
-# eslint and biome start only in a project with their config.
 [lsp.eslint]
 command = ["vscode-eslint-language-server", "--stdio"]
 root = [
@@ -288,7 +284,6 @@ workspaceFolder = { uri = "{root_uri}", name = "{root_name}" }
 [lsp.eslint.answers]
 "eslint/confirmESLintExecution" = 4
 
-# The project's own biome runs first, so it matches its biome.json.
 [lsp.biome]
 command = [
   [
@@ -323,7 +318,6 @@ root = [
   "Dockerfile",
 ]
 
-# The lockfiles rank the same, so the nearest one wins in a monorepo.
 [lsp.vtsls]
 command = ["vtsls", "--stdio"]
 root = [
@@ -360,7 +354,6 @@ lint = { cssConflict = "warning", invalidApply = "error", invalidScreen = "error
 command = ["taplo", "lsp", "--config", "~/.config/fude/taplo.toml", "stdio"]
 root = [".taplo.toml", "taplo.toml", ".git"]
 
-# The server's own configs rank first, then the linters' and formatters'.
 [lsp.lua_ls]
 command = ["lua-language-server"]
 root = [
@@ -380,7 +373,6 @@ root = [
 ]
 settings = { Lua = { telemetry = { enable = false } } }
 
-# A Cargo workspace gets one server, not one for each crate.
 [lsp.rust_analyzer]
 command = ["rust-analyzer"]
 root = [
@@ -396,7 +388,6 @@ root = [
 command = ["prisma-language-server", "--stdio"]
 root = [".git", "package.json"]
 
-# plugins.lock pins the commit, :plugin update moves it on.
 [[plugin]]
 disabled = true
 repo = "github.com/y3owk1n/fude-supermaven"

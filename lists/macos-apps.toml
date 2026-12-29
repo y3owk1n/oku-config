@@ -55,7 +55,6 @@ WebKitRespectStandardStyleKeyEquivalents = 1
 "com.apple.Safari.WebInspectorPageGroupIdentifier.WebKit2InspectorAttachedWidth" = 1098
 "com.apple.Safari.WebInspectorPageGroupIdentifier.WebKit2InspectorAttachmentSide" = 1
 
-# Menu shortcuts. oku owns this whole dictionary.
 [defaults."com.apple.Safari".NSUserKeyEquivalents]
 "Go To Next Tab Group" = "^j"
 "Go To Previous Tab Group" = "^k"

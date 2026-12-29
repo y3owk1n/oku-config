@@ -5,7 +5,6 @@ local terminal = "com.superlogical.terminal"
 local shell = "com.superlogical.terminal.shell"
 local presets = require("sessions")
 
--- Rex gives the directory as a file:// URL.
 local function block_cwd(block_id)
   local r = rex.block.call(terminal, "pwd", { block_id = block_id })
   if not r or not r.pwd then return nil end
@@ -71,8 +70,6 @@ rex.bind("ctrl+h", navigate("left"))
 rex.bind("ctrl+j", navigate("down"))
 rex.bind("ctrl+k", navigate("up"))
 rex.bind("ctrl+l", navigate("right"))
-
--- sesh_last only knows about switches made through these two actions.
 
 local state = (os.getenv("XDG_STATE_HOME") or (os.getenv("HOME") .. "/.local/state")) .. "/rex-last-session"
 

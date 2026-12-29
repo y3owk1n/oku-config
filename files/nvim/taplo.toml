@@ -1,2 +1,1 @@
-# Templates such as config.toml.tmpl are toml too.
 include = ["**/*.toml", "**/*.toml.tmpl"]

@@ -239,12 +239,9 @@ else
             say "  + append $OKU_FISH to /etc/shells"
             printf '%s\n' "$OKU_FISH" | sudo tee -a /etc/shells >/dev/null
         fi
-        # chsh asks for YOUR password, it is not run through sudo.
         run chsh -s "$OKU_FISH"
     fi
 fi
-
-# oku installs the driver, but only you can turn it on.
 
 group "Karabiner DriverKit VirtualHIDDevice"
 if [ ! -f "$KARABINER_BIN" ]; then

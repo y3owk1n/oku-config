@@ -9,7 +9,6 @@ include = [
 	{ ref = "./lists/windows.toml", when = { os = "windows" } },
 ]
 
-# Linux installs from the lock that the Mac writes.
 [lock]
 platforms = ["darwin-arm64", "linux-arm64-glibc", "linux-amd64-glibc"]
 
