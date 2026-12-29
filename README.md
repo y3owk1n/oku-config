@@ -179,6 +179,10 @@ Mac, and pick the new copy.
   `lists/macos-apps.toml` when it belongs to one app. Check the type on a Mac
   that has it with `defaults read-type <domain> <key>`. A float needs a decimal
   point.
+- A Claude Code setting: add the key to `files/claude/settings.json`.
 - An agent skill: see `files/skills/add-skill/SKILL.md`.
 - A secret: edit `secrets/secrets.yaml` with `sops`, then name the value in a
   `secret` entry or under `[secrets]`.
+
+`files/ublock/` holds a backup of my uBlock Origin settings. No list places it.
+Import it by hand in the extension's settings.
