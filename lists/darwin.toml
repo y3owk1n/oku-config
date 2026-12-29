@@ -18,7 +18,6 @@ neru-shell-arg = "-lc"
 affinity = "../packages/affinity.toml"
 orbstack = "../packages/orbstack.toml"
 rex = "../packages/rex.toml"
-utm = "../packages/utm.toml"
 whatsapp = "../packages/whatsapp.toml"
 
 # window management and keys

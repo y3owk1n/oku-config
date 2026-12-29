@@ -4461,20 +4461,6 @@ verified = 'published'
 commands = true
 
 [[package]]
-name = 'utm'
-ref = './packages/utm.toml'
-manifest_sha256 = 'd787f13708d049b7cb04dac5d0f240d6ce0cbda9a1405ad6d9e2449391e351b8'
-version = '5.0.9'
-tag = 'v5.0.9'
-
-[package.platform]
-[package.platform.darwin-arm64]
-strategy = 'artifact'
-url = 'https://github.com/utmapp/UTM/releases/download/v5.0.9/UTM.dmg'
-sha256 = '607c3b7eb4ad856163c433232237dfa17a42bf2492d2e8d4b7971aebad2e6b17'
-verified = 'published'
-
-[[package]]
 name = 'uts'
 ref = 'github:y3owk1n/uts#uts-main'
 commit = '04aee9c624eabf98a3583b79fe701c4c4df7edcd'
