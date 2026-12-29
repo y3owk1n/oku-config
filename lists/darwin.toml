@@ -28,6 +28,7 @@ skhd = { ref = "../packages/skhd.toml", service = true }
 # cli
 coreutils = "../packages/coreutils.toml"
 mole = "../packages/mole.toml"
+niwa = "github:y3owk1n/niwa#niwa-main"
 
 # applied by `oku sync --system`
 tailscale-app = { ref = "../packages/tailscale.toml", system = true }
