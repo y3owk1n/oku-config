@@ -20,7 +20,7 @@ way or not at all.
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
 | `lists/ai.toml` | Agent skills and instructions, linked into Claude Code and `~/.agents`, and the Claude Code settings |
 | `lists/darwin.toml` | What macOS alone gets: apps, the window tools, the system-scope apps, configs and `[host]` |
-| `lists/macos.toml` | 216 macOS settings, included from `lists/darwin.toml` |
+| `lists/macos.toml` | 220 macOS settings, included from `lists/darwin.toml` |
 | `lists/linux.toml`, `lists/windows.toml` | What Linux or Windows alone gets |
 | `packages/` | My own package manifests |
 | `files/` | The configs and templates that `lists/files.toml` and `lists/ai.toml` place |

@@ -311,6 +311,17 @@ disableHotPlug = true
 [defaults."com.apple.commerce"]
 AutoUpdate = true
 
+# oku updates these two, so their own Sparkle updates are off. Firefox, Helium,
+# WhatsApp and Tailscale keep theirs, because a security fix should not wait
+# for the next `oku update`.
+[defaults."com.canva.affinity"]
+SUEnableAutomaticChecks = false
+SUAutomaticallyUpdate = false
+
+[defaults."dev.kdrag0n.MacVirt"]
+SUEnableAutomaticChecks = false
+SUAutomaticallyUpdate = false
+
 # Rex, as I set it in its Settings. remoteControl lets `rex do` run the
 # app's actions. The session picker on ctrl+b ctrl+b needs that to switch
 # sessions. The dark theme is the imported stylix, which has an ID of its
