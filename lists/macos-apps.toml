@@ -1,13 +1,9 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# Settings of single macOS apps, one block per app. What macOS itself reads is
-# in macos.toml, and the top of that file says how the types work.
-
-# Safari. The terminal that runs oku needs Full Disk Access, because these
-# settings live in Safari's container. Quit Safari before the sync, it writes
-# its own values on quit. The switches are integers 1 and 0, except
-# EnableNarrowTabs, IncludeDevelopMenu and ShowSidebarInNewWindows, which
-# Safari stores as booleans.
+# The terminal that runs oku needs Full Disk Access for these. Quit Safari before
+# the sync, it writes its own values on quit. Safari stores EnableNarrowTabs,
+# IncludeDevelopMenu and ShowSidebarInNewWindows as booleans, the other switches
+# as integers.
 [defaults."com.apple.Safari"]
 AllowJavaScriptFromAppleEvents = 0
 AlwaysRestoreSessionAtLaunch = 1
@@ -59,9 +55,7 @@ WebKitRespectStandardStyleKeyEquivalents = 1
 "com.apple.Safari.WebInspectorPageGroupIdentifier.WebKit2InspectorAttachedWidth" = 1098
 "com.apple.Safari.WebInspectorPageGroupIdentifier.WebKit2InspectorAttachmentSide" = 1
 
-# Safari menu key equivalents. oku owns this whole dictionary.
-# The first 8 are the remaps, the last 6 open the profile windows
-# (safariWorkspaces of the host Kyles-MacBook-Air).
+# Menu shortcuts. oku owns this whole dictionary.
 [defaults."com.apple.Safari".NSUserKeyEquivalents]
 "Go To Next Tab Group" = "^j"
 "Go To Previous Tab Group" = "^k"
@@ -79,11 +73,7 @@ WebKitRespectStandardStyleKeyEquivalents = 1
 "New Wakesport Window" = "^6"
 "New Parlo Window" = "^7"
 
-# Rex, as I set it in its Settings. remoteControl lets `rex do` run the
-# app's actions. The session picker on ctrl+b ctrl+b needs that to switch
-# sessions. The dark theme is the imported stylix, which has an ID of its
-# own on each Mac, see the README. The two SU keys turn off Sparkle's update
-# checks, so that the app does not replace itself behind oku.
+# rex-sesh needs remoteControl to switch sessions.
 [defaults."com.superlogical.rex"]
 "rex.client.remoteControl" = true
 SUEnableAutomaticChecks = false
@@ -101,9 +91,7 @@ SUAutomaticallyUpdate = false
 "Workspace.terminalSmoothScrolling" = true
 "Workspace.terminalUsesDisplayP3" = false
 
-# oku updates the apps, so their own updates are off. A security fix for a
-# browser waits for the next `oku update`, and one for Tailscale for
-# `oku update --system`. Discord has no setting for it and updates itself.
+# oku updates the apps, so their own updates are off. Discord has no setting for it.
 [defaults."com.canva.affinity"]
 SUEnableAutomaticChecks = false
 SUAutomaticallyUpdate = false
@@ -124,8 +112,7 @@ SUAutomaticallyUpdate = false
 SUEnableAutomaticChecks = false
 SUAutomaticallyUpdate = false
 
-# Firefox has no Sparkle. It reads this as a policy, and its settings then say
-# that an organization manages it.
+# A policy, so Firefox says that an organization manages it.
 [defaults."org.mozilla.firefox"]
 EnterprisePoliciesEnabled = true
 DisableAppUpdate = true

@@ -1,12 +1,8 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# Agent skills, the global instructions file, the quick agent and the Claude
-# Code settings.
-# The steps to add or update a skill: ../files/skills/add-skill/SKILL.md
+# How to add or update a skill: ../files/skills/add-skill/SKILL.md
 
 [packages]
-# External skill repos, each pinned to one commit. The [files] entries below
-# link single skill directories out of them with {{pkg.<name>}}.
 skills-anthropic = "../packages/skills-anthropic.toml"
 skills-caveman = "../packages/skills-caveman.toml"
 skills-cursor = "../packages/skills-cursor.toml"
@@ -16,18 +12,14 @@ skills-shadcn = "../packages/skills-shadcn.toml"
 skills-vercel = "../packages/skills-vercel.toml"
 
 [files]
-# Both files are links, so an edit in files/claude/ shows at once.
 "{{home}}/.claude/CLAUDE.md" = { link = "../files/claude/CLAUDE.md" }
 "{{home}}/.claude/agents/quick.md" = { link = "../files/claude/agents/quick.md" }
 
-# Claude Code and Rex write this file too, so oku sets only the keys of the
-# source. The effort level of each model and the hook of Rex stay theirs.
-# DISABLE_AUTOUPDATER is there because oku updates Claude Code. Without
-# FORCE_AUTOUPDATE_PLUGINS it would stop the updates of plugins too.
+# merge, because Claude Code and Rex write this file too. Its env keys leave the
+# updates of Claude Code to oku, and keep those of its plugins on.
 "{{home}}/.claude/settings.json" = { merge = "../files/claude/settings.json" }
 
-# Each skill goes to ~/.claude/skills. Another agent may want the same skills at
-# ~/.agents/skills. Add that path as `also` then.
+# To give another agent a skill, add its path as `also`.
 
 # local skills from files/skills/
 "{{home}}/.claude/skills/add-skill" = { link = "../files/skills/add-skill" }

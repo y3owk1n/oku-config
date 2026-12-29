@@ -1,19 +1,16 @@
 #!/bin/bash
 
-# Performance diagnostic tool for software development
-# Monitors a process for memory leaks, CPU spikes, and performance issues
+# Watches a process for memory growth and CPU spikes.
 # Usage: diagnose [duration_in_seconds]
 
 set -uo pipefail
 
-# Configuration
 DEFAULT_DURATION=60
 SAMPLE_INTERVAL=2
 WARNING_CPU_THRESHOLD=50.0
 WARNING_MEM_GROWTH_MB=10
 ALERT_MEM_GROWTH_MB=50
 
-# Colors for output
 RED='\033[0;31m'
 YELLOW='\033[1;33m'
 GREEN='\033[0;32m'
@@ -21,7 +18,6 @@ BLUE='\033[0;34m'
 CYAN='\033[0;36m'
 NC='\033[0m' # No Color
 
-# Check for required commands
 for cmd in fzf bc; do
   if ! command -v "$cmd" &>/dev/null; then
     echo "Error: $cmd is not installed. Please install it first."
@@ -29,7 +25,6 @@ for cmd in fzf bc; do
   fi
 done
 
-# Function to display process selection
 select_process() {
   echo -e "${CYAN}Select a process to monitor (press Ctrl-C to cancel):${NC}"
   echo ""
@@ -47,28 +42,23 @@ select_process() {
   echo "$selected"
 }
 
-# Function to get memory usage in KB
 get_memory_kb() {
   local pid=$1
   ps -p "$pid" -o rss= 2>/dev/null || echo "0"
 }
 
-# Function to get virtual memory in KB
 get_virtual_memory_kb() {
   local pid=$1
   ps -p "$pid" -o vsz= 2>/dev/null || echo "0"
 }
 
-# Function to get CPU usage
 get_cpu_percent() {
   local pid=$1
   ps -p "$pid" -o %cpu= 2>/dev/null || echo "0"
 }
 
-# Function to get thread count
 get_thread_count() {
   local pid=$1
-  # macOS uses different syntax
   if [[ $OSTYPE == "darwin"* ]]; then
     ps -M -p "$pid" 2>/dev/null | tail -n +2 | wc -l | tr -d ' '
   else
@@ -76,7 +66,6 @@ get_thread_count() {
   fi
 }
 
-# Function to get file descriptors (macOS)
 get_fd_count() {
   local pid=$1
   if [[ $OSTYPE == "darwin"* ]]; then
@@ -86,13 +75,11 @@ get_fd_count() {
   fi
 }
 
-# Function to format bytes
 format_bytes() {
   local kb=$1
   local abs_kb=$kb
   local sign=""
 
-  # Handle negative values
   if ((kb < 0)); then
     abs_kb=$((kb * -1))
     sign="-"
@@ -107,7 +94,6 @@ format_bytes() {
   fi
 }
 
-# Function to calculate standard deviation
 calculate_stddev() {
   local values=("$@")
   local n=${#values[@]}
@@ -115,26 +101,22 @@ calculate_stddev() {
   local mean=0
   local variance=0
 
-  # Calculate mean
   for val in "${values[@]}"; do
     sum=$(echo "$sum + $val" | bc)
   done
   mean=$(echo "scale=2; $sum / $n" | bc)
 
-  # Calculate variance
   for val in "${values[@]}"; do
     local diff=$(echo "$val - $mean" | bc)
     variance=$(echo "$variance + ($diff * $diff)" | bc)
   done
   variance=$(echo "scale=2; $variance / $n" | bc)
 
-  # Standard deviation is square root of variance
   echo "sqrt($variance)" | bc
 }
 
-# Function to detect memory trend
 detect_memory_trend() {
-  # Use indirect reference for bash 3.x compatibility
+  # bash 3 has no namerefs
   local array_name=$1
   eval "local samples=(\"\${${array_name}[@]}\")"
   local n=${#samples[@]}
@@ -144,7 +126,6 @@ detect_memory_trend() {
     return
   fi
 
-  # Simple linear regression to detect trend
   local sum_x=0
   local sum_y=0
   local sum_xy=0
@@ -169,7 +150,6 @@ detect_memory_trend() {
   local slope=$(echo "scale=4; $numerator / $denominator" | bc)
   local slope_abs=$(echo "$slope" | tr -d '-')
 
-  # Classify trend based on slope
   if (($(echo "$slope > 100" | bc -l))); then
     echo "increasing"
   elif (($(echo "$slope < -100" | bc -l))); then
@@ -181,7 +161,6 @@ detect_memory_trend() {
   fi
 }
 
-# Main monitoring function
 monitor_process() {
   local pid=$1
   local cmd=$2
@@ -200,19 +179,16 @@ monitor_process() {
   echo -e "${BLUE}========================================${NC}"
   echo ""
 
-  # Validate PID is numeric and not empty
   if [[ -z $pid ]] || ! [[ $pid =~ ^[0-9]+$ ]]; then
     echo -e "${RED}Error: Invalid PID '$pid'. Must be a number.${NC}"
     exit 1
   fi
 
-  # Check if process exists
   if ! ps -p "$pid" >/dev/null 2>&1; then
     echo -e "${RED}Error: Process $pid does not exist or has terminated.${NC}"
     exit 1
   fi
 
-  # Get initial process info
   echo -e "${CYAN}Initial Process Information:${NC}"
   local initial_threads=$(get_thread_count "$pid")
   local initial_fds=$(get_fd_count "$pid")
@@ -220,7 +196,6 @@ monitor_process() {
   echo "  File Descriptors: $initial_fds"
   echo ""
 
-  # Arrays to store measurements
   local -a memory_samples=()
   local -a vmem_samples=()
   local -a cpu_samples=()
@@ -228,7 +203,8 @@ monitor_process() {
   local -a fd_samples=()
   local -a timestamps=()
 
-  # Performance anomalies
+  # Watches a process for memory growth and CPU spikes.
+  # Usage: diagnose [duration_in_seconds]
   local cpu_spike_count=0
   local mem_spike_count=0
   local max_cpu=0
@@ -243,7 +219,6 @@ monitor_process() {
   local prev_mem=0
 
   for ((i = 0; i < samples; i++)); do
-    # Check if process still exists
     if ! ps -p "$pid" >/dev/null 2>&1; then
       echo ""
       echo -e "${YELLOW}Warning: Process terminated during monitoring at ${i}s.${NC}"
@@ -264,14 +239,12 @@ monitor_process() {
     fd_samples+=("$fds")
     timestamps+=("$current_time")
 
-    # Calculate memory delta
     local delta=""
     local delta_kb=0
     if ((i > 0)); then
       delta_kb=$((mem - prev_mem))
       delta=$(format_bytes $delta_kb)
 
-      # Detect memory spikes (>10MB increase in one sample)
       if ((delta_kb > 10240)); then
         mem_spike_count=$((mem_spike_count + 1))
         delta="${delta} ⚠️"
@@ -280,7 +253,6 @@ monitor_process() {
       delta="baseline"
     fi
 
-    # Detect CPU spikes and format output
     local cpu_int=${cpu%.*}
     if (($(echo "$cpu > $max_cpu" | bc -l))); then
       max_cpu=$cpu
@@ -289,7 +261,6 @@ monitor_process() {
 
     if (($(echo "$cpu > $WARNING_CPU_THRESHOLD" | bc -l))); then
       cpu_spike_count=$((cpu_spike_count + 1))
-      # Use echo -e for color codes
       echo -e "$(printf "%-7s | %-12s | %-12s | ${RED}%-6s${NC} | %-9s | %-4s | %-5s" \
         "${current_time}s" \
         "$(format_bytes $mem)" \
@@ -311,7 +282,6 @@ monitor_process() {
 
     prev_mem=$mem
 
-    # Sleep for interval (except on last iteration)
     if ((i < samples - 1)); then
       sleep $interval
     fi
@@ -322,7 +292,6 @@ monitor_process() {
   echo -e "${CYAN}Diagnostic Analysis${NC}"
   echo -e "${BLUE}========================================${NC}"
 
-  # Calculate statistics
   local min_mem=${memory_samples[0]}
   local max_mem=${memory_samples[0]}
   local total_mem=0
@@ -347,13 +316,11 @@ monitor_process() {
   local actual_growth=$((final_mem - memory_samples[0]))
   local actual_growth_mb=$(echo "scale=2; $actual_growth / 1024" | bc)
 
-  # Thread and FD analysis
   local final_threads=${thread_samples[${#thread_samples[@]} - 1]}
   local thread_change=$((final_threads - initial_threads))
   local final_fds=${fd_samples[${#fd_samples[@]} - 1]}
   local fd_change=$((final_fds - initial_fds))
 
-  # Detect memory trend
   local mem_trend=$(detect_memory_trend memory_samples)
 
   echo ""
@@ -388,7 +355,6 @@ monitor_process() {
 
   local issues_found=0
 
-  # Memory leak detection
   echo ""
   if [[ $mem_trend == "increasing" ]] && (($(echo "$actual_growth_mb > $ALERT_MEM_GROWTH_MB" | bc -l))); then
     echo -e "${RED}❌ CRITICAL: Potential Memory Leak Detected!${NC}"
@@ -412,7 +378,6 @@ monitor_process() {
     echo "   • No concerning patterns detected"
   fi
 
-  # CPU analysis
   echo ""
   if ((cpu_spike_count > 5)); then
     echo -e "${YELLOW}⚠️  WARNING: High CPU Usage Detected${NC}"
@@ -431,7 +396,6 @@ monitor_process() {
     echo "   • Average: ${avg_cpu}%, Peak: ${max_cpu}%"
   fi
 
-  # Thread analysis
   echo ""
   if ((thread_change > 10)); then
     echo -e "${YELLOW}⚠️  WARNING: Thread Count Increased Significantly${NC}"
@@ -447,7 +411,6 @@ monitor_process() {
     echo "   • Change: $thread_change"
   fi
 
-  # File descriptor analysis
   echo ""
   if ((fd_change > 50)); then
     echo -e "${RED}❌ CRITICAL: File Descriptor Leak Detected!${NC}"
@@ -464,7 +427,6 @@ monitor_process() {
     echo "   • Change: $fd_change"
   fi
 
-  # Overall assessment
   echo ""
   echo -e "${BLUE}========================================${NC}"
   if ((issues_found == 0)); then
@@ -481,11 +443,9 @@ monitor_process() {
   echo ""
 }
 
-# Main script execution
 main() {
   local duration=${1:-$DEFAULT_DURATION}
 
-  # Select process
   if ! selected=$(select_process); then
     exit 0
   fi
@@ -495,16 +455,12 @@ main() {
     exit 0
   fi
 
-  # Extract PID and command
   pid=$(echo "$selected" | awk '{print $2}')
   cmd=$(echo "$selected" | awk '{for(i=11;i<=NF;i++) printf "%s ", $i; printf "\n"}' | sed 's/[[:space:]]*$//')
 
-  # Clean the PID: remove ALL whitespace and non-digits
   pid=$(echo "$pid" | tr -cd '0-9')
 
-  # Start monitoring
   monitor_process "$pid" "$cmd" "$duration"
 }
 
-# Run with optional duration argument
 main "$@"

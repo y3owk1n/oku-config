@@ -1,7 +1,4 @@
-# A command of 10s or more reports done or failed to Rex as it ends, with
-# OSC 7501. Rex marks the tab when I am not looking at it, and sends a
-# macOS notification while it is in the background, as tmux's
-# pane-command-finished hook does. A command stopped with ctrl+c reports
+# Tells Rex when a command of 10s or more ends, with OSC 7501. ctrl+c reports
 # nothing.
 set -q REX_BLOCK; or return
 

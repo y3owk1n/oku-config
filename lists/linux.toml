@@ -1,19 +1,14 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# What Linux alone gets. ../oku.toml includes this list under
-# when = { os = "linux" }, so no entry here needs a when of its own.
-
 # files/git/config.tmpl sends github.com through ssh.
 [host]
 ssh = { command = "ssh", apt = "openssh-client", dnf = "openssh-clients", pacman = "openssh" }
 
-# neru's exec_shell and its one argument, for files/neru/config.toml.tmpl.
 [vars]
 neru-shell = "/bin/sh"
 neru-shell-arg = "-lc"
 
 [packages]
-# The terminal. macOS has Rex, which has no Linux app.
 ghostty = "../packages/ghostty.toml"
 
 [files]

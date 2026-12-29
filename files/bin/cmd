@@ -1,60 +1,35 @@
 #!/usr/bin/env bash
 
-# ============================================================================
-# Project command runner
-# ============================================================================
-# Interactive command runner that detects available project commands from:
-# - package.json scripts (npm/yarn)
-# - Justfile recipes
-# - Makefile targets
-#
-# Uses fzf for interactive selection.
-
 # macOS runs this with bash 3.2, which has no mapfile.
 set -euo pipefail
 
-# ============================================================================
-# Command collection
-# ============================================================================
 commands=()
 
-# Detect and parse commands from package.json (Node project)
 if [[ -f "package.json" ]]; then
   while IFS= read -r script; do
     commands+=("npm run $script")
   done < <(jq -r '.scripts // {} | keys[]' package.json 2>/dev/null)
 fi
 
-# Detect and parse commands from Justfile (Just task runner)
 if [[ -f "Justfile" || -f "justfile" ]]; then
   for cmd in $(just --summary 2>/dev/null); do
     commands+=("just $cmd")
   done
 fi
 
-# Detect and parse Makefile targets
 if [[ -f "Makefile" ]]; then
   while IFS= read -r target; do
     commands+=("make $target")
   done < <(awk -F: '/^[a-zA-Z0-9][^$#\/\t=]*:/ {print $1}' Makefile | sort -u)
 fi
 
-# Add more project types here (e.g., poetry, rake, etc.)
-
-# ============================================================================
-# Command execution
-# ============================================================================
-
-# If no commands were found, exit
 if [[ ${#commands[@]} -eq 0 ]]; then
   echo "No recognizable project commands found in this directory."
   exit 1
 fi
 
-# Use fzf to select a command interactively
 selected_command=$(printf '%s\n' "${commands[@]}" | fzf --preview= --prompt="Run command: ")
 
-# Execute the selected command
 if [[ -n $selected_command ]]; then
   echo "Running: $selected_command"
   eval "$selected_command"

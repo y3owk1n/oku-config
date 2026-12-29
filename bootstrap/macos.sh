@@ -1,22 +1,12 @@
 #!/bin/sh
-# bootstrap/macos.sh
-#
-# One-time setup of a new Mac for the things that oku cannot do, because they
-# need root. oku writes user settings only (lists/macos.toml).
-#
-# Run it once by hand, as your own user, NOT with sudo:
+# What a new Mac needs as root, which oku does not do. Run it once by hand, as
+# your own user, not with sudo:
 #
 #     sh ~/.config/oku/bootstrap/macos.sh
 #
-# It prints each group, asks before it, and calls sudo itself where needed.
-# Every group is safe to run again. It sets a value and never appends twice.
-# Answer n to skip a group.
+# It asks before each group, and every group is safe to run again.
 
 set -eu
-
-# ---------------------------------------------------------------------------
-# Values
-# ---------------------------------------------------------------------------
 
 HOST_NAME="Kyles-MacBook-Air"
 TIME_ZONE="Asia/Kuala_Lumpur"
@@ -30,10 +20,6 @@ OKU_FISH="${HOME}/.local/share/oku/profiles/global/current/bin/fish"
 AGE_KEY="${HOME}/.config/sops/age/keys.txt"
 FIREWALL="/usr/libexec/ApplicationFirewall/socketfilterfw"
 
-# ---------------------------------------------------------------------------
-# Helpers
-# ---------------------------------------------------------------------------
-
 say() { printf '%s\n' "$*"; }
 
 group() {
@@ -41,8 +27,7 @@ group() {
     say "== $* =="
 }
 
-# ask "question": true on y or Y, false on anything else. Reads the terminal,
-# so it also works when the script itself is piped in.
+# Reads the terminal, so it works when the script is piped in too.
 ask() {
     printf '%s [y/N] ' "$1"
     read -r answer </dev/tty || answer=""
@@ -52,7 +37,6 @@ ask() {
     esac
 }
 
-# run cmd...: print the command, then run it.
 run() {
     say "  + $*"
     "$@"
@@ -67,12 +51,6 @@ if [ "$(id -u)" -eq 0 ]; then
     say "Run this as your own user, not as root. It calls sudo where needed." >&2
     exit 1
 fi
-
-# ---------------------------------------------------------------------------
-# 0. The age key for secrets (check only)
-# ---------------------------------------------------------------------------
-# oku decrypts the sops files with this key on the first "oku sync". The key is
-# never in a repo. Copy it by hand from the password manager or the old Mac.
 
 group "Age key for secrets (check only)"
 if [ -s "$AGE_KEY" ]; then
@@ -89,12 +67,6 @@ else
     say "Without it the secrets of the list cannot be placed."
 fi
 
-# ---------------------------------------------------------------------------
-# 1. Computer name and host name
-# ---------------------------------------------------------------------------
-# ComputerName is the friendly name, HostName is what the shell shows,
-# LocalHostName is the Bonjour name (name.local).
-
 group "Computer name and host name"
 say "Now:  ComputerName=$(scutil --get ComputerName 2>/dev/null || echo unset)" \
     "HostName=$(scutil --get HostName 2>/dev/null || echo unset)" \
@@ -105,11 +77,6 @@ if ask "Set the names?"; then
     run sudo scutil --set HostName "$HOST_NAME"
     run sudo scutil --set LocalHostName "$HOST_NAME"
 fi
-
-# ---------------------------------------------------------------------------
-# 2. Application firewall
-# ---------------------------------------------------------------------------
-# Signed apps may take connections, everything else is asked about.
 
 group "Application firewall"
 say "Will: turn the firewall on, not block all incoming, turn stealth mode on,"
@@ -122,12 +89,8 @@ if ask "Set the firewall?"; then
     run sudo "$FIREWALL" --setstealthmode on
 fi
 
-# ---------------------------------------------------------------------------
-# 3. Time zone
-# ---------------------------------------------------------------------------
-# "systemsetup -settimezone" works on current macOS, as root. It can print "Error:-99 File:... InternetServices" lines,
-# which are noise. The check below reads /etc/localtime to see the real result.
-# A fixed zone only holds when "Set time zone automatically" is off in
+# systemsetup can print "Error:-99 File:... InternetServices" lines, which are
+# noise. A fixed zone only holds when "Set time zone automatically" is off in
 # System Settings > General > Date & Time.
 
 group "Time zone"
@@ -146,12 +109,8 @@ elif ask "Set the time zone?"; then
     fi
 fi
 
-# ---------------------------------------------------------------------------
-# 4. Settings in /Library/Preferences
-# ---------------------------------------------------------------------------
-# SoftwareUpdate and commerce are in lists/macos.toml too, in user scope. But
-# softwareupdated and the App Store read the copy in /Library/Preferences, so
-# the user copy alone does not do much. This group writes the system copy.
+# softwareupdated and the App Store read this copy, not the one in user scope that
+# lists/macos.toml sets.
 
 group "Login window, Software Update and App Store (system scope)"
 say "Will write, as root:"
@@ -174,10 +133,7 @@ if ask "Write these settings?"; then
     run sudo defaults write /Library/Preferences/com.apple.commerce AutoUpdate -bool true
 fi
 
-# ---------------------------------------------------------------------------
-# 5. Startup chime
-# ---------------------------------------------------------------------------
-# The NVRAM variable StartupMute mutes the chime at %01. %00 turns it on.
+# %01 mutes the chime, %00 turns it on.
 
 group "Startup chime off"
 say "Now: $(nvram StartupMute 2>/dev/null || echo 'StartupMute is unset')"
@@ -185,19 +141,11 @@ if ask "Mute the startup chime?"; then
     run sudo nvram StartupMute=%01
 fi
 
-# ---------------------------------------------------------------------------
-# 6. Launch daemons for maxfiles and maxproc
-# ---------------------------------------------------------------------------
-# Two daemons, limits.maxfile and limits.maxproc. Each runs "launchctl limit"
-# once at boot.
-#
-# NOTE on maxproc: on the Mac this was written on, "launchctl limit maxproc"
-# shows 5333 8000 although the daemon asks for 2048 2048, so macOS did not take
-# it, and 2048 would be LOWER than the stock value there. Look at your own
-# numbers below before you say yes to maxproc.
+# NOTE on maxproc: a MacBook Air showed 5333 8000 although the daemon asked for
+# 2048, so macOS did not take it, and 2048 would be lower than the stock value.
+# Look at your own numbers below before you say yes to it.
 
 write_limit_daemon() {
-    # write_limit_daemon label resource value
     label=$1
     resource=$2
     value=$3
@@ -247,16 +195,7 @@ if ask "Install /Library/LaunchDaemons/limits.maxproc.plist and load it?"; then
     write_limit_daemon limits.maxproc maxproc "$MAXPROC"
 fi
 
-# ---------------------------------------------------------------------------
-# 7. Touch ID for sudo
-# ---------------------------------------------------------------------------
-# pam_tid.so is part of macOS. Two modules that are not could join it by hand,
-# both built from source. pam_reattach, on a line above pam_tid.so, is for a
-# multiplexer in which Touch ID does not come up. pam_watchid unlocks sudo with
-# the Apple Watch.
-#
-# /etc/pam.d/sudo_local survives macOS updates, and /etc/pam.d/sudo includes it
-# since macOS 14. This group replaces the whole file.
+# This replaces the whole file, which survives macOS updates.
 
 group "Touch ID for sudo (/etc/pam.d/sudo_local)"
 if [ -f /etc/pam.d/sudo_local ]; then
@@ -281,12 +220,8 @@ EOF
     rm -f "$tmp"
 fi
 
-# ---------------------------------------------------------------------------
-# 8. fish from oku as the login shell
-# ---------------------------------------------------------------------------
-# chsh only takes a shell that is listed in /etc/shells. The path goes through
-# oku's "current" link, so it stays valid when oku updates fish.
-# Run "oku sync" first, so that the file exists.
+# chsh only takes a shell from /etc/shells. The path goes through oku's "current"
+# link, so it stays valid when oku updates fish.
 
 group "Login shell: fish from oku"
 if [ ! -x "$OKU_FISH" ]; then
@@ -309,14 +244,7 @@ else
     fi
 fi
 
-# ---------------------------------------------------------------------------
-# 9. Karabiner DriverKit VirtualHIDDevice (kanata needs it)
-# ---------------------------------------------------------------------------
-# packages/karabiner-driver.toml in lists/darwin.toml puts the Manager app
-# in /Applications and runs the daemon as a root service, after
-# `oku sync --system`. What is left is to turn the driver on once, then allow
-# it in System Settings > General > Login Items & Extensions > Driver
-# Extensions. oku runs no command of a package, so this step stays here.
+# oku installs the driver, but only you can turn it on.
 
 group "Karabiner DriverKit VirtualHIDDevice"
 if [ ! -f "$KARABINER_BIN" ]; then
@@ -328,26 +256,8 @@ elif ask "Turn the driver on?"; then
     say "Now allow the driver extension in System Settings when macOS asks."
 fi
 
-# ---------------------------------------------------------------------------
-# 10. Tailscale (advice only, nothing is installed here)
-# ---------------------------------------------------------------------------
-# packages/tailscale.toml in lists/darwin.toml puts the standalone app in
-# /Applications after `oku sync --system`. On its first launch it asks to turn
-# on its network extension, and you approve that and the VPN configuration
-# once and sign in. None of that can be done unattended.
-#
-# Why the standalone app and not tailscaled:
-#   - it is signed and notarised by Tailscale,
-#   - it uses the system network extension, so MagicDNS and split DNS work as
-#     macOS expects, and it has the menu bar app, Taildrop and exit node picker,
-#   - it needs no Apple ID and has none of the App Store limits, and it still
-#     has the "tailscale" CLI,
-#   - Tailscale's own docs recommend it for every Mac that a person sits at, and
-#     tailscaled only for unattended installs (tailscale.com/kb/1065).
-# What is lost against tailscaled: it does not run before login, and it cannot
-# be a Tailscale SSH server (it can still connect out over SSH).
-# To remove it, turn the extension off first with
-# `tailscale configure sysext deactivate`, or oku refuses to delete the app.
+# To remove Tailscale, first run `tailscale configure sysext deactivate`, or oku
+# refuses to delete the app.
 
 group "Tailscale (advice only)"
 say "Open Tailscale from /Applications once, approve its extension and sign in."

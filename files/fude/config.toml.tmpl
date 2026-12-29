@@ -1,6 +1,3 @@
-# fude's config. Every setting is optional, and fude starts without this
-# file. A mistake here shows with its line, and that setting keeps its
-# default.
 
 theme = "~/.config/stylix/palette.json"
 
@@ -28,19 +25,14 @@ virtual_edit = "block"
 menu_height = 10
 hl_search = false
 
-# The window of fude --gui, in the font of oku.toml's font var, as in
-# Ghostty.
 [gui]
 font = ["{{font}}"]
 font_size = 16
 
-# What fills the screen where there is no text. eob is the rows past the
-# end, blank here as in my Neovim.
+# eob is the rows past the end.
 [fill_chars]
 eob = " "
 
-# A module's options sit in a table named after it. :set takes them as
-# module.option, such as :set flash.time 150.
 [module.flash]
 time = 150
 
@@ -50,8 +42,6 @@ enabled = false
 [module.guides]
 enabled = false
 
-# Keymaps map keys to keys, in Vim notation. A mapping's keys are never
-# mapped again.
 [keymap.normal]
 "<Leader><Leader>" = ":pick files<CR>"
 "<Leader>sg" = ":pick grep<CR>"
@@ -64,7 +54,6 @@ enabled = false
 "<C-k>" = "<Plug>(window.up)"
 "<C-l>" = "<Plug>(window.right)"
 
-# The names that key hints show for the keys that mappings start with.
 [keymap.groups]
 "<Leader>s" = "search"
 "<Leader>g" = "git"
@@ -74,10 +63,7 @@ enabled = false
 "<C-h>" = ""
 "<C-l>" = ""
 
-# Settings for one filetype. A filetype is a file's extension, or the
-# type whose files patterns match its name. lsp names the filetype's
-# language servers, whose [lsp.<name>] tables are below. Every one starts.
-# The first one that formats or renames does it for the file.
+# Every server under lsp starts. The first one that formats or renames does it.
 [filetype.go]
 lsp = ["gopls", "golangci_lint_ls"]
 format = ["goimports", "gofumpt"]
@@ -99,7 +85,6 @@ lsp = ["jsonls", "biome"]
 format = ["biome", "prettierd"]
 format_first = true
 
-# jsonc files are json with comments, and the server accepts their comments.
 [filetype.jsonc]
 lsp = ["jsonls", "biome"]
 format = ["biome", "prettierd"]
@@ -143,7 +128,6 @@ format_first = true
 [filetype.html]
 lsp = ["tailwindcss"]
 
-# Templates such as chezmoi's config.toml.tmpl are toml files.
 [filetype.toml]
 files = ["*.toml.tmpl"]
 lsp = ["taplo"]
@@ -157,8 +141,6 @@ lsp = ["rust_analyzer"]
 [filetype.prisma]
 lsp = ["prismals"]
 
-# These formatters read the text on stdin and write it on stdout. Each
-# runs in the folder of the first root file found, or the file's folder.
 # biome runs only in a project with its config, and prettierd elsewhere.
 [formatter.goimports]
 command = ["goimports", "-srcdir", "{path}"]
@@ -192,16 +174,10 @@ root = [
   "package.json",
 ]
 
-# Language servers. fude looks command up on the PATH it starts with, and
-# an unset command is the server's name. A server oku installs for one project
-# starts only in that project's shell, and elsewhere fude says once that it
-# is not installed. root names the files that mark a project's root, most
-# wanted first, and fude starts one server per root. settings and
-# init_options mean what they do in Neovim's vim.lsp.config.
 [lsp.gopls]
 root = ["go.work", "go.mod", ".git"]
 
-# golangci-lint itself must be on PATH too. These flags are for its v2.
+# These flags are for v2.
 [lsp.golangci_lint_ls]
 command = ["golangci-lint-langserver"]
 root = [
@@ -259,8 +235,7 @@ root = [".git"]
 redhat = { telemetry = { enabled = false } }
 yaml = { format = { enable = true } }
 
-# gh_actions_ls is for workflow files only. It fails to start without
-# init_options, even empty ones.
+# It fails to start without init_options, even empty ones.
 [lsp.gh_actions_ls]
 command = ["gh-actions-language-server", "--stdio"]
 root = [".git"]
@@ -381,7 +356,6 @@ validate = true
 classAttributes = ["class", "className", "class:list", "classList", "ngClass"]
 lint = { cssConflict = "warning", invalidApply = "error", invalidScreen = "error", invalidVariant = "error", invalidConfigPath = "error", invalidTailwindDirective = "error", recommendedVariantOrder = "warning" }
 
-# taplo reads the config that lets it check toml templates too.
 [lsp.taplo]
 command = ["taplo", "lsp", "--config", "~/.config/fude/taplo.toml", "stdio"]
 root = [".taplo.toml", "taplo.toml", ".git"]
@@ -422,9 +396,7 @@ root = [
 command = ["prisma-language-server", "--stdio"]
 root = [".git", "package.json"]
 
-# The supermaven plugin, from https://github.com/y3owk1n/fude-supermaven
-# fude builds main's newest commit with TinyGo, plugins.lock pins it, and
-# :plugin update moves it on.
+# plugins.lock pins the commit, :plugin update moves it on.
 [[plugin]]
 disabled = true
 repo = "github.com/y3owk1n/fude-supermaven"

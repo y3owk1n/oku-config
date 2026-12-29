@@ -1,6 +1,5 @@
--- The presets of the session picker on ctrl+b ctrl+b, like the sessions in
--- sesh.toml. path takes ~. Rex types command into a new session's shell,
--- once. The picker runs preview beside the preset, with {} as its path.
+-- Rex types command into a new session once. The picker runs preview with {} as
+-- the path.
 
 local presets = {
   command = "ls",

@@ -1,4 +1,3 @@
-# Rendered by oku from the theme variables. conf.d runs before config.fish.
 
 set -g theme_fzf_colors '--color bg:#{{theme.base00}},bg+:#{{theme.base01}},fg:#{{theme.base04}},fg+:#{{theme.base06}},header:#{{theme.base0D}},hl:#{{theme.base0D}},hl+:#{{theme.base0D}},info:#{{theme.base0A}},marker:#{{theme.base0C}},pointer:#{{theme.base0C}},prompt:#{{theme.base0A}},spinner:#{{theme.base0C}}'
 
@@ -14,8 +13,6 @@ for p in UTS NVS
     set -gx {$p}_COLOR_ERROR '#{{theme.base08}}'
 end
 
-# Syntax highlighting, from base16-fish. The named colours follow the
-# terminal palette, which ghostty sets from the same theme.
 status is-interactive; and begin
     set -g fish_color_autosuggestion {{theme.base03}}
     set -g fish_color_cancel -r

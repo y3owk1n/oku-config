@@ -1,4 +1,3 @@
-# Taplo reads this in place of files/nvim/taplo.toml, so the include is the same.
 include = ["**/*.toml", "**/*.toml.tmpl"]
 
 # The manifests get their schema here and not from a #:schema comment. An edit

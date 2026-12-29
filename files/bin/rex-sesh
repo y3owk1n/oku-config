@@ -7,7 +7,7 @@
 
 set -euo pipefail
 
-# Each line is the shown text, then the kind and the target, tab-separated.
+# Each line is the shown text, the kind and the target, tab-separated.
 list() {
 	case $1 in
 	all)

@@ -1,47 +1,39 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# Every package, desktop app and font that more than one OS gets. What macOS alone gets is
-# in darwin.toml.
-# A ref that starts with ../packages/ is a manifest in this repo. A github: ref
-# with no #name has no manifest, oku infers one from the newest release.
-#
-# Some manifests build from source, the way their Homebrew formulae do it, and
-# say so at their top. They need the Command Line Tools on macOS, and the
-# packages of bootstrap/linux.sh on Linux. Their libraries (cmake, lz4, libpng,
-# jpeg-turbo and others) are deps only, so they are not listed.
+# A github: ref with no #name has no manifest, oku infers one from the release.
 
 [packages]
 
 # cli
 ast-grep = "../packages/ast-grep.toml"
 bat = "../packages/bat.toml"
-btop = "../packages/btop.toml"          # the static program of the release on Linux, the source needs C++23
+btop = "../packages/btop.toml"
 eza = "../packages/eza.toml"
 fd = "../packages/fd.toml"
 fzf = "github:junegunn/fzf"
 jq = "github:jqlang/jq"
 mkcert = "github:FiloSottile/mkcert"
-rip2 = "../packages/rip2.toml"          # the program is rip
+rip2 = "../packages/rip2.toml" # the program is rip
 ripgrep = "../packages/ripgrep.toml"
 stripe-cli = "github:stripe/stripe-cli" # the program is stripe
-vhs = "../packages/vhs.toml"            # runs ffmpeg
+vhs = "../packages/vhs.toml"
 
 # compression
 brotli = "../packages/brotli.toml"
 xz = "../packages/xz.toml"
-zstd = "../packages/zstd.toml"     # brings lz4 as a dep
+zstd = "../packages/zstd.toml"
 
 # images
 gifsicle = "../packages/gifsicle.toml"
-imagemagick = "../packages/imagemagick.toml" # zlib, bzip2 and expat come from the system on Linux
+imagemagick = "../packages/imagemagick.toml"
 jpegoptim = "../packages/jpegoptim.toml"
-libwebp = "../packages/libwebp.toml"         # cwebp and dwebp
+libwebp = "../packages/libwebp.toml"
 optipng = "../packages/optipng.toml"
 pngquant = "../packages/pngquant.toml"
 
 # documents
 ghostscript = "../packages/ghostscript.toml" # the program is gs
-poppler = "../packages/poppler.toml"         # pdftoppm and pdftotext
+poppler = "../packages/poppler.toml"
 
 # media tools for uts
 ffmpeg = "../packages/ffmpeg.toml"
@@ -60,7 +52,6 @@ git-lfs = "github:git-lfs/git-lfs"
 lazygit = "../packages/lazygit.toml"
 
 # editors and language servers
-# The npm: packages run on the node that ../oku.toml names under [runtimes].
 nvim = "../packages/nvim.toml"
 tree-sitter = "../packages/tree-sitter.toml"
 marksman = "../packages/marksman.toml"
@@ -76,7 +67,7 @@ lua = "../packages/lua.toml"
 luarocks = "../packages/luarocks.toml"
 
 # security
-age = "github:FiloSottile/age" # age, age-keygen and the plugins
+age = "github:FiloSottile/age"
 sops = "github:getsops/sops"
 
 # coding agents
@@ -103,7 +94,6 @@ neru = { ref = "github:y3owk1n/neru#neru-main", service = true }
 uts = "github:y3owk1n/uts#uts-main"
 friendly = "git+https://git.getfriend.ly/ai/cli"
 fude = "github:y3owk1n/fude#fude-main"
-# fude builds a plugin from a repo with no release, such as
-# fude-supermaven's main, with TinyGo. TinyGo runs binaryen's wasm-opt.
+# fude builds plugins with these
 tinygo = { ref = "github:y3owk1n/fude#.oku/tinygo.toml", version = "^0.43" }
 binaryen = { ref = "github:y3owk1n/fude#.oku/binaryen.toml" }

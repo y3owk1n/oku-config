@@ -1,34 +1,18 @@
 #!/bin/sh
-# bootstrap/linux.sh
-#
-# What a Linux machine needs before the first `oku sync`. oku builds about
-# thirty packages of this config from source, and those builds use the compiler
-# and a few libraries of the system, as they use the Command Line Tools on a
-# Mac: zlib for libpng and the rest of the media stack, bzip2 for freetype and
-# imagemagick, expat for fontconfig, gperf and python3 for fontconfig.
-#
-# neru links the X11 and Wayland libraries of the system, tesseract and
-# pipewire, as its docs/LINUX_SETUP.md lists them. On Fedora liboeffis-devel is
-# its own package. Debian 12 and Ubuntu 22.04 have no libei, so neru cannot
-# build there. The script says so, and then the neru line moves from
-# lists/packages.toml to lists/darwin.toml on that machine.
-#
-# fuse is for the AppImage of ghostty, which mounts itself to run.
-#
-# The ssh client is here because files/git/config.tmpl sends every github.com
-# URL through ssh, so oku needs it to read a git source once that config is in
-# place.
-#
-# Run it once by hand, as your own user, and again after the first sync, which
-# makes fish from oku the login shell:
+# What a Linux machine needs before the first `oku sync`, because about thirty
+# packages build from source with the system's compiler and libraries.
 #
 #     sh ~/.config/oku/bootstrap/linux.sh
 #
-# It calls sudo itself unless it runs as root, and it is safe to run again. It
-# knows apt (Debian, Ubuntu), dnf (Fedora) and pacman (Arch). The apt and dnf
-# lists were proven with a full build on Debian 12 and Fedora 44, arm64. The
-# pacman list was never run. On another distro install the same things by their
-# names there.
+# Run it as your own user, and again after the first sync, which makes fish the
+# login shell. It is safe to run again. The apt and dnf lists were proven with a
+# full build on Debian 12 and Fedora 44, arm64. The pacman list was never run.
+#
+# Debian 12 and Ubuntu 22.04 have no libei, so neru cannot build there. Move its
+# line from lists/packages.toml to lists/darwin.toml on such a machine.
+#
+# fuse is for the AppImage of ghostty. The ssh client is for
+# files/git/config.tmpl, which sends every github.com URL through ssh.
 
 set -eu
 
@@ -74,11 +58,8 @@ if [ -n "$NERU" ]; then
 	echo "Move its line from lists/packages.toml to lists/darwin.toml on this machine."
 fi
 
-# fish from oku as the login shell, as bootstrap/macos.sh does. The chsh of
-# util-linux refuses a path that goes through a symlink, and both "current" and
-# bin/fish are links. So a script in /usr/local/bin execs the fish of the
-# profile, and that script is the login shell. It stays valid when oku updates
-# fish. fish exists after the first sync, so run the script again then.
+# chsh refuses a path that goes through a symlink, and oku's fish is one. So a
+# script in /usr/local/bin execs it, and that script is the login shell.
 OKU_FISH="$HOME/.local/share/oku/profiles/global/current/bin/fish"
 LOGIN_FISH=/usr/local/bin/oku-fish
 login_shell=$(getent passwd "$(id -un)" | cut -d: -f7)
@@ -94,10 +75,8 @@ else
 		$SUDO tee "$LOGIN_FISH" >/dev/null
 	$SUDO chmod 755 "$LOGIN_FISH"
 	grep -qxF "$LOGIN_FISH" /etc/shells || printf '%s\n' "$LOGIN_FISH" | $SUDO tee -a /etc/shells >/dev/null
-	# chsh refuses to change away from a shell that /etc/shells does not list,
-	# such as the fish of a removed Nix profile. usermod does not check that.
+	# chsh refuses to change away from a shell that /etc/shells does not list.
 	if grep -qxF "$login_shell" /etc/shells; then
-		# chsh asks for your own password, so it does not run through sudo.
 		chsh -s "$LOGIN_FISH"
 	else
 		$SUDO usermod -s "$LOGIN_FISH" "$(id -un)"

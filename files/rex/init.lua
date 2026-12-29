@@ -1,14 +1,11 @@
--- Rex keys and actions that copy my tmux.conf and sesh.toml. The prefix is
--- ctrl+b, as in tmux.
--- oku links this file and sessions.lua into ~/.config/rex. Rex reads them
--- only on `rex config reload`, and `rex config check` finds mistakes first.
+-- Rex reads this file only on `rex config reload`. `rex config check` finds
+-- mistakes first.
 
 local terminal = "com.superlogical.terminal"
 local shell = "com.superlogical.terminal.shell"
 local presets = require("sessions")
 
--- The directory a terminal's shell last reported, as a path. Rex gives it
--- as a file:// URL.
+-- Rex gives the directory as a file:// URL.
 local function block_cwd(block_id)
   local r = rex.block.call(terminal, "pwd", { block_id = block_id })
   if not r or not r.pwd then return nil end
@@ -20,9 +17,6 @@ local function expand(path)
   return (path:gsub("^~", os.getenv("HOME")))
 end
 
--- A floating pane over the middle of the window, like tmux's
--- new-pane -x 90% -y 80% -X 5% -Y 10%. The label is its title, like
--- tmux's -T. With no command it runs a shell.
 local function float(ctx, bounds, label, command)
   local options = { cwd = block_cwd(ctx.block_id) }
   if command then options.command = command end
@@ -36,11 +30,10 @@ end
 
 local wide = { 0.05, 0.10, 0.90, 0.80 }
 
--- vim-tmux-navigator. ctrl+hjkl moves to the next pane, unless the pane
--- runs an editor or fzf, which gets the key. fude tail and fude relay share
--- the editor's name but draw no screen, so the key moves out of them. A
--- floating pane keeps the key, like tmux's new-pane -K, so it reaches
--- lazygit.
+-- ctrl+hjkl moves to the next pane, unless the pane runs an editor or fzf, which
+-- gets the key. fude tail and fude relay share the editor's name but draw no
+-- screen, so the key moves out of them. A floating pane keeps the key, so it
+-- reaches lazygit.
 
 local function is_editor(fg)
   local base = (fg.name or ""):lower():gsub("%-wrapped$", ""):gsub("diff$", ""):gsub("^g?%.?", "")
@@ -79,10 +72,7 @@ rex.bind("ctrl+j", navigate("down"))
 rex.bind("ctrl+k", navigate("up"))
 rex.bind("ctrl+l", navigate("right"))
 
--- Sessions, like sesh. The picker lists Rex sessions, the presets of
--- sessions.lua and zoxide's directories, and opens the pick through
--- sesh_open. sesh_last goes back to the session the last switch left, like
--- sesh last. It only knows about switches made through these two actions.
+-- sesh_last only knows about switches made through these two actions.
 
 local state = (os.getenv("XDG_STATE_HOME") or (os.getenv("HOME") .. "/.local/state")) .. "/rex-last-session"
 
@@ -140,7 +130,6 @@ rex.action{
   end,
 }
 
--- The presets, for the picker: name, path with ~ expanded, preview.
 rex.action{
   name = "sesh_presets",
   title = "List Session Presets",
@@ -180,10 +169,6 @@ rex.action{
   run = function(ctx) float(ctx, wide, "Friendly", { "friendly" }) end,
 }
 
--- The prefix. tmux's own defaults that I use, then my binds from tmux.conf.
--- ctrl+b never reaches the terminal, as in tmux, where ctrl+b ctrl+b
--- opens sesh.
-
 local function prefix(key, action, args)
   rex.bind("ctrl+b>" .. key, action, args)
 end
@@ -206,7 +191,6 @@ for _, d in ipairs({ "left", "right", "up", "down" }) do
   prefix(d, "pane.focus", { direction = d })
   prefix("ctrl+" .. d, "pane.resize", { direction = d })
 end
--- ctrl+b r keeps the arrows resizing until escape, like tmux's repeat-time.
 rex.mode("resize", { exclusive = true })
 prefix("r", "client.mode.enter", { name = "resize" })
 for _, d in ipairs({ "left", "right", "up", "down" }) do
@@ -225,8 +209,7 @@ prefix("ctrl+b", "sesh")
 prefix("ctrl+g", "float_lazygit")
 prefix("ctrl+t", "float_terminal")
 prefix("ctrl+d", "float_friendly")
--- The navigator takes ctrl+l, so ctrl+b ctrl+l sends it, as the plugin does.
+-- The pane moves take ctrl+l, so ctrl+b ctrl+l sends it.
 prefix("ctrl+l", "pane.send_key", { key = "ctrl+l" })
 
--- Bring lazygit back when Rex restores a session, as it does for claude.
 rex.set("resume.trust.lazygit", { command = { "lazygit" }, detect = true })

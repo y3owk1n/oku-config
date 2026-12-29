@@ -2,19 +2,16 @@
 hook_shell = "/bin/dash"
 
 [systray]
-# Show the Mimi menu bar item while the daemon is running.
 enabled = true
 show_space_number = true
 
-# tiling
 [tiling]
 enabled = true
 layout = "{{config}}/mimi/tiling/strip.py"
 layout_mode = "resident"
 relayout_on_drag = true
 
-# Windows no layout ever sees. These used to be the float list in
-# rules.py. A rule here applies to every layout.
+# no layout tiles these
 [[tiling.rules]]
 bundle_id = "com.apple.systempreferences"
 manage = false
@@ -108,4 +105,3 @@ enabled = true
 placement = "inside"
 hide_when_single = true
 active_color = "#{{theme.base04}}"
-# inactive_color = "#00000000"

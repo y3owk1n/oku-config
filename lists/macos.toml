@@ -1,13 +1,9 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# Settings of macOS itself. Those of single apps are in macos-apps.toml. oku
-# writes both through /usr/bin/defaults in user scope. Nothing here needs root.
-# What does is in bootstrap/macos.sh.
-#
-# The type comes from the TOML value. A float setting keeps its decimal point
-# even when the value is whole (0.0, 3.0), otherwise macOS gets an integer.
+# The type comes from the TOML value. A float keeps its decimal point even when
+# the value is whole (0.0, 3.0), otherwise macOS gets an integer.
 
-# Clock in the menu bar. ShowDate: 0 when space allows, 1 always, 2 never.
+# ShowDate: 0 when space allows, 1 always, 2 never.
 [defaults."com.apple.menuextra.clock"]
 FlashDateSeparators = false
 Show24Hour = false
@@ -17,8 +13,6 @@ ShowDayOfMonth = false
 ShowDayOfWeek = false
 ShowSeconds = false
 
-# Dock. oku restarts the Dock when a key here changed.
-# Floats: autohide-delay, autohide-time-modifier, expose-animation-duration.
 [defaults."com.apple.dock"]
 autohide = true
 autohide-delay = 0.0
@@ -38,18 +32,15 @@ showMissionControlGestureEnabled = true
 showhidden = true
 static-only = true
 tilesize = 48
-# Hot corners. Top left: 13 is Lock Screen, with modifier 131072 (Shift).
-# Bottom right: 1 is no action.
+# Hot corners. 13 is Lock Screen, 1 is no action, 131072 is Shift.
 wvous-tl-corner = 13
 wvous-tl-modifier = 131072
 wvous-br-corner = 1
-# Launchpad animation times, as integers.
 springboard-show-duration = 0
 springboard-hide-duration = 0
 springboard-page-duration = 0
 
-# Finder. Restart Finder to see a change (killall Finder).
-# NewWindowTarget "PfLo" is the folder in NewWindowTargetPath.
+# Run `killall Finder` to see a change. "PfLo" is the folder in NewWindowTargetPath.
 [defaults."com.apple.finder"]
 AppleShowAllExtensions = true
 AppleShowAllFiles = true
@@ -69,9 +60,8 @@ ShowStatusBar = true
 _FXShowPosixPathInTitle = true
 _FXSortFoldersFirst = true
 
-# Trackpad. The built-in and the Bluetooth one each have a domain, with the
-# same keys.
-# ActuationStrength 0 is silent clicking.
+# The built-in and the Bluetooth trackpad need the same keys. ActuationStrength 0
+# is silent clicking.
 [defaults."com.apple.AppleMultitouchTrackpad"]
 ActuationStrength = 0
 Clicking = true
@@ -102,36 +92,31 @@ TrackpadThreeFingerTapGesture = 2
 TrackpadThreeFingerVertSwipeGesture = 0
 TrackpadTwoFingerFromRightEdgeSwipeGesture = 3
 
-# Magic Mouse. The value is a string on macOS too. A Bluetooth Magic Mouse
-# reads com.apple.driver.AppleBluetoothMultitouch.mouse, which is not set here.
 [defaults."com.apple.AppleMultitouchMouse"]
 MouseButtonMode = "TwoButton"
 
 [defaults."com.apple.driver.AppleMultitouchMouse.mouse"]
 MouseButtonMode = "TwoButton"
 
-# Launch Services. true keeps the quarantine question for downloaded apps.
+# true keeps the quarantine question for downloaded apps.
 [defaults."com.apple.LaunchServices"]
 LSQuarantine = true
 
-# Spaces. false means the displays have separate Spaces. Needs a logout.
+# false gives each display its own Spaces. Needs a logout.
 [defaults."com.apple.spaces"]
 spans-displays = false
 
-# Screenshots.
 [defaults."com.apple.screencapture"]
 disable-shadow = true
 include-date = true
 location = "~/Downloads"
 type = "jpg"
 
-# Screen saver. Current macOS ignores these two keys. The real setting is in
-# System Settings > Lock Screen.
+# Current macOS ignores these two. The real setting is in Lock Screen.
 [defaults."com.apple.screensaver"]
 askForPassword = true
 askForPasswordDelay = 0
 
-# Window Manager (Stage Manager, tiling, desktop).
 [defaults."com.apple.WindowManager"]
 EnableStandardClickToShowDesktop = false
 EnableTiledWindowMargins = true
@@ -144,14 +129,10 @@ StageManagerHideWidgets = true
 StandardHideDesktopIcons = true
 StandardHideWidgets = true
 
-# Control Center. macOS keeps this setting per Mac, not per user, so it goes in
-# the table that `defaults -currentHost` writes. It is in the home directory, no
-# root.
+# macOS keeps this one per Mac.
 [defaults-currenthost."com.apple.controlcenter"]
 BatteryShowPercentage = true
 
-# Global domain, which every app reads.
-# Floats: NSWindowResizeTime, com.apple.sound.beep.volume, com.apple.trackpad.scaling.
 [defaults.NSGlobalDomain]
 AppleEnableSwipeNavigateWithScrolls = true
 AppleEnableMouseSwipeNavigateWithScrolls = true
@@ -197,34 +178,27 @@ NSAutomaticTextCompletionEnabled = true
 NSTextMovementDefaultKeyTimeout = 0.03
 NSToolbarTitleViewRolloverDelay = 0
 
-# The same global domain under its file name.
-# com.apple.mouse.scaling is a float.
 [defaults.".GlobalPreferences"]
 "com.apple.mouse.scaling" = 9.0
 AppleLanguages = ["en-SG", "ms-MY", "zh-Hant-MY"]
 
-# No .DS_Store files on network and USB volumes.
 [defaults."com.apple.desktopservices"]
 DSDontWriteNetworkStores = true
 DSDontWriteUSBStores = true
 
-# No personalised ads from Apple.
 [defaults."com.apple.AdLib"]
 allowApplePersonalizedAdvertising = false
 
-# Quit the printer app when the print jobs are done.
 [defaults."com.apple.print.PrintingPrefs"]
 "Quit When Finished" = true
 
-# Software Update, user scope.
-# The copy that the system reads is set in bootstrap/macos.sh.
+# macOS reads the system copy, which bootstrap/macos.sh sets.
 [defaults."com.apple.SoftwareUpdate"]
 AutomaticCheckEnabled = true
 ScheduleFrequency = 1
 AutomaticDownload = 1
 CriticalUpdateInstall = 1
 
-# Time Machine does not ask about each new disk.
 [defaults."com.apple.TimeMachine"]
 DoNotOfferNewDisksForBackup = true
 
@@ -232,6 +206,6 @@ DoNotOfferNewDisksForBackup = true
 [defaults."com.apple.ImageCapture"]
 disableHotPlug = true
 
-# App Store updates apps by itself. User scope copy, see bootstrap/macos.sh.
+# macOS reads the system copy, which bootstrap/macos.sh sets.
 [defaults."com.apple.commerce"]
 AutoUpdate = true

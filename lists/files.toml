@@ -1,76 +1,55 @@
 #:schema https://github.com/y3owk1n/oku/releases/latest/download/oku.schema.json
 
-# Program config files that more than one OS gets. What macOS alone gets is in
-# darwin.toml, and Linux in linux.toml. Sources are relative to this file.
-# link: a symlink into this repo, an edit shows at once.
-# render: a template with {{variables}}, written read-only by `oku sync`.
-
 [files]
 
-# nvim, a directory that changes all day
 "{{config}}/nvim" = { link = "../files/nvim" }
 
-# The palette that nvim (base16-pro-max) reads
+# the colours of nvim
 "{{config}}/stylix/palette.json" = { render = "../files/stylix/palette.json.tmpl" }
 
-# fish
 "{{config}}/fish/config.fish" = { link = "../files/fish/config.fish" }
 "{{config}}/fish/functions" = { link = "../files/fish/functions" }
 "{{config}}/fish/conf.d/theme.fish" = { render = "../files/fish/conf.d/theme.fish.tmpl" }
 
-# starship
 "{{config}}/starship.toml" = { render = "../files/starship/starship.toml.tmpl" }
 
-# git
 "{{config}}/git/config" = { render = "../files/git/config.tmpl" }
 
-# ssh. The private key comes from the sops file. oku decrypts it on sync with
-# the age key at ~/.config/sops/age/keys.txt, which I copy to a new machine by
-# hand.
+# Decrypted with the age key at ~/.config/sops/age/keys.txt.
 "{{home}}/.ssh/id_ed25519" = { secret = "../secrets/secrets.yaml", key = "ssh/id_ed25519" }
 "{{home}}/.ssh/config" = { link = "../files/ssh/config" }
 "{{home}}/.ssh/id_ed25519.pub" = { text = "{{sshpubkey}} {{email}}\n", mode = "0644" }
 "{{home}}/.ssh/allowed_signers" = { text = "{{email}} {{sshpubkey}}\n", mode = "0644" }
 
-# gh. hosts.yml holds a token and stays out of this repo.
+# hosts.yml holds a token and stays out of this repo.
 "{{config}}/gh/config.yml" = { link = "../files/gh/config.yml" }
 
-# lazygit
 "{{config}}/lazygit/config.yml" = { render = "../files/lazygit/config.yml.tmpl" }
 
-# bat. Run `bat cache --build` once after the first sync.
+# Run `bat cache --build` once after the first sync.
 "{{config}}/bat/config" = { render = "../files/bat/config.tmpl" }
 "{{config}}/bat/themes/base16-stylix.tmTheme" = { render = "../files/bat/themes/base16-stylix.tmTheme.tmpl" }
 "{{config}}/bat/syntaxes/ghostty.sublime-syntax" = { link = "../files/bat/syntaxes/ghostty.sublime-syntax" }
 
-# btop. Read-only, so that btop does not write its full settings back.
+# Read-only, so that btop does not write its full settings back.
 "{{config}}/btop/btop.conf" = { text = "color_theme = \"stylix\"\n" }
 "{{config}}/btop/themes/stylix.theme" = { render = "../files/btop/themes/stylix.theme.tmpl" }
 
-# atuin
 "{{config}}/atuin/config.toml" = { render = "../files/atuin/config.toml.tmpl" }
 
-# ripgrep
 "{{config}}/ripgrep/ripgreprc" = { link = "../files/ripgrep/ripgreprc" }
 
-# editorconfig
 "{{home}}/.editorconfig" = { link = "../files/editorconfig/editorconfig" }
 
-# neru. Each OS list sets {{neru-shell}} and {{neru-shell-arg}}.
 "{{config}}/neru/config.toml" = { render = "../files/neru/config.toml.tmpl" }
 
-# fude
 "{{config}}/fude/config.toml" = { render = "../files/fude/config.toml.tmpl" }
 "{{config}}/fude/taplo.toml" = { link = "../files/fude/taplo.toml" }
-# fude writes plugins.lock through the link, so the commit of each plugin
-# it installs stays here.
+# fude writes this file through the link.
 "{{config}}/fude/plugins.lock" = { link = "../files/fude/plugins.lock" }
 
-# friendly
 "{{config}}/friendly/theme.toml" = { render = "../files/friendly/theme.toml.tmpl" }
 
-# My own scripts. They are links, so they keep their execute bit. ~/.local/bin
-# is on PATH through the oku hook, because oku lives there.
 "{{home}}/.local/bin/asr" = { link = "../files/bin/asr" }
 "{{home}}/.local/bin/cmd" = { link = "../files/bin/cmd" }
 "{{home}}/.local/bin/diagnose" = { link = "../files/bin/diagnose" }

@@ -1,7 +1,6 @@
-# Programs that oku installed come first on PATH.
 test -x "$HOME/.local/bin/oku"; and "$HOME/.local/bin/oku" hook fish | source
 
-# Session variables, set once per login tree, because the guard is exported.
+# The guard is exported, so this runs once per login tree.
 if not set -q __session_vars_set
     set -gx __session_vars_set 1
     set -q XDG_CONFIG_HOME; or set -gx XDG_CONFIG_HOME $HOME/.config
@@ -13,17 +12,14 @@ if not set -q __session_vars_set
     set -gx LANG en_US.UTF-8
     set -gx LC_ALL en_US.UTF-8
     set -gx TERM xterm-256color
-    # EDITOR, PAGER and the other plain variables are in [env] of oku.toml.
     set -gx RIPGREP_CONFIG_PATH $XDG_CONFIG_HOME/ripgrep/ripgreprc
 end
 
-# fzf. The colours come from conf.d/theme.fish, which oku renders.
 # An empty FZF_CTRL_R_COMMAND turns the history widget off, atuin owns ctrl-r.
 set -gx FZF_DEFAULT_COMMAND 'fd --type f --hidden --exclude .git'
 set -gx FZF_DEFAULT_OPTS "--style full --layout reverse $theme_fzf_colors"
 set -gx FZF_CTRL_R_COMMAND ''
 
-# functions/__autols_hook.fish has an event hook, so it must be sourced.
 # fish does not autoload a function for an event.
 source $__fish_config_dir/functions/__autols_hook.fish
 
@@ -35,7 +31,6 @@ status is-interactive; and begin
     type -q bat; and alias cat bat
     alias gg lazygit
 
-    # Without eza ls stays the system one.
     if type -q eza
         alias eza 'eza --icons auto --git'
         alias la 'eza -a'
@@ -48,7 +43,6 @@ status is-interactive; and begin
     alias vim fude
     alias x exit
 
-    # Linux only, macOS has Rex.
     if type -q ghostty
         set -gx TERMINAL ghostty
         alias ssh 'ghostty +ssh --'
@@ -56,7 +50,7 @@ status is-interactive; and begin
 
     set fish_greeting # Disable greeting
 
-    # Disable Fish's native history by using a dummy session
+    # atuin keeps the history.
     set -x fish_history ""
 
     if test -n "$GHOSTTY_RESOURCES_DIR"

@@ -1,3 +1,2 @@
-# Taplo reads only *.toml by default. Templates such as config.toml.tmpl are
-# toml too. A project with its own .taplo.toml replaces this file.
+# Templates such as config.toml.tmpl are toml too.
 include = ["**/*.toml", "**/*.toml.tmpl"]
