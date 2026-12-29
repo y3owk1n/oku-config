@@ -22,6 +22,8 @@ skills-vercel = "../packages/skills-vercel.toml"
 
 # Claude Code and Rex write this file too, so oku sets only the keys of the
 # source. The effort level of each model and the hook of Rex stay theirs.
+# DISABLE_AUTOUPDATER is there because oku updates Claude Code. Without
+# FORCE_AUTOUPDATE_PLUGINS it would stop the updates of plugins too.
 "{{home}}/.claude/settings.json" = { merge = "../files/claude/settings.json" }
 
 # Each skill goes to ~/.claude/skills, and through `also` to ~/.agents/skills.
