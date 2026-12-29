@@ -1,4 +1,11 @@
 {
+  "permissions": {
+    "deny": [
+      "Read(~/.config/sops/age/**)",
+      "Read(~/.ssh/id_ed25519)",
+      "Read(~/.config/gh/hosts.yml)"
+    ]
+  },
   "attribution": {
     "commit": "",
     "pr": "",
