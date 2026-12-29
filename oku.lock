@@ -21,6 +21,10 @@ ref = './lists/macos.toml'
 sha256 = ''
 
 [[include]]
+ref = './lists/macos-apps.toml'
+sha256 = ''
+
+[[include]]
 ref = './lists/linux.toml'
 sha256 = ''
 

@@ -2,9 +2,12 @@
 
 # What macOS alone gets. ../oku.toml includes this list under
 # when = { os = "darwin" }, so no entry here needs a when of its own.
-# The defaults tables are in macos.toml.
+# The defaults tables are in macos.toml and macos-apps.toml.
 
-include = ["./macos.toml"]
+include = [
+	"./macos.toml",      # settings of macOS itself
+	"./macos-apps.toml", # settings of single apps
+]
 
 # The source builds need the Command Line Tools. macOS ships git, ssh, python3
 # and less, and git and python3 run from the Command Line Tools.

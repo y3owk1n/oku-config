@@ -3,7 +3,7 @@
 # presets of ~/.config/rex/sessions.lua and zoxide's directories, and opens
 # the pick through the sesh_open action of ~/.config/rex/init.lua.
 # ctrl+b ctrl+b runs it in a floating pane. Switching a session from here
-# needs Remote Control on in Rex's settings, which lists/macos.toml sets.
+# needs Remote Control on in Rex's settings, which lists/macos-apps.toml sets.
 
 set -euo pipefail
 

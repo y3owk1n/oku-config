@@ -19,7 +19,8 @@ way or not at all.
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
 | `lists/ai.toml` | Agent skills and instructions, linked into Claude Code, and the Claude Code settings |
 | `lists/darwin.toml` | What macOS alone gets: apps, the window tools, the system-scope apps, configs and `[host]` |
-| `lists/macos.toml` | 228 macOS settings, included from `lists/darwin.toml` |
+| `lists/macos.toml` | Settings of macOS itself, included from `lists/darwin.toml` |
+| `lists/macos-apps.toml` | Settings of single macOS apps, such as Safari and Rex, and the switches that leave updates to oku |
 | `lists/linux.toml`, `lists/windows.toml` | What Linux or Windows alone gets |
 | `packages/` | My own package manifests |
 | `files/` | The configs and templates that `lists/files.toml` and `lists/ai.toml` place |
@@ -174,9 +175,10 @@ Mac, and pick the new copy.
   `lists/files.toml`, or to the OS list when one OS alone gets it. Name a
   template `.tmpl`. A value that differs by OS goes under `[vars]` in each OS
   list, as `neru-shell` does.
-- A macOS setting: add the key under its domain in `lists/macos.toml`. Check the
-  type on a Mac that has it with `defaults read-type <domain> <key>`. A float
-  needs a decimal point.
+- A macOS setting: add the key under its domain in `lists/macos.toml`, or in
+  `lists/macos-apps.toml` when it belongs to one app. Check the type on a Mac
+  that has it with `defaults read-type <domain> <key>`. A float needs a decimal
+  point.
 - An agent skill: see `files/skills/add-skill/SKILL.md`.
 - A secret: edit `secrets/secrets.yaml` with `sops`, then name the value in a
   `secret` entry or under `[secrets]`.
