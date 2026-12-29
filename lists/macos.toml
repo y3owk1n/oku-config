@@ -311,9 +311,9 @@ disableHotPlug = true
 [defaults."com.apple.commerce"]
 AutoUpdate = true
 
-# oku updates these two, so their own Sparkle updates are off. Firefox, Helium,
-# WhatsApp and Tailscale keep theirs, because a security fix should not wait
-# for the next `oku update`.
+# oku updates the apps, so their own updates are off. A security fix for a
+# browser waits for the next `oku update`, and one for Tailscale for
+# `oku update --system`. Discord has no setting for it and updates itself.
 [defaults."com.canva.affinity"]
 SUEnableAutomaticChecks = false
 SUAutomaticallyUpdate = false
@@ -321,6 +321,24 @@ SUAutomaticallyUpdate = false
 [defaults."dev.kdrag0n.MacVirt"]
 SUEnableAutomaticChecks = false
 SUAutomaticallyUpdate = false
+
+[defaults."net.imput.helium"]
+SUEnableAutomaticChecks = false
+SUAutomaticallyUpdate = false
+
+[defaults."net.whatsapp.WhatsApp"]
+SUEnableAutomaticChecks = false
+SUAutomaticallyUpdate = false
+
+[defaults."io.tailscale.ipn.macsys"]
+SUEnableAutomaticChecks = false
+SUAutomaticallyUpdate = false
+
+# Firefox has no Sparkle. It reads this as a policy, and its settings then say
+# that an organization manages it.
+[defaults."org.mozilla.firefox"]
+EnterprisePoliciesEnabled = true
+DisableAppUpdate = true
 
 # Rex, as I set it in its Settings. remoteControl lets `rex do` run the
 # app's actions. The session picker on ctrl+b ctrl+b needs that to switch
