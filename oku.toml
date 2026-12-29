@@ -66,6 +66,7 @@ LESS = "-R"
 CLICOLOR = "1"
 COLORTERM = "truecolor"
 KEYTIMEOUT = "1"
+GH_NO_UPDATE_NOTIFIER = "1"
 SYSTEMD_COLORS = "true"
 
 [packages]
