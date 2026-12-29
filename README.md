@@ -18,7 +18,7 @@ way or not at all.
 | `lists/packages.toml` | Packages and fonts for every OS, prebuilt or built from source, grouped by what they are for |
 | `lists/apps.toml` | Desktop apps for more than one OS, written from the Homebrew cask data |
 | `lists/files.toml` | Program configs for every OS: links, fixed text, templates and the SSH key |
-| `lists/ai.toml` | Agent skills and instructions, linked into Claude Code and `~/.agents`, and the Claude Code settings |
+| `lists/ai.toml` | Agent skills and instructions, linked into Claude Code, and the Claude Code settings |
 | `lists/darwin.toml` | What macOS alone gets: apps, the window tools, the system-scope apps, configs and `[host]` |
 | `lists/macos.toml` | 228 macOS settings, included from `lists/darwin.toml` |
 | `lists/linux.toml`, `lists/windows.toml` | What Linux or Windows alone gets |

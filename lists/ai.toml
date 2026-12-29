@@ -26,34 +26,35 @@ skills-vercel = "../packages/skills-vercel.toml"
 # FORCE_AUTOUPDATE_PLUGINS it would stop the updates of plugins too.
 "{{home}}/.claude/settings.json" = { merge = "../files/claude/settings.json" }
 
-# Each skill goes to ~/.claude/skills, and through `also` to ~/.agents/skills.
+# Each skill goes to ~/.claude/skills. Another agent may want the same skills at
+# ~/.agents/skills. Add that path as `also` then.
 
 # local skills from files/skills/
-"{{home}}/.claude/skills/add-skill" = { link = "../files/skills/add-skill", also = ["{{home}}/.agents/skills/add-skill"] }
-"{{home}}/.claude/skills/diagnose" = { link = "../files/skills/diagnose", also = ["{{home}}/.agents/skills/diagnose"] }
-"{{home}}/.claude/skills/find-skills" = { link = "../files/skills/find-skills", also = ["{{home}}/.agents/skills/find-skills"] }
-"{{home}}/.claude/skills/grill" = { link = "../files/skills/grill", also = ["{{home}}/.agents/skills/grill"] }
-"{{home}}/.claude/skills/implement" = { link = "../files/skills/implement", also = ["{{home}}/.agents/skills/implement"] }
-"{{home}}/.claude/skills/improve-codebase-architecture" = { link = "../files/skills/improve-codebase-architecture", also = ["{{home}}/.agents/skills/improve-codebase-architecture"] }
-"{{home}}/.claude/skills/pr" = { link = "../files/skills/pr", also = ["{{home}}/.agents/skills/pr"] }
-"{{home}}/.claude/skills/prd" = { link = "../files/skills/prd", also = ["{{home}}/.agents/skills/prd"] }
-"{{home}}/.claude/skills/research" = { link = "../files/skills/research", also = ["{{home}}/.agents/skills/research"] }
-"{{home}}/.claude/skills/review" = { link = "../files/skills/review", also = ["{{home}}/.agents/skills/review"] }
-"{{home}}/.claude/skills/ship" = { link = "../files/skills/ship", also = ["{{home}}/.agents/skills/ship"] }
-"{{home}}/.claude/skills/spec" = { link = "../files/skills/spec", also = ["{{home}}/.agents/skills/spec"] }
-"{{home}}/.claude/skills/triage" = { link = "../files/skills/triage", also = ["{{home}}/.agents/skills/triage"] }
-"{{home}}/.claude/skills/writing-for-agents" = { link = "../files/skills/writing-for-agents", also = ["{{home}}/.agents/skills/writing-for-agents"] }
+"{{home}}/.claude/skills/add-skill" = { link = "../files/skills/add-skill" }
+"{{home}}/.claude/skills/diagnose" = { link = "../files/skills/diagnose" }
+"{{home}}/.claude/skills/find-skills" = { link = "../files/skills/find-skills" }
+"{{home}}/.claude/skills/grill" = { link = "../files/skills/grill" }
+"{{home}}/.claude/skills/implement" = { link = "../files/skills/implement" }
+"{{home}}/.claude/skills/improve-codebase-architecture" = { link = "../files/skills/improve-codebase-architecture" }
+"{{home}}/.claude/skills/pr" = { link = "../files/skills/pr" }
+"{{home}}/.claude/skills/prd" = { link = "../files/skills/prd" }
+"{{home}}/.claude/skills/research" = { link = "../files/skills/research" }
+"{{home}}/.claude/skills/review" = { link = "../files/skills/review" }
+"{{home}}/.claude/skills/ship" = { link = "../files/skills/ship" }
+"{{home}}/.claude/skills/spec" = { link = "../files/skills/spec" }
+"{{home}}/.claude/skills/triage" = { link = "../files/skills/triage" }
+"{{home}}/.claude/skills/writing-for-agents" = { link = "../files/skills/writing-for-agents" }
 
 # external skills, named <prefix>_<skill>
-"{{home}}/.claude/skills/anthropic_frontend-design" = { link = "{{pkg.skills-anthropic}}/skills/frontend-design", also = ["{{home}}/.agents/skills/anthropic_frontend-design"] }
-"{{home}}/.claude/skills/caveman_caveman" = { link = "{{pkg.skills-caveman}}/skills/caveman", also = ["{{home}}/.agents/skills/caveman_caveman"] }
-"{{home}}/.claude/skills/cursor_technical-writing" = { link = "{{pkg.skills-cursor}}/pstack/skills/technical-writing", also = ["{{home}}/.agents/skills/cursor_technical-writing"] }
-"{{home}}/.claude/skills/cursor_unslop" = { link = "{{pkg.skills-cursor}}/pstack/skills/unslop", also = ["{{home}}/.agents/skills/cursor_unslop"] }
-"{{home}}/.claude/skills/cursor-team-kit_deslop" = { link = "{{pkg.skills-cursor}}/cursor-team-kit/skills/deslop", also = ["{{home}}/.agents/skills/cursor-team-kit_deslop"] }
-"{{home}}/.claude/skills/emil_animation-vocabulary" = { link = "{{pkg.skills-emil}}/skills/animation-vocabulary", also = ["{{home}}/.agents/skills/emil_animation-vocabulary"] }
-"{{home}}/.claude/skills/emil_emil-design-eng" = { link = "{{pkg.skills-emil}}/skills/emil-design-eng", also = ["{{home}}/.agents/skills/emil_emil-design-eng"] }
-"{{home}}/.claude/skills/emil_improve-animations" = { link = "{{pkg.skills-emil}}/skills/improve-animations", also = ["{{home}}/.agents/skills/emil_improve-animations"] }
-"{{home}}/.claude/skills/emil_prototype" = { link = "{{pkg.skills-emil}}/skills/prototype", also = ["{{home}}/.agents/skills/emil_prototype"] }
-"{{home}}/.claude/skills/mblode_test-audit" = { link = "{{pkg.skills-mblode}}/skills/test-audit", also = ["{{home}}/.agents/skills/mblode_test-audit"] }
-"{{home}}/.claude/skills/shadcn_shadcn" = { link = "{{pkg.skills-shadcn}}/skills/shadcn", also = ["{{home}}/.agents/skills/shadcn_shadcn"] }
-"{{home}}/.claude/skills/vercel_react-best-practices" = { link = "{{pkg.skills-vercel}}/skills/react-best-practices", also = ["{{home}}/.agents/skills/vercel_react-best-practices"] }
+"{{home}}/.claude/skills/anthropic_frontend-design" = { link = "{{pkg.skills-anthropic}}/skills/frontend-design" }
+"{{home}}/.claude/skills/caveman_caveman" = { link = "{{pkg.skills-caveman}}/skills/caveman" }
+"{{home}}/.claude/skills/cursor_technical-writing" = { link = "{{pkg.skills-cursor}}/pstack/skills/technical-writing" }
+"{{home}}/.claude/skills/cursor_unslop" = { link = "{{pkg.skills-cursor}}/pstack/skills/unslop" }
+"{{home}}/.claude/skills/cursor-team-kit_deslop" = { link = "{{pkg.skills-cursor}}/cursor-team-kit/skills/deslop" }
+"{{home}}/.claude/skills/emil_animation-vocabulary" = { link = "{{pkg.skills-emil}}/skills/animation-vocabulary" }
+"{{home}}/.claude/skills/emil_emil-design-eng" = { link = "{{pkg.skills-emil}}/skills/emil-design-eng" }
+"{{home}}/.claude/skills/emil_improve-animations" = { link = "{{pkg.skills-emil}}/skills/improve-animations" }
+"{{home}}/.claude/skills/emil_prototype" = { link = "{{pkg.skills-emil}}/skills/prototype" }
+"{{home}}/.claude/skills/mblode_test-audit" = { link = "{{pkg.skills-mblode}}/skills/test-audit" }
+"{{home}}/.claude/skills/shadcn_shadcn" = { link = "{{pkg.skills-shadcn}}/skills/shadcn" }
+"{{home}}/.claude/skills/vercel_react-best-practices" = { link = "{{pkg.skills-vercel}}/skills/react-best-practices" }
