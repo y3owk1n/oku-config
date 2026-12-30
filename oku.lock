@@ -2314,6 +2314,14 @@ tag_commit = '8f925ba7abf64f3cb3e2f6eb30e24c629c4531ba'
 strategy = 'build'
 vendor_sha256 = '5ba1514ae30f185513e4ebc768eb6dca1c77ca3522508a319e82edfcace5d8be'
 
+[package.platform.linux-amd64-glibc]
+strategy = 'build'
+vendor_sha256 = '5ba1514ae30f185513e4ebc768eb6dca1c77ca3522508a319e82edfcace5d8be'
+
+[package.platform.linux-arm64-glibc]
+strategy = 'build'
+vendor_sha256 = '5ba1514ae30f185513e4ebc768eb6dca1c77ca3522508a319e82edfcace5d8be'
+
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/niwa#.oku/go.toml'
@@ -2327,6 +2335,18 @@ tag = 'go1.27.5'
 strategy = 'artifact'
 url = 'https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz'
 sha256 = 'fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0'
+verified = 'checksum-file'
+
+[package.dep.platform.linux-amd64-glibc]
+strategy = 'artifact'
+url = 'https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz'
+sha256 = '174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'
+verified = 'checksum-file'
+
+[package.dep.platform.linux-arm64-glibc]
+strategy = 'artifact'
+url = 'https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz'
+sha256 = '6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb'
 verified = 'checksum-file'
 
 [[package.dep]]
@@ -2345,6 +2365,18 @@ url = 'https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Darwi
 sha256 = '40fcf4757d218735382c25ac69b82eb6cff87e85f55eb476352372080d92cf51'
 verified = 'sigstore'
 
+[package.dep.platform.linux-amd64-glibc]
+strategy = 'artifact'
+url = 'https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-x86_64.tar.gz'
+sha256 = '3abeb717581deae347d8ef0ae3e27483ece12b21416000774f6865008dafe399'
+verified = 'sigstore'
+
+[package.dep.platform.linux-arm64-glibc]
+strategy = 'artifact'
+url = 'https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-aarch64.tar.gz'
+sha256 = '18cd5294b3433342c7063e953c3480f1cfbad1d623da190e4a6efacf8e8acac0'
+verified = 'sigstore'
+
 [[package.dep]]
 name = 'qemu'
 ref = 'github:y3owk1n/niwa#.oku/qemu.toml'
@@ -2357,6 +2389,18 @@ signer_workflow = 'y3owk1n/niwa/.github/workflows/qemu.yml'
 [package.dep.platform.darwin-arm64]
 strategy = 'build'
 impure = true
+
+[package.dep.platform.linux-amd64-glibc]
+strategy = 'artifact'
+url = 'https://github.com/y3owk1n/niwa/releases/download/qemu-11.2.0/qemu-x86_64.tar.gz'
+sha256 = 'ba306421c63f62dc028738fd99acbe501d10d67efcda03757ba4569ea1028ad3'
+verified = 'sigstore'
+
+[package.dep.platform.linux-arm64-glibc]
+strategy = 'artifact'
+url = 'https://github.com/y3owk1n/niwa/releases/download/qemu-11.2.0/qemu-aarch64.tar.gz'
+sha256 = '5869d5e513e39c492ce25e95803df72b3a3378df7aa6041fc71f118d9f64711d'
+verified = 'sigstore'
 
 [[package]]
 name = 'nvim'

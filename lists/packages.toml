@@ -92,6 +92,7 @@ symbols-nerd-font = "../packages/symbols-nerd-font.toml"
 # my own tools
 neru = { ref = "github:y3owk1n/neru#neru-main", service = true }
 uts = "github:y3owk1n/uts#uts-main"
+niwa = "github:y3owk1n/niwa#niwa-main"
 friendly = "git+https://git.getfriend.ly/ai/cli"
 fude = "github:y3owk1n/fude#fude-main"
 # fude builds plugins with these

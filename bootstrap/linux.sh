@@ -58,6 +58,13 @@ if [ -n "$NERU" ]; then
 	echo "Move its line from lists/packages.toml to lists/darwin.toml on this machine."
 fi
 
+# niwa runs its machines with KVM, which most distributions give to one group only.
+if [ -e /dev/kvm ] && [ ! -w /dev/kvm ] && getent group kvm >/dev/null; then
+	$SUDO usermod -aG kvm "$(id -un)"
+	echo
+	echo "niwa: you are in the group kvm from the next login"
+fi
+
 # chsh refuses a path that goes through a symlink, and oku's fish is one. So a
 # script in /usr/local/bin execs it, and that script is the login shell.
 OKU_FISH="$HOME/.local/share/oku/profiles/global/current/bin/fish"

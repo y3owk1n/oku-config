@@ -144,6 +144,7 @@ the Mac.
 Some programs have limits on Linux:
 
 - neru needs Debian 13, Ubuntu 24.04, or Fedora.
+- niwa needs `/dev/kvm`. A virtual machine has it only with nested virtualization.
 - tree-sitter needs glibc 2.39, which Debian 13 and Ubuntu 24.04 have.
 - atuin runs as a service only on a machine that uses systemd.
 
