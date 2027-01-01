@@ -4263,6 +4263,18 @@ strategy = 'build'
 strategy = 'build'
 
 [[package]]
+name = 'skills-mimi'
+ref = './packages/skills-mimi.toml'
+manifest_sha256 = 'ef02f356c093e4a1afc1e74e7b327a9947fdeda452c9dff08540c28627984fbf'
+version = '2026.12.28-9b85ab4'
+tag = 'main'
+tag_commit = '9b85ab4bbfb2331391904cba2688fcbb59cd98a8'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'build'
+
+[[package]]
 name = 'skills-neru'
 ref = './packages/skills-neru.toml'
 manifest_sha256 = '2f38b775ea4e578f0d9aa922262d3266e83f2ca0f33c96ce428ea423a1633f1b'

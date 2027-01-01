@@ -22,6 +22,7 @@ whatsapp = "../packages/whatsapp.toml"
 
 # window management and keys
 mimi = { ref = "github:y3owk1n/mimi#mimi-main", service = true }
+skills-mimi = "../packages/skills-mimi.toml"
 skhd = { ref = "../packages/skhd.toml", service = true }
 
 # cli
@@ -40,6 +41,12 @@ karabiner-driver = { ref = "../packages/karabiner-driver.toml", service = true, 
 
 "{{config}}/mimi/config.toml" = { render = "../files/mimi/config.toml.tmpl" }
 "{{config}}/mimi/tiling" = { link = "../files/mimi/tiling" }
+"{{home}}/.claude/skills/mimi_mimi-arrange" = { link = "{{pkg.skills-mimi}}/.agents/skills/mimi-arrange" }
+"{{home}}/.claude/skills/mimi_mimi-ask" = { link = "{{pkg.skills-mimi}}/.agents/skills/mimi-ask" }
+"{{home}}/.claude/skills/mimi_mimi-file-issue" = { link = "{{pkg.skills-mimi}}/.agents/skills/mimi-file-issue" }
+"{{home}}/.claude/skills/mimi_mimi-setup-config" = { link = "{{pkg.skills-mimi}}/.agents/skills/mimi-setup-config" }
+"{{home}}/.claude/skills/mimi_mimi-setup-layout" = { link = "{{pkg.skills-mimi}}/.agents/skills/mimi-setup-layout" }
+"{{home}}/.claude/skills/mimi_mimi-troubleshoot" = { link = "{{pkg.skills-mimi}}/.agents/skills/mimi-troubleshoot" }
 "{{config}}/skhd/skhdrc" = { link = "../files/skhd/skhdrc" }
 
 # Rex takes Ghostty's theme format. Import it by hand, see docs/new-machine.md.

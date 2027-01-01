@@ -9,7 +9,7 @@ The config repo is `~/.config/oku`. Three places control all skills:
 
 - `files/skills/<name>/` holds each local skill
 - `packages/skills-<source>.toml` pins one external skill repo to one commit
-- `lists/ai.toml` lists the packages and links every skill, one entry per skill
+- `lists/ai.toml` lists the packages and links every skill, one entry per skill. A skill for a tool that only one OS gets goes in the list of that OS, as the mimi skills do in `lists/darwin.toml`
 
 The target is `~/.claude/skills`. Each entry names its path there as the key. oku writes the links. Nothing else installs a skill.
 
