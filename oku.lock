@@ -107,28 +107,28 @@ commands = true
 name = 'atuin'
 ref = './packages/atuin.toml'
 manifest_sha256 = '142a4010d2e0715fc0c3f09bb9befe0fa74296d8ea677aa4ac53e8578365ef03'
-version = '18.29.0'
-tag = 'v18.29.0'
+version = '18.30.0'
+tag = 'v18.30.0'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz'
-sha256 = '229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-apple-darwin.tar.gz'
+sha256 = '85d0a9c0466fc7c143e9614bd01648791489c35caff23b7528474369805e4480'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-musl.tar.gz'
-sha256 = '69b19c4b4eed11dcea413d1b43364cb0b31b649b9fc82ebd16d55b1f7e03eb74'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-unknown-linux-musl.tar.gz'
+sha256 = '7a04f742c06ff79aad469d03f2c7d19d02ce5b5952cc98cf28aed0633f9cd56b'
 verified = 'checksum-file'
 commands = true
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
-url = 'https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-musl.tar.gz'
-sha256 = '1bd68ef35b39188d004664b5a66227f7fe2c73b599fdf5b4dfca0589fccd7b3c'
+url = 'https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-unknown-linux-musl.tar.gz'
+sha256 = 'f59494b03d7ed23d36c2000cd8cbb827707f471737c52b7289c4a0e4ac257457'
 verified = 'checksum-file'
 commands = true
 
@@ -1008,26 +1008,26 @@ strategy = 'build'
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
 manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
-version = '3.0.11'
-tag = 'pkgconf-3.0.11'
+version = '3.0.12'
+tag = 'pkgconf-3.0.12'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [[package.dep]]
@@ -1930,7 +1930,7 @@ verified = 'checksum-file'
 [[package]]
 name = 'jq'
 ref = 'github:jqlang/jq'
-commit = '84882169b9b420547e3b2a28aa7c68570984d4b6'
+commit = 'd5574cd7ce3ce9b0705c30246cdab317aa0b35e2'
 manifest_sha256 = 'f9e766ea364fbe94f87f4e0e08f9147c14d038f36cc18d8d73953c8f0fa50b23'
 version = '1.8.2'
 signer_workflow = 'jqlang/jq/.github/workflows/ci.yml'
@@ -2254,11 +2254,11 @@ verified = 'checksum-file'
 [[package]]
 name = 'neru'
 ref = 'github:y3owk1n/neru#neru-main'
-commit = '57b669e740608e40d5e2364f424dce7a78c6dcb7'
+commit = '7e7d0d32db0156ab1a6efcaa51360172ff23d837'
 manifest_sha256 = 'fe5a63ab370ac13b789eef1237b29dd3183624add4684cacbc11294f0d57a522'
-version = '2026.12.29-57b669e'
+version = '2027.01.01-7e7d0d3'
 tag = 'main'
-tag_commit = '57b669e740608e40d5e2364f424dce7a78c6dcb7'
+tag_commit = '7e7d0d32db0156ab1a6efcaa51360172ff23d837'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -2276,7 +2276,7 @@ vendor_sha256 = 'a8f914bda9f5012169bb43dbee335558ec26f1971bc984c8003af3bf3c54eda
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/neru#.oku/go.toml'
-commit = '57b669e740608e40d5e2364f424dce7a78c6dcb7'
+commit = '7e7d0d32db0156ab1a6efcaa51360172ff23d837'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2303,29 +2303,29 @@ verified = 'checksum-file'
 [[package]]
 name = 'niwa'
 ref = 'github:y3owk1n/niwa#niwa-main'
-commit = '3851cd64f3c045162ca2a01e5d34135ca95d36ae'
-manifest_sha256 = 'ed5c62f9558afca7e54b824229496245e285b7ab44bf5870de21313e5545c28c'
-version = '2026.12.30-3851cd6'
+commit = '6eeadbd6eda2dccbc92489b1c1e67ff6830640df'
+manifest_sha256 = '04cfe54ad2cad70ea2b1dbf02cf745388fe22e2b8e130278d398669de8695094'
+version = '2026.12.31-6eeadbd'
 tag = 'main'
-tag_commit = '3851cd64f3c045162ca2a01e5d34135ca95d36ae'
+tag_commit = '6eeadbd6eda2dccbc92489b1c1e67ff6830640df'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'build'
-vendor_sha256 = '25b346b27a54e8074f4744ef8c19b0fe875c4b0b6df1bd311a7cd180e66ab368'
+vendor_sha256 = '3bc47aae80699d452fa3c89494c05150c44507e8544eb5e4343894555286b787'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'build'
-vendor_sha256 = '25b346b27a54e8074f4744ef8c19b0fe875c4b0b6df1bd311a7cd180e66ab368'
+vendor_sha256 = '3bc47aae80699d452fa3c89494c05150c44507e8544eb5e4343894555286b787'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'build'
-vendor_sha256 = '25b346b27a54e8074f4744ef8c19b0fe875c4b0b6df1bd311a7cd180e66ab368'
+vendor_sha256 = '3bc47aae80699d452fa3c89494c05150c44507e8544eb5e4343894555286b787'
 
 [[package.dep]]
 name = 'go'
 ref = 'github:y3owk1n/niwa#.oku/go.toml'
-commit = '3851cd64f3c045162ca2a01e5d34135ca95d36ae'
+commit = '6eeadbd6eda2dccbc92489b1c1e67ff6830640df'
 manifest_sha256 = '2022b9ea9d9e33afb9ca6a565a6ec9b4655f57311f5c8db4f0a5d6fe81b191ae'
 version = '1.27.5'
 tag = 'go1.27.5'
@@ -2352,7 +2352,7 @@ verified = 'checksum-file'
 [[package.dep]]
 name = 'lima'
 ref = 'github:y3owk1n/niwa#.oku/lima.toml'
-commit = '3851cd64f3c045162ca2a01e5d34135ca95d36ae'
+commit = '6eeadbd6eda2dccbc92489b1c1e67ff6830640df'
 manifest_sha256 = '8b892eadaa4dfaaa34ecf78c2aa8719f14079e3725bd87ee65276a11e0d7c102'
 version = '2.3.2'
 signer_workflow = 'lima-vm/lima/.github/workflows/release.yml'
@@ -2380,8 +2380,8 @@ verified = 'sigstore'
 [[package.dep]]
 name = 'qemu'
 ref = 'github:y3owk1n/niwa#.oku/qemu.toml'
-commit = '3851cd64f3c045162ca2a01e5d34135ca95d36ae'
-manifest_sha256 = '7896714ea85f0c9356144d325ea8023c23d67855767b22796e5bcc9dfec17f09'
+commit = '6eeadbd6eda2dccbc92489b1c1e67ff6830640df'
+manifest_sha256 = 'dbe00e5355644d70d3c4dadb666afdb85e0c5e12b92653bf38d37ac77604da4e'
 version = '11.2.0'
 signer_workflow = 'y3owk1n/niwa/.github/workflows/qemu.yml'
 
@@ -2406,27 +2406,27 @@ verified = 'sigstore'
 name = 'nvim'
 ref = './packages/nvim.toml'
 manifest_sha256 = 'e3ae4d0f5cabfa79a7b360bbd09bcf50c508487ceff65665b86c01b6f7952b50'
-version = '2026.12.29-9e12583'
+version = '2026.12.30-0972c02'
 tag = 'nightly'
-tag_commit = '9e12583694a2458e713123b716b23839eac9c93e'
+tag_commit = '0972c0203391a33ff8dc09ddc61e580ac22b6838'
 
 [package.platform]
 [package.platform.darwin-arm64]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz'
-sha256 = 'f991626b0d8e329b7a9923f7a779d0cc93dc68d5ca9903f15cb969201be1c585'
+sha256 = '1fb7a5a6227f78a861509c1e812df26973713d4464b817b3681f892e4008e8b8'
 verified = 'published'
 
 [package.platform.linux-amd64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz'
-sha256 = '1202e3d062f39f1c7d56b0c7fb959a1926368f3839dc742a05dbd0ddd5386010'
+sha256 = '8bd53c91f51f2170ab257db1a99a91a4745106f87ba4773a11f6b3b8923faf24'
 verified = 'published'
 
 [package.platform.linux-arm64-glibc]
 strategy = 'artifact'
 url = 'https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz'
-sha256 = '6dc5ca8a5333d9824a190d260fff093a976c181949384299d5d6bb755ed89e95'
+sha256 = '702d432b333e158f3f147426dc051aef233e001a5e2e5d562f286189c2154329'
 verified = 'published'
 
 [[package]]
@@ -2591,26 +2591,26 @@ verified = 'checksum-file'
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
 manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
-version = '3.0.11'
-tag = 'pkgconf-3.0.11'
+version = '3.0.12'
+tag = 'pkgconf-3.0.12'
 
 [package.dep.platform]
 [package.dep.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [[package.dep]]
@@ -2788,26 +2788,26 @@ verified = 'manifest'
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
 manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
-version = '3.0.11'
-tag = 'pkgconf-3.0.11'
+version = '3.0.12'
+tag = 'pkgconf-3.0.12'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [[package.dep.dep]]
@@ -3490,26 +3490,26 @@ verified = 'manifest'
 name = 'pkgconf'
 ref = './packages/pkgconf.toml'
 manifest_sha256 = '02281f6ffb53a06b7c734adabcc5c6ca31cc88eaa8bafbe9d2a53aa7de582a5a'
-version = '3.0.11'
-tag = 'pkgconf-3.0.11'
+version = '3.0.12'
+tag = 'pkgconf-3.0.12'
 
 [package.dep.dep.platform]
 [package.dep.dep.platform.darwin-arm64]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.dep.platform.linux-amd64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [package.dep.dep.platform.linux-arm64-glibc]
 strategy = 'build'
-url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz'
-sha256 = 'd0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4'
+url = 'https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz'
+sha256 = '0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df'
 verified = 'published'
 
 [[package.dep.dep]]
@@ -4212,9 +4212,9 @@ strategy = 'build'
 name = 'skills-cursor'
 ref = './packages/skills-cursor.toml'
 manifest_sha256 = 'f5fb6b8d4db5a4ef631c49cf9459234ec5141ad3c2c2de02720d29e60067f3cf'
-version = '2026.12.29-21a2ea8'
+version = '2026.12.31-6806285'
 tag = 'main'
-tag_commit = '21a2ea88a5d73022a8f8079f6a710399e343113b'
+tag_commit = '6806285baa693aa11896f68bdb1b9d12d54ff779'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4248,9 +4248,9 @@ strategy = 'build'
 name = 'skills-mblode'
 ref = './packages/skills-mblode.toml'
 manifest_sha256 = '9338b945009a34d51acfd09edf984acdb3ca2653e901908eb92fa2bcc8330985'
-version = '2026.12.29-09d3502'
+version = '2026.12.30-a9b041e'
 tag = 'main'
-tag_commit = '09d35021026cae7542b17d4df529a1a0b4ec3546'
+tag_commit = 'a9b041ecba47e8ee8aef5e65697a38f999d80b85'
 
 [package.platform]
 [package.platform.darwin-arm64]
@@ -4301,7 +4301,7 @@ strategy = 'build'
 [[package]]
 name = 'sops'
 ref = 'github:getsops/sops'
-commit = 'f3d4879bcd3a55305b2e46d387b503c4a19d2fdb'
+commit = 'a1645afce7b082375072e1f7e95624091ac79009'
 manifest_sha256 = '15d32539c7533f6d4072a2cf2b4793251c7d8f2d825b1050855a5d7047f45ded'
 version = '3.13.3'
 tag = 'v3.13.3'
