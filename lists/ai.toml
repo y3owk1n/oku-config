@@ -6,6 +6,9 @@ skills-caveman = "../packages/skills-caveman.toml"
 skills-cursor = "../packages/skills-cursor.toml"
 skills-emil = "../packages/skills-emil.toml"
 skills-mblode = "../packages/skills-mblode.toml"
+skills-neru = "../packages/skills-neru.toml"
+skills-niwa = "../packages/skills-niwa.toml"
+skills-oku = "../packages/skills-oku.toml"
 skills-shadcn = "../packages/skills-shadcn.toml"
 skills-vercel = "../packages/skills-vercel.toml"
 
@@ -44,5 +47,15 @@ skills-vercel = "../packages/skills-vercel.toml"
 "{{home}}/.claude/skills/emil_improve-animations" = { link = "{{pkg.skills-emil}}/skills/improve-animations" }
 "{{home}}/.claude/skills/emil_prototype" = { link = "{{pkg.skills-emil}}/skills/prototype" }
 "{{home}}/.claude/skills/mblode_test-audit" = { link = "{{pkg.skills-mblode}}/skills/test-audit" }
+"{{home}}/.claude/skills/neru_neru-ask" = { link = "{{pkg.skills-neru}}/.agents/skills/neru-ask" }
+"{{home}}/.claude/skills/neru_neru-build-integration" = { link = "{{pkg.skills-neru}}/.agents/skills/neru-build-integration" }
+"{{home}}/.claude/skills/neru_neru-file-issue" = { link = "{{pkg.skills-neru}}/.agents/skills/neru-file-issue" }
+"{{home}}/.claude/skills/neru_neru-setup-config" = { link = "{{pkg.skills-neru}}/.agents/skills/neru-setup-config" }
+"{{home}}/.claude/skills/neru_neru-troubleshoot" = { link = "{{pkg.skills-neru}}/.agents/skills/neru-troubleshoot" }
+"{{home}}/.claude/skills/niwa_niwa" = { link = "{{pkg.skills-niwa}}/skills/niwa" }
+"{{home}}/.claude/skills/oku_oku-ask" = { link = "{{pkg.skills-oku}}/.agents/skills/oku-ask" }
+"{{home}}/.claude/skills/oku_oku-setup-config" = { link = "{{pkg.skills-oku}}/.agents/skills/oku-setup-config" }
+"{{home}}/.claude/skills/oku_oku-troubleshoot" = { link = "{{pkg.skills-oku}}/.agents/skills/oku-troubleshoot" }
+"{{home}}/.claude/skills/oku_oku-write-manifest" = { link = "{{pkg.skills-oku}}/.agents/skills/oku-write-manifest" }
 "{{home}}/.claude/skills/shadcn_shadcn" = { link = "{{pkg.skills-shadcn}}/skills/shadcn" }
 "{{home}}/.claude/skills/vercel_react-best-practices" = { link = "{{pkg.skills-vercel}}/skills/react-best-practices" }

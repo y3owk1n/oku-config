@@ -4263,6 +4263,60 @@ strategy = 'build'
 strategy = 'build'
 
 [[package]]
+name = 'skills-neru'
+ref = './packages/skills-neru.toml'
+manifest_sha256 = '2f38b775ea4e578f0d9aa922262d3266e83f2ca0f33c96ce428ea423a1633f1b'
+version = '2027.01.01-7e7d0d3'
+tag = 'main'
+tag_commit = '7e7d0d32db0156ab1a6efcaa51360172ff23d837'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'build'
+
+[package.platform.linux-amd64-glibc]
+strategy = 'build'
+
+[package.platform.linux-arm64-glibc]
+strategy = 'build'
+
+[[package]]
+name = 'skills-niwa'
+ref = './packages/skills-niwa.toml'
+manifest_sha256 = 'efe154cd6c8af1222a23ca4b79762316cfc2568ca918126baab2a813e799a147'
+version = '2026.12.31-6eeadbd'
+tag = 'main'
+tag_commit = '6eeadbd6eda2dccbc92489b1c1e67ff6830640df'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'build'
+
+[package.platform.linux-amd64-glibc]
+strategy = 'build'
+
+[package.platform.linux-arm64-glibc]
+strategy = 'build'
+
+[[package]]
+name = 'skills-oku'
+ref = './packages/skills-oku.toml'
+manifest_sha256 = 'b0b9bfe1491f2108ffadb11af3d82ca633f0608e357af17e84f9f531d7c912aa'
+version = '2026.12.29-ed6f671'
+tag = 'main'
+tag_commit = 'ed6f671fb99e96c95d443aaa7b3f05a751dc1517'
+
+[package.platform]
+[package.platform.darwin-arm64]
+strategy = 'build'
+
+[package.platform.linux-amd64-glibc]
+strategy = 'build'
+
+[package.platform.linux-arm64-glibc]
+strategy = 'build'
+
+[[package]]
 name = 'skills-shadcn'
 ref = './packages/skills-shadcn.toml'
 manifest_sha256 = 'c61d238cab36f67c1d5e332af9a3c62b04fafc9b7f17500a666195de1eac88ab'

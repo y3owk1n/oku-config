@@ -1,0 +1,26 @@
+[package]
+name = "skills-oku"
+description = "Agent skills from the y3owk1n/oku repo"
+homepage = "https://github.com/y3owk1n/oku"
+
+[version]
+from = "git-branch"
+repo = "https://github.com/y3owk1n/oku"
+branch = "main"
+
+[host]
+xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
+git = { command = "git", apt = "git", dnf = "git", pacman = "git", when = { os = "linux" } }
+
+[build]
+needs = ["git"]
+source = { git = "https://github.com/y3owk1n/oku", tag = "{{tag}}" }
+when = [{ os = "darwin" }, { os = "linux" }]
+
+[[build.step]]
+run = """
+set -eu
+rm -rf .git
+cp -R . {{prefix}}
+"""
+shell = "sh"

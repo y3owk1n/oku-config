@@ -1,0 +1,26 @@
+[package]
+name = "skills-neru"
+description = "Agent skills from the y3owk1n/neru repo"
+homepage = "https://github.com/y3owk1n/neru"
+
+[version]
+from = "git-branch"
+repo = "https://github.com/y3owk1n/neru"
+branch = "main"
+
+[host]
+xcode-clt = { path = "/Library/Developer/CommandLineTools/usr/bin/clang", install = "xcode-select --install", when = { os = "darwin" } }
+git = { command = "git", apt = "git", dnf = "git", pacman = "git", when = { os = "linux" } }
+
+[build]
+needs = ["git"]
+source = { git = "https://github.com/y3owk1n/neru", tag = "{{tag}}" }
+when = [{ os = "darwin" }, { os = "linux" }]
+
+[[build.step]]
+run = """
+set -eu
+rm -rf .git
+cp -R . {{prefix}}
+"""
+shell = "sh"
