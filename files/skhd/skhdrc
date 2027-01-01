@@ -12,7 +12,7 @@
 .define firefox ["firefox"]
 
 hyper - f : @open("finder")
-hyper - b : @open("safari")
+hyper - b : @open("Helium")
 hyper - t : @open("Rex")
 hyper - n : @open("notes")
 hyper - r : @open("reminders")
